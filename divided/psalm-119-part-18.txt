@@ -1,0 +1,36 @@
+# Psalm 119:137-144 — Common Meter (8.6.8.6)
+# Part 18.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+139My zeal hath ev'n con-sumed me,
+be-cause mine en-e-mies
+Thy ho-ly words for-got-ten have,
+and do thy laws de-spise.
+
+140Thy word's most pure, there-fore on it
+thy ser-vant's love is set.
+141Small, and de-spis'd I am, yet I
+thy pre-cepts not for-get.
+
+142Thy right-eous-ness is right-eous-ness
+which ev-er doth en-dure:
+Thy ho-ly law, Lord, al-so is
+the ver-y truth most pure.
+
+143Trou-ble and an-guish have me found,
+and ta-ken hold on me:
+Yet in my trou-ble my de-light
+thy just commandments be. ?
+
+144E-ter-nal right-eous-ness is in
+thy test-i-mo-nies all:
+Lord, to me un-der-stand-ing give,
+and ev-er live I shall.
+

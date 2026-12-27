@@ -1,0 +1,26 @@
+# Psalm 131 — Common Meter (8.6.8.6)
+# A Song of degrees of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1My heart not hau-ghty is, O Lord,
+mine eyes not lofty be; ?
+Nor do I deal in mat-ters great,
+or things too high for me.
+
+2I sure-ly have my-self be-hav'd
+with qui-et sp'rit and mild,
+As child of mo-ther wean'd: my soul
+is like a wean-ed child.
+
+3U-pon the Lord let all the hope
+of Is-ra-el re-ly,
+Ev'n from the time that pre-sent is
+un-to e-ter-ni-ty.
+

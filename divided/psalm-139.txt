@@ -1,0 +1,106 @@
+# Psalm 139 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O Lord, thou hast me search'd and known.
+2Thou know'st my sit-ting down,
+And ris-ing up; yea, all my thoughts
+a-far to thee are known.
+
+3My foot-steps, and my ly-ing down,
+thou com-pass-est al-ways;
+Thou al-so most en-tire-ly art
+ac-quaint with all my ways.
+
+4For in my tongue, be-fore I speak,
+not an-y word can be,
+But al-to-ge-ther, lo, O Lord,
+it is well known to thee.
+
+5Be-hind, be-fore, thou hast be-set,
+and laid on me thine hand.
+6Such know-ledge is too strange for me,
+too high to un-der-stand.
+
+7From thy Sp'rit whither shall I go? ?
+or from thy pre-sence fly?
+8As-cend I heav'n, lo, thou art there;
+there, if in hell I lie.
+
+9Take I the morn-ing wings, and dwell
+in ut-most parts of sea;
+10Ev'n there, Lord, shall thy hand me lead,
+thy right hand hold shall me.
+
+11If I do say that dark-ness shall
+me cov-er from thy sight,
+Then sure-ly shall the ver-y night
+a-bout me be as light.
+
+12Yea, dark-ness hid-eth not from thee,
+but night doth shine as day:
+To thee the dark-ness and the light
+are both a-like al-way.
+
+13For thou pos-sess-ed hast my reins,
+and thou hast cover'd me, ?
+When I with-in my moth-er's womb
+in-clo-sed was by thee.
+
+14Thee will I praise; for fear-ful-ly
+and strang-ely made I am;
+Thy works are marv'llous, and right well ?
+my soul doth know the same.
+
+15My sub-stance was not hid from thee,
+when as in se-cret I
+Was made; and in earth's low-est parts
+was wrought most cu-rious-ly.
+
+16Thine eyes my sub-stance did be-hold,
+yet be-ing un-per-fect;
+And in the vol-ume of thy book
+my mem-bers all were writ;
+
+Which af-ter in con-tin-u-ance
+were fash-ion'd ev-'ry one,
+When as they yet all shape-less were,
+and of them there was none.
+
+17How pre-cious al-so are thy thoughts,
+O gra-cious God, to me!
+And in their sum how pass-ing great
+and num-ber-less they be!
+
+18If I should count them, than the sand
+they more in num-ber be:
+What time so-ev-er I a-wake,
+I ev-er am with thee.
+
+19Thou, Lord, wilt sure the wi-cked slay:
+hence from me bloo-dy men.
+20Thy foes a-gainst thee loud-ly speak,
+and take thy name in vain.
+
+21Do not I hate all those, O Lord,
+that hat-red bear to thee?
+With those that up a-gainst thee rise
+can I but griev-ed be?
+
+22With per-fect hat-red them I hate,
+my foes I them do hold.
+23Search me, O God, and know my heart,
+try me, my thoughts un-fold:
+
+24And see if an-y wi-cked way
+there be at all in me;
+And in thine ev-er-last-ing way
+to me a lea-der be.
+

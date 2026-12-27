@@ -1,0 +1,41 @@
+# Psalm 119:1-8 — Common Meter (8.6.8.6)
+# Part 1.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Blessed are they that undefil'd, ?
+and straight are in the way;
+Who in the Lord's most holy law do walk, ?
+and do not stray.
+
+2Blessed are they who to observe ?
+his statutes are inclin'd; ?
+And who do seek the living God ?
+with their whole heart and mind.
+
+3Such in his ways do walk,
+and they do no iniqui-ty.
+4Thou hast com-mand-ed us to keep
+thy pre-cepts care-ful-ly.
+
+5O that thy stat-utes to ob-serve
+thou would'st my ways di-rect!
+6Then shall I not be sham'd, when I
+thy pre-cepts all re-spect.
+
+7Then with in-teg-ri-ty of heart
+thee will I praise and bless,
+When I the judg-ments all have learn'd
+of thy pure right-eous-ness.
+
+8That I will keep thy stat-utes all
+firm-ly re-solv'd have I:
+O do not then, most gra-cious God,
+for-sake me ut-ter-ly.
+

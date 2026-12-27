@@ -1,0 +1,81 @@
+# Psalm 92 — Common Meter (8.6.8.6)
+# A Psalm or Song for the sabbath day.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1To ren-der thanks un-to the Lord
+it is a comely thing, ?
+And to thy name, O thou most High,
+due praise a-loud to sing.
+
+2Thy lov-ing-kind-ness to shew forth
+when shines the morn-ing light;
+And to de-clare thy faith-ful-ness
+with pleas-ure ev-'ry night.
+
+3On a ten-string-ed in-stru-ment,
+u-pon the psal-ter-y,
+And on the harp with so-lemn sound,
+and grave sweet me-lo-dy.
+
+4For thou, Lord, by thy might-y works
+hast made my heart right glad;
+And I will tri-umph in the works
+which by thine hands were made.
+
+5How great, Lord, are thy works! each thought
+of thine a deep it is:
+6A bru-tish man it know-eth not;
+fools un-der-stand not this.
+
+7When those that lewd and wick-ed are
+spring quick-ly up like grass,
+And work-ers of in-i-qui-ty
+do flou-rish all a-pace;
+
+It is that they for ev-er may
+de-stroy-ed be and slain;
+8But thou, O Lord, art the most High,
+for ev-er to re-main.
+
+9For, lo, thine en-e-mies, O Lord,
+thine en'mies per-ish shall;
+The work-ers of in-iq-ui-ty
+shall be dis-pers-ed all.
+
+10But thou shalt, like un-to the horn
+of th' u-ni-corn, ex-alt
+My horn on high: thou with fresh oil
+a-noint me al-so shalt.
+
+11Mine eyes shall al-so my de-sire
+see on mine en-e-mies;
+Mine ears shall of the wi-cked hear
+that do a-gainst me rise.
+
+12But like the palm-tree flour-ish-ing
+shall be the right-eous one;
+He shall like to the ce-dar grow
+that is in Leb-a-non.
+
+13Those that with-in the house of God
+are plant-ed by his grace,
+They shall grow up, and flour-ish all
+in our God's ho-ly place.
+
+14And in old age, when o-thers fade,
+they fruit still forth shall bring;
+They shall be fat, and full of sap,
+and aye be flour-ish-ing;
+
+15To shew that up-right is the Lord:
+he is a rock to me;
+And he from all un-right-eous-ness
+is al-to-geth-er free.
+

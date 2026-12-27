@@ -1,0 +1,175 @@
+# Psalm 107 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Praise God, for he is good: for still
+his mer-cies last-ing be.
+2Let God's re-deem'd say so, whom he
+from th' en-my's hand did free;
+
+3And gather'd them out of the lands, ?
+from north, south, east, nd west.
+4They stray'd in des-ert's path-less way,
+no ci-ty found to rest.
+
+5For thirst and hun-ger in them faints
+6their soul. When straits them press,
+They cry un-to the Lord,
+and he them frees from their dis-tress.
+
+7Them al-so in a way to walk
+that right is he did guide,
+That they might to a ci-ty go,
+where-in they might a-bide.
+
+8O that men to the Lord would give
+praise for his good-ness then,
+And for his works of won-der done
+un-to the sons of men!
+
+9For he the soul that long-ing is
+doth ful-ly sat-is-fy;
+With good-ness he the hun-gry soul
+doth fill a-bun-dant-ly.
+
+10Such as shut up in dark-ness deep,
+and in death's shade a-bide,
+Whom strong-ly hath af-flic-tion bound,
+and i-rons fast have ty'd:
+
+11Be-cause a-gainst the words of God
+they wrought reb-el-li-ous-ly,
+And they the coun-sel did con-temn
+of him that is most High:
+
+12Their heart he did bring down with grief,
+they fell, no help could have.
+13In trou-ble then they cry'd to God,
+he them from straits did save.
+
+14He out of dark-ness did them bring,
+and from death's shade them take;
+These bands, where-with they had been bound,
+a-sun-der quite he brake.
+
+15O that men to the Lord would give
+praise for his good-ness then,
+And for his works of won-der done
+un-to the sons of men!
+
+16Be-cause the might-y gates of brass
+in pie-ces he did tear,
+By him in sun-der al-so cut
+the bars of i-ron were.
+
+17Fools, for their sin, and their of-fence,
+do sore af-flic-tion bear;
+18All kind of meat their soul ab-hors;
+they to death's gates draw near.
+
+19In grief they cry to God; he saves
+them from their mis-er-ies.
+20He sends his word, them heals,
+and them from their de-struc-tions frees.
+
+21O that men to the Lord would give
+praise for his good-ness then,
+And for his works of won-der done
+un-to the sons of men!
+
+22And let them sac-ri-fice to him
+off 'rings of thankfulness; ?
+And let them shew a-broad his works
+in songs of joy-ful-ness.
+
+23Who go to sea in ships,
+and in great wa-ters trad-ing be,
+24With-in the deep these men God's works
+and his great wonders see. ?
+
+25For he commands, ?
+and forth in haste the stormy tempest flies, ?
+Which makes the sea with rolling waves ?
+aloft to swell and rise. ?
+
+26They mount to heav'n, then to the depths
+they do go down again; ?
+Their soul doth faint and melt away ?
+with trouble and with pain. ?
+
+27They reel and stagger like one drunk, ?
+at their wit's end they be:
+28Then they to God in trouble cry, ?
+who them from straits doth free.
+
+29The storm is chang'd into a calm ?
+at his command and will; ?
+So that the waves, which rag'd be-fore,
+now qui-et are and still.
+
+30Then are they glad, be-cause at rest
+and qui-et now they be:
+So to the ha-ven he them brings,
+which they de-sir'd to see.
+
+31O that men to the Lord would give
+praise for his good-ness then,
+And for his works of won-der done
+un-to the sons of men!
+
+32A-mong the peo-ple gath-er-ed
+let them ex-alt his name;
+A-mong as-sem-bled eld-ers spread
+his most re-nown-ed fame.
+
+33He to dry land turns wa-ter-springs,
+and floods to wil-der-ness;
+34For sins of those that dwell there-in,
+fat land to bar-ren-ness.
+
+35The burnt and par-ched wil-der-ness
+to wa-ter-pools he brings;
+The ground that was dry'd up be-fore
+he turns to wa-ter-springs:
+
+36And there, for dwell-ing, he a place
+doth to the hun-gry give,
+That they a ci-ty may pre-pare
+com-mo-dious-ly to live.
+
+37There sow they fields, and vine-yards plant,
+to yield fruits of in-crease.
+38His bless-ing makes them mul-ti-ply,
+lets not their beasts de-crease.
+
+39A-gain they are di-min-ished,
+and ver-y low brought down,
+Through sorrow and af-flic-tion,
+and great op-pres-sion.
+
+40He u-pon prin-ces pours con-tempt,
+and cau-seth them to stray,
+And wan-der in a wil-der-ness,
+where-in there is no way.
+
+41Yet set-teth he the poor on high
+from all his mis-er-ies,
+And he, much like un-to a flock,
+doth make him fam-i-lies.
+
+42They that are right-eous shall re-joice,
+when they the same shall see;
+And, as a-sha-med, stop her mouth
+shall all in-iq-ui-ty.
+
+43Who-so is wise, and will these things
+ob-serve, and them re-cord,
+Ev'n they shall un-der-stand the love
+and kind-ness of the Lord.
+

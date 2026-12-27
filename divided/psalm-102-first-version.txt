@@ -1,0 +1,142 @@
+# Psalm 102 — Common Meter (8.6.8.6)
+# First Version.
+# A Prayer of the afflicted, when he is overwhelmed, and poureth out his complaint before the Lord.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O Lord, un-to my pray'r give ear,
+my cry let come to thee;
+2And in the day of my dis-tress
+hide not thy face from me.
+
+Give ear to me; what time I call,
+to an-swer me make haste:
+3For, as an hearth, my bones are burnt,
+my days, like smoke, do waste.
+
+4My heart with-in me smit-ten is,
+and it is withered
+Like ver-y grass; so that I do
+for-get to eat my bread.
+
+5By rea-son of my groan-ing voice
+my bones cleave to my skin.
+6Like pel-i-can in wil-der-ness
+for-sa-ken I have been:
+
+I like an owl in des-ert am,
+that night-ly there doth moan;
+7I watch, and like a spar-row am
+on the house-top a-lone.
+
+8My bitter en'mies all the day ?
+reproaches cast on me; ?
+And, being mad at me, with rage ?
+against me sworn they be. ?
+
+9For why? I ashes eaten have ?
+like bread, in sorrows deep; ?
+My drink I also mingled have ?
+with tears that I did weep. ?
+
+10Thy wrath and indignation ?
+did cause this grief and pain; ?
+For thou hast lift me up on high, ?
+and cast me down again. ?
+
+11My days are like unto a shade, ?
+which doth declining pass; ?
+And I am dry'd and withered, ?
+ev'n like unto the grass. ?
+
+12But thou, Lord, everlasting art, ?
+and thy remembrance shall ?
+Continually endure, ?
+and be to generations all. ?
+
+13Thou shalt arise, and mercy have ?
+upon thy Sion yet; ?
+The time to favour her is come, ?
+the time that thou hast set.
+
+14For in her rubbish and her stones ?
+thy servants pleasure take; ?
+Yea, they the very dust thereof ?
+do favour for her sake. ?
+
+15So shall the heathen people fear ?
+the Lord's most holy name; ?
+And all the kings on earth shall dread
+thy glo-ry and thy fame.
+
+16When Si-on by the might-y Lord
+built up a-gain shall be,
+In glo-ry then and maj-es-ty
+to men ap-pear shall he.
+
+17The pray-er of the des-ti-tute
+he sure-ly will re-gard;
+Their pray-er will he not des-pise,
+by him it shall be heard.
+
+18For gen-er-a-tions yet to come
+this shall be on re-cord:
+So shall the peo-ple that shall be
+cre-at-ed praise the Lord.
+
+19He from his sanc-tu-ar-y's height
+hath down-ward cast his eye;
+And from his glo-rious throne in heav'n
+the Lord the earth did spy;
+
+20That of the mourn-ful pris-on-er
+the groan-ings he might hear,
+To set them free that un-to death
+by men ap-point-ed are:
+
+21That they in Si-on may de-clare
+the Lord's most ho-ly name,
+And pub-lish in Je-ru-sa-lem
+the prais-es of the same;
+
+22When as the peo-ple gath-er shall
+in troops with one ac-cord,
+When king-doms shall as-sem-bled be
+to serve the high-est Lord.
+
+23My wont-ed strength and force he hath
+a-bat-ed in the way,
+And he my days hath short-en-ed:
+24Thus there-fore did I say,
+
+My God, in mid-time of my days
+take thou me not a-way:
+From age to age e-ter-nal-ly
+thy years en-dure and stay.
+
+25The firm foun-da-tion of the earth
+of old time thou hast laid;
+The heav-ens al-so are the work
+which thine own hands have made.
+
+26Thou shalt for ev-er-more en-dure,
+but they shall per-ish all;
+Yea, ev-'ry one of them wax old,
+like to a gar-ment, shall:
+
+Thou, as a ves-ture, shalt them change,
+and they shall chang-ed be:
+27But thou the same art,
+and thy years are to e-ter-ni-ty.
+
+28The child-ren of thy ser-vants shall
+con-tin-u-ally en-dure;
+And in thy sight, O Lord, their seed
+shall be es-tab-lish'd sure.
+

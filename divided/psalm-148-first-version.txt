@@ -1,0 +1,56 @@
+# Psalm 148 — Common Meter (8.6.8.6)
+# First Version.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Praise God. From heav-ens praise the Lord,
+in heights praise to him be.
+2All ye his an-gels, praise ye him;
+his hosts all, praise him ye.
+
+3O praise ye him, both sun and moon,
+praise him, all stars of light.
+4Ye heav'ns of heav'ns him praise, and floods
+above the heavens' height. ?
+
+5Let all the creatures praise the name ?
+of our almighty Lord: ?
+For he commanded, and they were ?
+created by his word. ?
+
+6He also, for all times to come, ?
+hath them establish'd sure; ?
+He hath appointed them a law, ?
+which ever shall endure. ?
+
+7Praise ye JEHOVAH from the earth, ?
+dragons, and ev'ry deep: ?
+8Fire, hail, snow, va-pour, storm-y wind,
+his word that ful-ly keep.
+
+9All hills and moun-tains, fruit-ful trees,
+and all ye ce-dars high:
+10Beasts, and all cat-tle, creep-ing things,
+and all ye birds that fly.
+
+11Kings of the earth, all na-ti-ons,
+prin-ces, earth's judg-es all:
+12Both young men, yea, and mai-dens too,
+old men, and chil-dren small.
+
+13Let them God's name praise; for his name
+a-lone is ex-cel-lent:
+His glo-ry reach-eth far a-bove
+the earth and fir-ma-ment.
+
+14His peo-ple's horn, the praise of all
+his saints, ex-al-teth he;
+Ev'n Is-r'el's seed, a peo-ple near
+to him. The Lord praise ye.
+

@@ -1,0 +1,93 @@
+# Psalm 143 — 66.66.D
+# Second Version.
+# A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: 66 66 D
+# shape: 6 6 6 6 6 6 6 6
+1Oh, hear my pray-er, Lord,
+And un-to my de-sire
+To bow thine ear ac-cord,
+I hum-bly thee re-quire;
+And, in thy faith-ful-ness,
+Un-to me ans-wer make,
+And, in thy right-eous-ness,
+U-pon me pi-ty take.
+
+2In judg-ment en-ter not
+With me thy ser-vant poor;
+For why, this well I wot,
+No si-nner can en-dure
+The sight of thee, O God:
+If thou his deeds shalt try,
+He dare make none a-bode
+Him-self to jus-ti-fy.
+
+3Be-hold, the cru-el foe
+Me per-se-cutes with spite,
+My soul to o-ver-throw:
+Yea, he my life down quite
+Un-to the ground hath smote,
+And made me dwell full low
+In dark-ness, as for-got,
+Or men dead long a-go.
+
+4There-fore my sp'rit much vex'd,
+O'erwhelm'd is me within; ?
+My heart right sore per-plex'd
+And des-o-late hath been.
+5Yet I do call to mind
+What an-cient days re-cord,
+Thy works of ev'ry kind
+I think up-on, O Lord.
+
+6Lo, I do stretch my hands
+To thee, my help a-lone;
+For thou well un-der-stands
+All my com-plaint and moan:
+My thirst-ing soul de-sires,
+And long-eth aft-er thee,
+As thirst-y ground re-quires
+With rain re-fresh'd to be.
+
+7Lord, let my pray'r pre-vail,
+To ans-wer it make speed;
+For, lo, my sp'rit doth fail:
+Hide not thy face in need;
+Lest I be like to those
+That do in dark-ness sit,
+Or him that down-ward goes
+In-to the dread-ful pit.
+
+8Be-cause I trust in thee,
+O Lord, cause me to hear
+Thy loving-kindness free, ?
+When morn-ing doth ap-pear:
+Cause me to know the way
+Where-in my path should be;
+For why, my soul on high
+I do lift up to thee.
+
+9From my fierce en-e-my
+In safe-ty do me guide,
+Be-cause I flee to thee,
+Lord, that thou may'st me hide.
+10My God a-lone art thou,
+Teach me thy right-eous-ness:
+Thy Sp'rit's good, lead me to
+The land of up-right-ness.
+
+11O Lord, for thy name's sake,
+Be pleas'd to quic-ken me;
+And, for thy truth, forth take
+My soul from mis-er-y.
+12And of thy grace de-stroy
+My foes, and put to shame
+All who my soul an-noy;
+For I thy serv-ant am.
+

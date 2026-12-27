@@ -1,0 +1,61 @@
+# Psalm 16 — Common Meter (8.6.8.6)
+# Michtam of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Lord, keep me; for I trust in thee.
+2To God thus was my speech,
+Thou art my Lord; and un-to thee
+my good-ness doth not reach:
+
+3To saints on earth, to th' ex-cel-lent,
+where my de-light's all plac'd.
+4Their sor-rows shall be mul-ti-ply'd
+to o-ther gods that haste:
+
+Of their drink-offerings of blood ?
+I will no off 'ring make;
+Yea, nei-ther I their ver-y names
+up in my lips will take.
+
+5God is of mine in-her-i-tance
+and cup the por-tion;
+The lot that fall-en is to me
+thou dost main-tain a-lone.
+
+6Un-to me hap-pi-ly the lines
+in pleas-ant pla-ces fell;
+Yea, the in-her-i-tance I got
+in beau-ty doth ex-cel.
+
+7I bless the Lord, be-cause he doth
+by coun-sel me con-duct;
+And in the sea-sons of the night
+my reins do me in-struct.
+
+8Be-fore me still the Lord I set:
+sith it is so that he
+Doth ev-er stand at my right hand,
+I shall not mov-ed be.
+
+9Be-cause of this my heart is glad,
+and joy shall be ex-prest
+Ev'n by my glo-ry; and my flesh
+in con-fi-dence shall rest.
+
+10Be-cause my soul in grave to dwell
+shall not be left by thee;
+Nor wilt thou give thine Ho-ly One
+cor-rup-ti-on to see.
+
+11Thou wilt me shew the path of life:
+of joys there is full store
+Be-fore thy face; at thy right hand
+are plea-sures ev-er-more.
+

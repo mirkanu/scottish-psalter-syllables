@@ -1,0 +1,46 @@
+# Psalm 53 — Common Meter (8.6.8.6)
+# To the chief Musician upon Mahalath, Maschil, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1That there is not a God, the fool
+doth in his heart con-clude:
+They are cor-rupt, their works are vile,
+not one of them doth good.
+
+2The Lord up-on the sons of men
+from heav'n did cast his eyes,
+To see if an-y one there was
+that sought God, and was wise.
+
+3They al-to-geth-er fil-thy are,
+they all are back-ward gone;
+And there is none that do-eth good,
+no, not so much as one.
+
+4These work-ers of in-iq-ui-ty,
+do they not know at all,
+That they my peo-ple eat as bread,
+and on God do not call?
+
+5Ev'n there they were a-fraid, and stood
+with trem-bling, all dis-may'd,
+Where-as there was no cause at all
+why they should be a-fraid:
+
+For God his bones that thee be-sieg'd
+hath scat-ter'd all a-broad;
+Thou hast con-found-ed them, for they
+des-pised are of God.
+
+6Let Isr'el's help from Sion come:
+when back the Lord shall bring
+His cap-tives, Ja-cob shall re-joice,
+and Is-ra-el shall sing.
+

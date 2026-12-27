@@ -1,0 +1,36 @@
+# Psalm 130 — Common Meter (8.6.8.6)
+# A Song of degrees.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Lord, from the depths to thee I cry'd.
+2My voice, Lord, do thou hear:
+Un-to my sup-pli-ca-tion's voice
+give an at-ten-tive ear.
+
+3Lord, who shall stand, if thou, O Lord,
+should'st mark in-iq-ui-ty?
+4But yet with thee for-give-ness is,
+that fear'd thou may-est be.
+
+5I wait for God, my soul doth wait,
+my hope is in his word.
+6More than they that for mor-ning watch,
+my soul waits for the Lord;
+
+I say, more than they that do watch
+the mor-ning light to see.
+7Let Is-ra-el hope in the Lord,
+for with him mer-cies be;
+
+And plen-te-ous redemp-tion
+is ev-er found with him.
+8And from all his in-iq-ui-ties
+he Is-r'el shall re-deem.
+

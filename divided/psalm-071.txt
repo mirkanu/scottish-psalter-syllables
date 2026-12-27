@@ -1,0 +1,115 @@
+# Psalm 71 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O Lord, my hope and con-fi-dence
+is plac'd in thee a-lone;
+Then let thy ser-vant nev-er be
+put to con-fu-si-on.
+
+2And let me, in thy right-eous-ness,
+from thee de-liv-rance have;
+Cause me es-cape, in-cline thine ear un-to me,
+and me save.
+
+3Be thou my dwell-ing-rock, to which
+I ev-er may re-sort:
+Thou gav'st com-mand-ment me to save,
+for thou'rt my rock and fort.
+
+4Free me, my God, from wi-cked hands,
+hands cru-el and un-just:
+5For thou, O Lord God, art my hope,
+and from my youth my trust.
+
+6Thou from the womb didst hold me up;
+thou art the same that me
+Out of my moth-er's bow-els took;
+I ev-er will praise thee.
+
+7To ma-ny I a won-der am;
+but thou'rt my ref-uge strong.
+8Fill'd let my mouth be with thy praise
+and hon-our all day long.
+
+9O do not cast me off, when as
+old age doth over-take me;
+And when my strength de-cay-ed is,
+then do not thou forsake me.
+
+10For those that are mine en-e-mies
+a-gainst me speak with hate;
+And they to-geth-er coun-sel take
+that for my soul lay wait.
+
+11They said, God leaves him; him pur-sue
+and take: none will him save.
+12Be thou not far from me, my God:
+thy speed-y help I crave.
+
+13Con-found, con-sume them, that un-to
+my soul are en-e-mies:
+Cloth'd be they with re-proach and shame
+that do my hurt de-vise.
+
+14But I with ex-pec-ta-ti-on
+will hope con-tin-u-ally;
+And yet with prais-es more and more
+I will thee mag-ni-fy.
+
+15Thy jus-tice and sal-va-tion
+my mouth a-broad shall show,
+Ev'n all the day; for I there-of
+the num-bers do not know.
+
+16And I will con-stant-ly go on
+in strength of God the Lord;
+And thine own right-eous-ness, ev'n thine
+a-lone, I will re-cord.
+
+17For ev-en from my youth, O God,
+by thee I have been taught;
+And hitherto I have declar'd ?
+the won-ders thou hast wrought.
+
+18And now, Lord, leave me not, when I
+old and gray-head-ed grow:
+Till to this age thy strength and pow'r
+to all to come I show.
+
+19And thy most per-fect right-eous-ness
+O Lord, is ver-y high,
+Who hast so great things done: O God,
+who is like unto thee? ?
+
+20Thou, Lord, who great adversities, ?
+and sore, to me didst show,
+Shalt quicken, and bring me again ?
+from depths of earth below. ?
+
+21My greatness and my pow'r thou wilt ?
+increase, and far extend: ?
+On ev'ry side against all grief ?
+thou wilt me comfort send. ?
+
+22Thee, ev'n thy truth, I'll also praise, ?
+my God, with psaltery: ?
+Thou Holy One of Israel, ?
+with harp I'll sing to thee.
+
+23My lips shall much rejoice in thee, ?
+when I thy praises sound; ?
+My soul, which thou redeemed hast,
+in joy shall much a-bound.
+
+24My tongue thy jus-tice shall pro-claim,
+con-tin-uing all day long;
+For they con-found-ed are, and sham'd,
+that seek to do me wrong.
+

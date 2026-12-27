@@ -1,0 +1,36 @@
+# Psalm 3 — Common Meter (8.6.8.6)
+# A Psalm of David, when he fled from Absalom his son.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O Lord, how are my foes increas'd? ?
+against me many rise. ?
+2Many say of my soul, For him ?
+in God no succour lies. ?
+
+3Yet thou my shield and glory art, ?
+th' uplifter of mine head. ?
+4I cry'd, and, from his holy hill, ?
+the Lord me answer made. ?
+
+5I laid me down and slept; I wak'd;
+for God sustained me. ?
+6I will not fear though thousands ten ?
+set round against me be. ?
+
+7Arise, O Lord; save me, my God; ?
+for thou my foes hast stroke
+All on the cheek-bone, and the teeth ?
+of wicked men hast broke. ?
+
+8Salvation doth appertain ?
+un-to the Lord a-lone:
+Thy bless-ing, Lord, for ev-er-more
+thy peo-ple is u-pon.
+

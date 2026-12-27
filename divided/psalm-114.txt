@@ -1,0 +1,40 @@
+# Psalm 114 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1When Isr-'el out of E-gypt went,
+and did his dwell-ing change,
+When Ja-cob's house went out from those
+that were of lan-guage strange,
+
+2He Ju-dah did his sanc-tu-ar-y,
+his king-dom Isr-el make:
+3The sea it saw, and quick-ly fled,
+Jor-dan was driv-en back.
+
+4Like rams the moun-tains, and like lambs
+the hills skipp'd to and fro.
+5O sea, why fledd'st thou? Jor-dan, back
+why wast thou driv-en so?
+
+6Ye moun-tains great, where-fore was it
+that ye did skip like rams?
+And where-fore was it, lit-tle hills,
+that ye did leap like lambs?
+
+7O at the pre-sence of the Lord,
+earth, trem-ble thou for fear,
+While as the pre-sence of the God
+of Ja-cob doth ap-pear:
+
+8Who from the hard and sto-ny rock
+did stand-ing wa-ter bring;
+And by his pow'r did turn the flint
+in-to a wa-ter-spring.
+

@@ -1,0 +1,100 @@
+# Psalm 10 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Where-fore is it that thou, O Lord,
+dost stand from us a-far?
+And where-fore hid-est thou thy-self,
+when times so trou-b-lous are?
+
+2The wi-cked in his loft-i-ness
+doth per-se-cute the poor:
+In these de-vi-ces they have fram'd
+let them be ta-ken sure.
+
+3The wi-cked of his heart's de-sire
+doth talk with boast-ing great;
+He bless-eth him that's co-ve-tous,
+whom yet the Lord doth hate.
+
+4The wi-cked, through his pride of face,
+on God he doth not call;
+And in the coun-sels of his heart
+the Lord is not at all.
+
+5His ways they al-ways griev-ous are;
+thy judg-ments from his sight
+Re-moved are: at all his foes
+he puff-eth with des-pight.
+
+6With-in his heart he thus hath said,
+I shall not mov-ed be;
+And no ad-ver-si-ty at all
+shall ev-er come to me.
+
+7His mouth with curs-ing, fraud, de-ceit,
+is fill'd a-bun-dant-ly;
+And un-der-neath his tongue there is
+mis-chief and van-i-ty.
+
+8He close-ly sits in vil-lages;
+he slays the in-no-cent:
+A-gainst the poor that pass him by
+his cru-el eyes are bent.
+
+9He, li-on-like, lurks in his den;
+he waits the poor to take;
+And when he draws him in his net,
+his prey he doth him make.
+
+10Himself he humbleth very low, ?
+he croucheth down withal, ?
+That so a multitude of poor ?
+may by his strong ones fall.
+
+11He thus hath said within his heart, ?
+The Lord hath quite forgot; ?
+He hides his countenance, and he ?
+for ever sees it not. ?
+
+12O Lord, do thou arise; O God, ?
+lift up thine hand on high:
+Put not the meek afflicted ones ?
+out of thy mem-o-ry.
+
+13Why is it that the wi-cked man
+thus doth the Lord de-spise?
+Be-cause that God will it re-quire
+he in his heart de-nies.
+
+14Thou hast it seen; for their misch-ief
+and spite thou wilt re-pay:
+The poor com-mits him-self to thee;
+thou art the or-phan's stay.
+
+15The arm break of the wi-cked man,
+and of the e-vil one;
+Do thou seek out his wick-ed-ness,
+un-til thou find-est none.
+
+16The Lord is King through a-ges all,
+ev'n to e-ter-ni-ty;
+The hea-then peo-ple from his land
+are per-ish'd ut-ter-ly.
+
+17O Lord, of those that hum-ble are
+thou the de-sire didst hear;
+Thou wilt pre-pare their heart, and thou
+to hear wilt bend thine ear;
+
+18To judge the fa-ther-less, and those
+that are op-pres-sed sore;
+That man, that is but sprung of earth,
+may them op-press no more.
+

@@ -1,0 +1,56 @@
+# Psalm 28 — Common Meter (8.6.8.6)
+# A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1To thee I'll cry, O Lord, my rock;
+hold not thy peace to me;
+Lest like those that to pit de-scend
+I by thy si-lence be.
+
+2The voice hear of my hum-ble pray'rs,
+when unto thee I cry; ?
+When to thine ho-ly or-a-cle
+I lift mine hands on high.
+
+3With ill men draw me not a-way
+that work in-iq-ui-ty;
+That speak peace to their friends, while in
+their hearts doth mis-chief lie.
+
+4Give them ac-cord-ing to their deeds
+and ills en-deav-oured:
+And as their han-dy-works de-serve,
+to them be ren-der-ed.
+
+5God shall not build, but them de-stroy,
+who would not un-der-stand
+The Lord's own works, nor did re-gard
+the do-ing of his hand.
+
+6For ev-er bless-ed be the Lord,
+for gra-cious-ly he heard
+The voice of my pe-ti-tions,
+and pray-ers did re-gard.
+
+7The Lord's my strength and shield; my heart
+up-on him did re-ly;
+And I am hel-ped: hence my heart
+doth joy ex-ceed-ing-ly,
+
+And with my song I will him praise.
+8Their strength is God a-lone:
+He al-so is the sav-ing strength
+of his an-oint-ed one.
+
+9O thine own peo-ple do thou save,
+bless thine in-her-i-tance;
+Them al-so do thou feed, and them
+for ev-er-more ad-vance.
+

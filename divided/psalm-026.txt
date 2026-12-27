@@ -1,0 +1,56 @@
+# Psalm 26 — Common Meter (8.6.8.6)
+# A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Judge me, O Lord, for I have walk'd
+in mine in-teg-ri-ty:
+I trust-ed al-so in the Lord;
+slide there-fore shall not I.
+
+2Ex-am-ine me, and do me prove;
+try heart and reins, O God:
+3For thy love is be-fore mine eyes,
+thy truth's paths I have trode.
+
+4With per-sons vain I have not sat,
+nor with dis-sem-blers gone:
+5Th' as-sem-bly of ill men I hate;
+to sit with such I shun.
+
+6Mine hands in in-no-cence, O Lord,
+I'll wash and pu-ri-fy;
+So to thine ho-ly al-tar go,
+and com-pass it will I:
+
+7That I, with voice of thanks-giv-ing,
+may pub-lish and de-clare,
+And tell of all thy might-y works,
+that great and won-drous are.
+
+8The hab-i-ta-tion of thy house,
+Lord, I ha-ve loved well;
+Yea, in that place I do de-light
+where doth thine hon-our dwell.
+
+9With sin-ners gath-er not my soul,
+and such as blood would spill:
+10Whose hands mis-chie-vous plots, right hand
+cor-rupt-ing bribes do fill.
+
+11But as for me, I will walk on
+in mine in-teg-ri-ty:
+Do thou re-deem me, and, O Lord,
+be mer-ci-ful to me.
+
+12My foot u-pon an e-ven place
+doth stand with sted-fast-ness:
+With-in the con-gre-ga-ti-ons
+th' E-ter-nal I will bless.
+

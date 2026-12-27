@@ -1,0 +1,87 @@
+# Psalm 145 — Long Meter (8.8.8.8)
+# Second Version.
+# David's Psalm of praise.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: LM (long meter, 88 88)
+# shape: 8 8 8 8
+1O Lord, thou art my God and King;
+Thee will I mag-ni-fy and praise:
+I will thee bless, and glad-ly sing
+Unto thy holy name always. ?
+
+2Each day I rise I will thee bless,
+And praise thy name time with-out end.
+3Much to be praised, and great God is;
+His great-ness none can com-pre-hend.
+
+4Race shall thy works praise un-to race,
+The might-y acts show done by thee.
+5I will speak of the glo-rious grace,
+And ho-nor of thy maj-es-ty;
+
+Thy won-drous works I will re-cord.
+6By men the might shall be ex-tolled
+Of all thy dread-ful acts, O Lord:
+And I thy great-ness will un-fold.
+
+7They ut-ter shall a-bun-dant-ly
+The mem’-ry of thy good-ness great;
+And shall sing prais-es cheer-ful-ly,
+Whilst they thy right-eous-ness re-late.
+
+8The Lord our God is gra-ci-ous,
+Com-pas-sion-ate is he al-so;
+In mer-cy he is plen-te-ous,
+But un-to wrath and an-ger slow.
+
+9Good un-to all men is the Lord:
+O’er all his works his mer-cy is.
+10Thy works all praise to thee af-ford:
+Thy saints, O Lord, thy name shall bless.
+
+11The glo-ry of thy king-dom show
+Shall they, and of thy pow-er tell:
+12That so men’s sons his deeds may know,
+His king-dom’s grace that doth ex-cel.
+
+13Thy king-dom hath none end at all,
+It doth through ag-es all re-main.
+14The Lord up-hold-eth all that fall,
+The cast-down rais-eth up a-gain.
+
+15The eyes of all things, Lord, at-tend,
+And on thee wait that here do live,
+And thou, in sea-son due, dost send
+Suf-fi-cient food them to re-lieve.
+
+16Yea, thou thine hand dost o-pen wide,
+And ev-ry thing dost sat-is-fy
+That lives, and doth on earth a-bide,
+Of thy great lib-er-al-i-ty.
+
+17The Lord is just in his ways all,
+And ho-ly in his works each one.
+18He’s near to all that on him call,
+Who call in truth on him a-lone.
+
+19God will the just de-sire ful-fill
+Of such as do him fear and dread:
+Their cry re-gard, and hear he will,
+And save them in the time of need.
+
+20The Lord pre-serves all, more and less,
+That bear to him a lov-ing heart:
+But work-ers all of wick-ed-ness
+De-stroy will he, and clean sub-vert.
+
+21There-fore my mouth and lips I'll frame
+To speak the prais-es of the Lord:
+To mag-ni-fy his ho-ly name
+For ev-er let all flesh ac-cord.
+

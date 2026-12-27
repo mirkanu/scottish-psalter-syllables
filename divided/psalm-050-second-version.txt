@@ -1,0 +1,122 @@
+# Psalm 50 — Common Meter (8.6.8.6)
+# First Version.
+# A Psalm of Asaph.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1The might-y God, the Lord, hath spoke,
+and call'd the earth u-pon,
+Ev'n from the ris-ing of the sun
+un-to his go-ing down.
+
+2From out of Si-on, his own hill,
+where the per-fec-tion high
+Of beau-ty is, from thence the Lord
+hath shined glo-ri-ous-ly.
+
+3Our God shall come, and shall no more
+be si-lent, but speak out;
+Be-fore him fire shall waste, great storms
+shall com-pass him a-bout.
+
+4He to the heav-ens from a-bove,
+and to the earth be-low,
+Shall call, that he his judg-ments may
+be-fore his peo-ple show.
+
+5Let all my saints to-geth-er be
+un-to me gath-er-ed;
+Those that by sac-ri-fice with me
+a cov-e-nant have made.
+
+6And then the heav-ens shall de-clare
+his right-eous-ness a-broad;
+Be-cause the Lord him-self doth come;
+none else is judge but God.
+
+7Hear, O my peo-ple, and I'll speak;
+O Is-ra-el by name,
+A-gainst thee I will tes-ti-fy;
+God, ev'n thy God, I am.
+
+8I for thy sac-ri-fic-es few
+re-prove thee nev-er will,
+Nor for burnt-off 'rings to have been
+be-fore me of-fer'd still.
+
+9I'll take no bul-lock nor he-goats
+from house nor folds of thine:
+10For beasts of for-ests, cat-tle all
+on thou-sand hills, are mine.
+
+11The fowls are all to me well known
+that moun-tains high do yield;
+And I do chal-lenge as mine own
+the wild beasts of the field.
+
+12If I were hun-gry, I would not
+to thee for need com-plain;
+For earth, and all its ful-ness, doth
+to me of right per-tain.
+
+13That I to eat the flesh of bulls
+take plea-sure dost thou think?
+Or that I need, to quench my thirst,
+the blood of goats to drink?
+
+14Nay, ra-ther un-to me, thy God,
+thanks-giv-ing of-fer thou:
+To the most High per-form thy word,
+and ful-ly pay thy vow:
+
+15And in the day of trou-ble great
+see that thou call on me;
+I will de-liv-er thee, and thou
+my name shalt glo-ri-fy.
+
+16But God un-to the wi-cked saith,
+Why should'st thou men-tion make
+Of my com-mands? how dar'st thou in
+thy mouth my cov'nant take?
+
+17Sith it is so that thou dost hate
+all good in-struc-tion;
+And sith thou cast'st be-hind thy back,
+and slight'st my words each one.
+
+18When thou a thief didst see, then straight
+thou join'dst with him in sin,
+And with the vile a-dul-ter-ers
+thou hast part-ak-er been.
+
+19Thy mouth to e-vil thou dost give,
+thy tongue de-ceit doth frame
+20Thou sitt'st, and 'gainst thy broth-er speak'st,
+thy moth-er's son to shame.
+
+21These things thou wick-ed-ly hast done,
+and I have si-lent been:
+Thou thought'st that I was like thy-self,
+and did ap-prove thy sin;
+
+But I will sharp-ly thee re-prove,
+and I will or-der right
+Thy sins and thy trans-gres-si-ons
+in pres-ence of thy sight.
+
+22Con-sid-er this, and be a-fraid,
+ye that for-get the Lord,
+Lest I in pie-ces tear you all,
+when none can help af-ford.
+
+23Who off'reth praise me glor-i-fies:
+I will shew God's sal-vation
+To him that or-der-eth a-right
+his life and con-ver-sa-tion.
+

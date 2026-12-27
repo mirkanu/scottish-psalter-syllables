@@ -1,0 +1,91 @@
+# Psalm 27 — Common Meter (8.6.8.6)
+# A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1The Lord's my light and sav-ing health,
+who shall make me dis-may'd?
+My life's strength is the Lord, of whom
+then shall I be a-fraid?
+
+2When as mine en-e-mies and foes,
+most wi-cked per-sons all,
+To eat my flesh a-gainst me rose,
+they stum-bled and did fall.
+
+3A-gainst me though an host en-camp,
+my heart yet fear-less is:
+Though war a-gainst me rise, I will
+be con-fi-dent in this.
+
+4One thing I of the Lord de-sir'd,
+and will seek to ob-tain,
+That all days of my life I may
+with-in God's house re-main;
+
+That I the beau-ty of the Lord
+be-hold may and ad-mire,
+And that I in his ho-ly place
+may rev'rently enquire. ?
+
+5For he in his pav-i-lion shall
+me hide in e-vil days;
+In se-cret of his tent me hide,
+and on a rock me raise.
+
+6And now, ev'n at this pres-ent time,
+mine head shall lift-ed be
+A-bove all those that are my foes,
+and round en-com-pass me:
+
+There-fore un-to his ta-ber-nacle
+I'll sac-rif-i-ces bring
+Of joy-ful-ness; I'll sing, yea, I
+to God will prais-es sing.
+
+7O Lord, give ear un-to my voice,
+when I do cry to thee;
+U-pon me al-so mer-cy have,
+and do thou ans-wer me.
+
+8When thou didst say, Seek ye my face,
+then un-to thee re-ply
+Thus did my heart, A-bove all things
+thy face, Lord, seek will I.
+
+9Far from me hide not thou thy face;
+put not a-way from thee
+Thy ser-vant in thy wrath: thou hast
+an help-er been to me.
+
+O God of my sal-va-tion,
+leave me not, nor for-sake:
+10Though me my pa-rents both should leave,
+the Lord will me up take.
+
+11O Lord, in-struct me in thy way,
+to me a lea-der be
+In a plain path, be-cause of those
+that hat-red bear to me.
+
+12Give me not to mine en-mies' will;
+for wit-nes-ses that lie
+A-gainst me ri-sen are, and such
+as breathe out cru-el-ty.
+
+13I faint-ed had, un-less that I
+be-lieved had to see
+The Lord's own good-ness in the land
+of them that liv-ing be.
+
+14Wait on the Lord, and be thou strong,
+and he shall strength af-ford
+Un-to thine heart; yea, do thou wait,
+I say, up-on the Lord.
+

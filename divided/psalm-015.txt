@@ -1,0 +1,36 @@
+# Psalm 15 — Common Meter (8.6.8.6)
+# A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1With-in thy tab-er-nac-le, Lord,
+who shall a-bide with thee?
+And in thy high and ho-ly hill
+who shall a dwell-er be?
+
+2The man that wal-keth up-right-ly,
+and wor-keth right-eous-ness,
+And as he think-eth in his heart,
+so doth he truth ex-press.
+
+3Who doth not sland-er with his tongue,
+nor to his friend doth hurt;
+Nor yet a-gainst his neigh-bour doth
+take up an ill re-port.
+
+4In whose eyes vile men are de-spis'd;
+but those that God do fear
+He ho-nou-reth; and chan-geth not,
+though to his hurt he swear.
+
+5His coin puts not to u-sur-y,
+nor take re-ward will he
+A-gainst the guilt-less. Who doth
+thus shall ne-ver moved be.
+

@@ -1,0 +1,56 @@
+# Psalm 56 — Common Meter (8.6.8.6)
+# To the chief Musician upon Jonath-elem-rechokim, Michtam of David, when the Philistines took him in Gath.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Shew mer-cy, Lord, to me, for man
+would swal-low me out-right;
+He me oppresseth, while he doth ?
+a-gainst me dai-ly fight.
+
+2They dai-ly would me swal-low up
+that hate me spite-ful-ly;
+For they be ma-ny that do fight
+a-gainst me, O most High.
+
+3When I'm a-fraid I'll trust in thee:
+4In God I'll praise his word;
+I will not fear what flesh can do,
+my trust is in the Lord.
+
+5Each day they wrest my words; their thoughts
+'gainst me are all for ill.
+6They meet, they lurk, they mark my steps,
+wait-ing my soul to kill.
+
+7But shall they by in-iq-ui-ty
+es-cape thy judg-ments so?
+O God, with in-dig-na-tion down
+do thou the peo-ple throw.
+
+8My wand'rings all what they have been
+thou know'st, their num-ber took;
+In-to thy bot-tle put my tears:
+are they not in thy book?
+
+9My foes shall, when I cry, turn back;
+I know't, God is for me.
+10In God his word I'll praise; his word
+in God shall prais-ed be.
+
+11In God I trust; I will not fear
+what man can do to me.
+12Thy vows up-on me are, O God:
+I'll ren-der praise to thee.
+
+13Wilt thou not, who from death me sav'd,
+my feet from falls keep free,
+To walk be-fore God in the light
+of those that liv-ing be?
+

@@ -1,0 +1,91 @@
+# Psalm 7 — Common Meter (8.6.8.6)
+# Shiggaion of David, which he sang unto the Lord, concerning the words of Cush the Benjamite.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O Lord my God, in thee do I
+my confidence repose: ?
+Save and deliver me from all ?
+my persecuting foes; ?
+
+2Lest that the enemy my soul ?
+should, like a lion, tear, ?
+In pieces rending it, while there ?
+is no deliverer. ?
+
+3O Lord my God, if it be so
+that I committed this; ?
+If it be so that in my hands
+i-niq-ui-ty there is:
+
+4If I rewarded ill to him
+that was at peace with me;
+(Yea, ev'n the man that with-out cause
+my foe was I did free;)
+
+5Then let the foe pur-sue and take
+my soul, and my life thrust
+Down to the earth,
+and let him lay mine hon-our in the dust.
+
+6Rise in thy wrath, Lord, raise thy-self,
+for my foes rag-ing be;
+And, to the judg-ment which thou hast
+com-mand-ed, wake for me.
+
+7So shall th' as-sem-bly of thy folk
+a-bout en-com-pass thee:
+Thou, there-fore, for their sakes, re-turn
+un-to thy place on high.
+
+8The Lord he shall the peo-ple judge:
+my judge, JE-HO-VAH, be,
+Af-ter my right-eous-ness, and mine
+in-teg-ri-ty in me.
+
+9O let the wick-ed's ma-lice end;
+but sta-blish sted-fast-ly
+The right-eous: for the right-eous God
+the hearts and reins doth try.
+
+10In God, who saves th' up-right in heart,
+is my de-fence and stay.
+11God just men judg-eth, God is wroth
+with ill men ev-'ry day.
+
+12If he do not re-turn a-gain,
+then he his sword will whet;
+His bow he hath al-read-y bent,
+and hath it read-y set:
+
+13He also hath for him prepar'd ?
+the in-stru-ments of death;
+A-gainst the per-se-cut-ors he
+his shafts or-dain-ed hath.
+
+14Be-hold, he with in-iq-ui-ty
+doth trav-ail, as in birth;
+A mis-chief he con-ceived hath,
+and false-hood shall bring forth.
+
+15He made a pit and digg'd it deep,
+an-oth-er there to take;
+But he is fall'n in-to the ditch
+which he him-self did make.
+
+16U-pon his own head his mis-chief
+shall be re-tur-ned home;
+His vi'lent dealing also down ?
+on his own pate shall come.
+
+17Ac-cord-ing to his right-eous-ness
+the Lord I'll mag-ni-fy;
+And will sing praise un-to the name
+of God that is most high.
+

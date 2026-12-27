@@ -1,0 +1,51 @@
+# Psalm 61 — Common Meter (8.6.8.6)
+# To the chief Musician upon Neginoth, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O God, give ear un-to my cry;
+un-to my pray'r at-tend.
+2From th' ut-most cor-ner of the land
+my cry to thee I'll send.
+
+What time my heart is o-ver-whelm'd,
+and in per-plex-i-ty,
+Do thou me lead un-to the Rock
+that hi-gher is than I.
+
+3For thou hast for my ref-uge been
+a shel-ter by thy pow'r;
+And for de-fence a-gainst my foes
+thou hast been a strong tow'r.
+
+4With-in thy ta-bern-a-cle I
+for ev-er will a-bide;
+And un-der cov-ert of thy wings
+with con-fi-dence me hide.
+
+5For thou the vows that I did make,
+O Lord my God, didst hear:
+Thou hast giv'n me the her-i-tage
+of those thy name that fear.
+
+6A life pro-long'd for ma-ny days
+thou to the king shalt give;
+Like ma-ny gen-er-a-tions be
+the years which he shall live.
+
+7He in God's pres-ence his a-bode
+for ev-er-more shall have:
+O do thou truth and mer-cy both
+pre-pare, that may him save.
+
+8And so will I per-pet-u-al-ly
+sing praise un-to thy name;
+That hav-ing made my vows, I may
+each day per-form the same.
+

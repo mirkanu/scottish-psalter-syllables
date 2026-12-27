@@ -1,0 +1,186 @@
+# Psalm 68 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm or Song of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Let God arise, and scatterèd ?
+let all his en'mies be; ?
+And let all those that do him hate
+be-fore his pre-sence flee.
+
+2As smoke is driv'n, so drive thou them;
+as fire melts wax a-way,
+Be-fore God's face let wick-ed men
+so per-ish and de-cay.
+
+3But let the right-e-ous be glad:
+let them be-fore God's sight
+Be ver-y joy-ful; yea, let them
+re-joice with all their might.
+
+4To God sing, to his name sing praise;
+ex-tol him with your voice,
+That rides on heav'n, by his name Jah,
+be-fore his face re-joice.
+
+5Be-cause the Lord a fa-ther is
+un-to the fa-ther-less;
+God is the wid-ow's judge, with-in
+his place of ho-li-ness.
+
+6God doth the sol-i-tar-y set
+in fam'lies: and from bands
+The chain'd doth free; but reb-els do
+in-hab-it parched lands.
+
+7O God, what time thou didst go forth
+be-fore thy peo-ple's face;
+And when through the great wil-der-ness
+thy glo-rious march-ing was;
+
+8Then at God's pres-ence shook the earth,
+then drops from heav-en fell;
+This Sinai shook before the Lord, ?
+the God of Israel. ?
+
+9O God, thou to thine heritage ?
+didst send a plenteous rain, ?
+Whereby thou, when it weary was, ?
+didst it refresh again. ?
+
+10Thy congregation then did make ?
+their habitation there: ?
+Of thine own goodness for the poor, ?
+O God, thou didst prepare. ?
+
+11The Lord himself did give the word, ?
+the word abroad did spread; ?
+Great was the company of them ?
+the same who published. ?
+
+12Kings of great ar-mies foiled were,
+and forced to flee a-way;
+And wo-men, who re-mained at home,
+did dis-tri-bute the prey.
+
+13Though ye have lien a-mong the pots,
+like doves ye shall a-ppear,
+Whose wings with sil-ver, and with gold
+whose feath-ers cov-ered are.
+
+14When there th' Al-might-y scat-ter'd kings,
+like Sal-mon's snow 'twas white.
+15God's hill is like to Ba-shan hill,
+like Ba-shan hill for height.
+
+16Why do ye leap, ye moun-tains high?
+this is the hill where God
+De-sires to dwell; yea, God in it
+for aye will make a-bode.
+
+17God's char-iots twen-ty thou-sand are,
+thou-sands of an-gels strong;
+In's ho-ly place God is, as in
+mount Si-nai, them a-mong.
+
+18Thou hast, O Lord, most glo-ri-ous,
+as-cend-ed up on high;
+And in triumph vic-to-ri-ous led
+cap-tive cap-tiv-i-ty:
+
+Thou hast re-cei-ved gifts for men,
+for such as did re-bel;
+Yea, ev'n for them, that God the Lord
+in midst of them might dwell.
+
+19Blessed be the Lord, who is to us
+of our sal-va-tion God;
+Who dai-ly with his be-ne-fits
+us plen-teous-ly doth load.
+
+20He of sal-va-tion is the God,
+who is our God most strong;
+And un-to God the Lord from death
+the is-sues do be-long.
+
+21But sure-ly God shall wound the head
+of those that are his foes;
+The hai-ry scalp of him that still
+on in his tres-pass goes.
+
+22God said, My peo-ple I will bring
+a-gain from Ba-shan hill;
+Yea, from the sea's de-vour-ing depths
+them bring a-gain I will;
+
+23That in the blood of en-e-mies
+thy foot im-brued may be,
+And of thy dogs dipped in the same
+the tongues thou may-est see.
+
+24Thy go-ings they have seen, O God;
+the steps of ma-jes-ty
+Of my God, and my might-y King,
+with-in the sanc-tu-ary.
+
+25Be-fore went sing-ers, play-ers next
+on in-stru-ments took way;
+And them a-mong the dam-sels were
+that did on tim-brels play.
+
+26With-in the con-gre-ga-ti-ons
+bless God with one ac-cord:
+From Isr'el's foun-tain do ye bless
+and praise the might-y Lord.
+
+27With their prince, lit-tle Ben-ja-min,
+prin-ces and coun-cil there
+Of Ju-dah were, there Za-bu-lon's
+and Naph-t'li's prin-ces were.
+
+28Thy God com-mands thy strength; make strong
+what thou wrought'st for us, Lord.
+29For thy house at Jer-u-sa-lem
+kings shall thee gifts af-ford.
+
+30The spear-men's host, the mul-ti-tude
+of bulls, which fierce-ly look,
+Those calves which peo-ple have forth sent,
+O Lord our God, re-buke,
+
+Till ev-'ry one sub-mit him-self,
+and sil-ver pie-ces bring:
+The peo-ple that de-light in war
+dis-perse, O God and King.
+
+31Those that be prin-ces great shall then
+come out of E-gypt lands;
+And E-thi-o-pi-a to God
+shall soon stretch out her hands.
+
+32O all ye king-doms of the earth,
+sing prais-es to this King;
+For he is Lord that rul-eth all,
+un-to him prais-es sing.
+
+33To him that rides on heav-'ns of heav-'ns,
+which he of old did found;
+Lo, he sends out his voice, a voice
+in might that doth a-bound.
+
+34Strength un-to God do ye as-cribe;
+for his ex-cel-len-cy
+Is o-ver Is-ra-el, his strength
+is in the clouds most high.
+
+35Thou'rt from thy tem-ple dread-ful, Lord;
+Isr'el's own God is he,
+Who gives his peo-ple strength and pow'r:
+O let God bless-ed be.
+

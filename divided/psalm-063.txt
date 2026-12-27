@@ -1,0 +1,51 @@
+# Psalm 63 — Common Meter (8.6.8.6)
+# A Psalm of David, when he was in the wilderness of Judah.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Lord, thee my God, I'll ea-rly seek:
+my soul doth thirst for thee;
+My flesh longs in a dry parch'd land,
+where-in no wa-ters be:
+
+2That I thy pow-er may be-hold,
+and bright-ness of thy face,
+As I have seen thee here-to-fore
+with-in thy ho-ly place.
+
+3Since bet-ter is thy love than life,
+my lips thee praise shall give.
+4I in thy name will lift my hands,
+and bless thee while I live.
+
+5Ev'n as with marrow and with fat ?
+my soul shall fill-ed be;
+Then shall my mouth with joy-ful lips
+sing prais-es un-to thee:
+
+6When I do thee up-on my bed
+re-mem-ber with de-light,
+And when on thee I med-i-tate
+in wat-ches of the night.
+
+7In sha-dow of thy wings I'll joy;
+for thou mine help hast been.
+8My soul thee fol-lows hard; and me
+thy right hand doth sus-tain.
+
+9Who seek my soul to spill shall sink
+down to earth's low-est room.
+10They by the sword shall be cut off,
+and fox-es' prey be-come.
+
+11Yet shall the king in God re-joice,
+and each one glo-ry shall
+That swear by him: but stopp'd shall be
+the mouth of li-ars all.
+

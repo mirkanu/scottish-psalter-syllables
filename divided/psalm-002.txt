@@ -1,0 +1,55 @@
+# Psalm 2 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Why rage the hea-then? and vain things
+why do the peo-ple mind?
+2Kings of the earth do set them-selves,
+and prin-ces are com-bin'd,
+
+To plot a-gainst the Lord, and his
+A-noint-ed, say-ing thus,
+3Let us a-sun-der break their bands,
+and cast their cords from us.
+
+4He that in heav-en sits shall laugh;
+the Lord shall scorn them all.
+5Then shall he speak to them in wrath,
+in rage he vex them shall.
+
+6Yet, not-with-stand-ing,
+I have him to be my King ap-point-ed;
+And o-ver Sion, my ho-ly hill,
+I have him King a-noint-ed.
+
+7The sure de-cree I will de-clare:
+The Lord hath said to me,
+Thou art mine on-ly Son;
+this day I have be-got-ten thee.
+
+8Ask of me, and for her-i-tage
+the heath-en I'll make thine;
+And, for pos-ses-sion, I to thee
+will give earth's ut-most line.
+
+9Thou shalt, as with a weigh-ty rod
+of i-ron, break them all;
+And, as a pot-ter's sherd, thou shalt
+them dash in pie-ces small.
+
+10Now there-fore, kings, be wise;
+be taught, ye judg-es of the earth:
+11Serve God in fear, and see that
+ye join trem-bling with your mirth.
+
+12Kiss ye the Son, lest in his ire
+ye per-ish from the way,
+If once his wrath be-gin to burn:
+bless'd all that on him stay.
+

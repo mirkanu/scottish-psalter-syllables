@@ -1,0 +1,55 @@
+# Psalm 111 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Praise ye the Lord: with my whole heart
+I will God's praise de-clare,
+Where the as-sem-blies of the just
+and con-gre-ga-tions are.
+
+2The whole works of the Lord our God
+are great a-bove all meas-ure,
+Sought out they are of ev-'ry one
+that doth there-in take pleas-ure.
+
+3His work most hon-our-a-ble is,
+most glo-ri-ous and pure,
+And his un-taint-ed right-eous-ness
+for ev-er doth en-dure.
+
+4His works most won-der-ful he hath
+made to be thought up-on:
+The Lord is gra-cious,
+and he is full of com-pas-sion.
+
+5He giv-eth meat un-to all those
+that tru-ly do him fear;
+And ev-er-more his cov-e-nant
+he in his mind will bear.
+
+6He did the pow-er of his works
+un-to his peo-ple show,
+When he the hea-then's her-i-tage
+up-on them did be-stow.
+
+7His hand-y-works are truth and right;
+all his com-mands are sure:
+8And, done in truth and up-right-ness,
+they ev-er-more en-dure.
+
+9He sent red-emp-tion to his folk;
+his cov-e-nant for aye
+He did com-mand: ho-ly his name
+and rev'rend is al-way.
+
+10Wis-dom's be-gin-ning is God's fear:
+good un-der-stand-ing they
+Have all that his com-mands ful-fill:
+his praise en-dures for aye.
+

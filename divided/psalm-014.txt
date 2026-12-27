@@ -1,0 +1,41 @@
+# Psalm 14 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1That there is not a God, the fool
+doth in his heart con-clude:
+They are cor-rupt, their works are vile;
+not one of them doth good.
+
+2U-pon men's sons the Lord from heav'n
+did cast his eyes a-broad,
+To see if an-y un-der-stood,
+and did seek aft-er God.
+
+3They al-to-geth-er fil-thy are,
+they all a-side are gone;
+And there is none that do-eth good,
+yea, sure there is not one.
+
+4These work-ers of in-iq-ui-ty
+do they not know at all,
+That they my peo-ple eat as bread,
+and on God do not call?
+
+5There fear'd they much; for God is with
+the whole race of the just.
+6You shame the coun-sel of the poor,
+be-cause God is his trust.
+
+7Let Isr-'el's help from Si-on come:
+when back the Lord shall bring
+His cap-tives, Ja-cob shall re-joice,
+and Is-ra-el shall sing.
+

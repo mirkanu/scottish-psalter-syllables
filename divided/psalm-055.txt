@@ -1,0 +1,106 @@
+# Psalm 55 — Common Meter (8.6.8.6)
+# To the chief Musician on Neginoth, Maschil, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Lord, hear my pray'r, hide not thy-self
+from my en-treat-ing voice:
+2At-tend and hear me; in my plaint
+I mourn and make a noise.
+
+3Be-cause of th' en-my's voice, and for
+lewd men's op-pres-sion great:
+On me they cast in-iq-ui-ty,
+and they in wrath me hate.
+
+4Sore pain'd within me is my heart: ?
+death's ter-rors on me fall.
+5On me comes trem-bling, fear and dread
+o'erwhelmed me withal. ?
+
+6O that I, like a dove, had wings,
+said I, then would I flee
+Far hence, that I might find a place
+where I in rest might be.
+
+7Lo, then far off I wan-der would,
+and in the des-ert stay;
+8From wind-y storm and tem-pest I
+would haste to 'scape a-way.
+
+9O Lord, on them de-struc-tion bring,
+and do their tongues divide; ?
+For in the city violence ?
+and strife I have espy'd. ?
+
+10They day and night upon the walls ?
+do go about it round: ?
+There mischief is, and sorrow there ?
+in midst of it is found.
+
+11Abundant wickedness there is ?
+within her inward part; ?
+And from her streets deceitfulness ?
+and guile do not depart. ?
+
+12He was no foe that me reproach'd, ?
+then that endure I could; ?
+Nor hater that did 'gainst me boast, ?
+from him me hide I would.
+
+13But thou, man, who mine e-qual, guide,
+and mine ac-quain-tance wast:
+14We join'd sweet couns-els, to God's house
+in com-pa-ny we past.
+
+15Let death up-on them seize, and down
+let them go quick to hell;
+For wick-ed-ness doth much a-bound
+a-mong them where they dwell.
+
+16I'll call on God: God will me save.
+17I'll pray, and make a noise
+At ev-ning, mor-ning, and at noon;
+and he shall hear my voice.
+
+18He hath my soul de-liv-ered,
+that it in peace might be
+From bat-tle that a-gainst me was;
+for ma-ny were with me.
+
+19The Lord shall hear, and them af-flict,
+of old who hath a-bode:
+Be-cause they ne-ver chang-es have,
+there-fore they fear not God.
+
+20'Gainst those that were at peace with him
+he hath put forth his hand:
+The cov-e-nant that he had made,
+by break-ing he pro-fan'd.
+
+21More smooth than but-ter were his words,
+while in his heart was war;
+His speech-es were more soft than oil,
+and yet drawn swords they are.
+
+22Cast thou thy bur-den on the Lord,
+and he shall thee sus-tain;
+Yea, he shall cause the right-eous man
+un-moved to re-main.
+
+23But thou, O Lord my God, those men
+in justice shalt o'erthrow, ?
+And in de-struc-tion's dun-geon dark
+at last shalt lay them low:
+
+The bloo-dy and de-ceit-ful men
+shall not live half their days:
+But u-pon thee with con-fi-dence
+I will de-pend al-ways.
+

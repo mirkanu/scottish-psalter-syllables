@@ -1,0 +1,41 @@
+# Psalm 119:49-56 — Common Meter (8.6.8.6)
+# Part 7.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+49Re-mem-ber, Lord, thy gra-cious word
+thou to thy ser-vant spake,
+Which, for a ground of my sure hope,
+thou caus-edst me to take.
+
+50This word of thine my com-fort is
+in mine af-flic-tion:
+For in my straits I am re-viv'd
+by this thy word a-lone.
+
+51The men whose hearts with pride are stuff'd ?
+did great-ly me de-ride;
+Yet from thy straight commandements ?
+I have not turn'd a-side.
+
+52Thy judg-ments right-eous, O Lord,
+which thou of old forth gave,
+I did re-mem-ber, and my-self
+by them com-fort-ed have.
+
+53Hor-ror took hold on me, be-cause
+ill men thy law for-sake.
+54I in my house of pil-grim-age
+thy laws my songs do make.
+
+55Thy name by night, Lord, I did mind,
+and I have kept thy law.
+56And this I had, be-cause thy word
+I kept, and stood in awe.
+

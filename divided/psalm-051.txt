@@ -1,0 +1,91 @@
+# Psalm 51 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm of David, when Nathan the prophet came unto him, after he had gone into Bathsheba.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1After thy loving-kindness, Lord, ?
+have mercy upon me: ?
+For thy compassions great, blot out ?
+all mine iniquity. ?
+
+2Me cleanse from sin, and throughly wash ?
+from mine iniquity: ?
+3For my transgressions I confess; ?
+my sin I ever see. ?
+
+4'Gainst thee, thee only, have I sinn'd, ?
+in thy sight done this ill;
+That when thou speak'st thou may'st be just,
+and clear in judging still. ?
+
+5Behold, I in iniquity ?
+was form'd the womb within; ?
+My mother also me conceiv'd ?
+in guilt-i-ness and sin.
+
+6Be-hold, thou in the in-ward parts
+with truth de-light-ed art;
+And wis-dom thou shalt make me know
+with-in the hid-den part.
+
+7Do thou with hys-sop sprin-kle me,
+I shall be cleans-ed so;
+Yea, wash thou me, and then I shall
+be whi-ter than the snow.
+
+8Of glad-ness and of joy-ful-ness
+make me to hear the voice;
+That so these ver-y bones which thou
+hast bro-ken may re-joice.
+
+9All mine in-iq-ui-ties blot out,
+thy face hide from my sin.
+10Create a clean heart, Lord, renew ?
+a right sp'rit me within. ?
+
+11Cast me not from thy sight, nor take
+thy Holy Sp'rit away. ?
+12Restore me thy salvation's joy; ?
+with thy free Sp'rit me stay. ?
+
+13Then will I teach thy ways unto ?
+those that transgressors be; ?
+And those that sinners are shall then ?
+be turned unto thee. ?
+
+14O God, of my salvation God, ?
+me from blood-guiltiness ?
+Set free; then shall my tongue aloud ?
+sing of thy righteousness. ?
+
+15My clo-sed lips, O Lord, by thee
+let them be o-pened;
+Then shall thy prais-es by my mouth
+a-broad be pub-lish-ed.
+
+16For thou de-sir'st not sac-ri-fice,
+else would I give it thee;
+Nor wilt thou with burnt-of-fer-ing
+at all de-light-ed be.
+
+17A bro-ken spir-it is to God
+a pleas-ing sac-ri-fice:
+A bro-ken and a con-trite heart,
+Lord, thou wilt not de-spise.
+
+18Shew kind-ness, and do good, O Lord,
+to Si-on, thine own hill:
+The walls of thy Je-ru-sa-lem
+build up of thy good will.
+
+19Then right-eous off 'rings shall thee please,
+and off 'rings burnt, which they
+With whole burnt-off 'rings,
+and with calves, shall on thine al-tar lay.
+

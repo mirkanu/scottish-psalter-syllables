@@ -1,0 +1,76 @@
+# Psalm 32 — Common Meter (8.6.8.6)
+# A Psalm of David, Maschil.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O bless-ed is the man to whom
+is free-ly par-don-ed
+All the trans-gres-sion he hath done,
+whose sin is cov-er-ed.
+
+2Bless'd is the man to whom the Lord
+im-pu-teth not his sin,
+And in whose sp'rit there is no guile,
+nor fraud is found there-in.
+
+3When as I did re-frain my speech,
+and si-lent was my tongue,
+My bones then wax-ed old, be-cause
+I roar-ed all day long.
+
+4For up-on me both day and night
+thine hand did heav-y lie,
+So that my moist-ure turned is
+in sum-mer's drought there-by.
+
+5I there-up-on have un-to thee
+my sin ac-know-ledged,
+And like-wise mine i-niq-ui-ty
+I have not cov-er-ed:
+
+I will con-fess un-to the Lord
+my tres-pas-ses, said I;
+And of my sin thou free-ly didst
+for-give th' in-iq-ui-ty.
+
+6For this shall ev'ry godly one ?
+his pray-er make to thee;
+In such a time he shall thee seek,
+as found thou may-est be.
+
+Surely, when floods of waters great ?
+do swell up to the brim,
+They shall not overwhelm his soul, ?
+nor once come near to him.
+
+7Thou art my hiding-place, thou shalt ?
+from trouble keep me free: ?
+Thou with songs of deliverance ?
+about shalt compass me. ?
+
+8I will instruct thee, and thee teach ?
+the way that thou shalt go;
+And, with mine eye upon thee set, ?
+I will di-rec-tion show.
+
+9Then be not like the horse or mule,
+which do not un-der-stand;
+Whose mouth, lest they come near to thee,
+a bri-dle must com-mand.
+
+10Unto the man that wicked is ?
+his sor-rows shall a-bound;
+But him that trust-eth in the Lord
+mer-cy shall com-pass round.
+
+11Ye right-eous, in the Lord be glad,
+in him do ye re-joice:
+All ye that up-right are in heart,
+for joy lift up your voice.
+

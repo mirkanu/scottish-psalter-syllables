@@ -1,0 +1,221 @@
+# Psalm 18 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm of David, the servant of the Lord, who spake unto the Lord the words of this song in the day that the Lord delivered him from the hand of all his enemies, and from the hand of Saul: And he said,
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Thee will I love, O Lord, my strength.
+2My fort-ress is the Lord,
+My rock, and he that doth to me
+de-liv-er-ance af-ford:
+
+My God, my strength, whom I will trust,
+a buckler unto me, ?
+The horn of my salvation, ?
+and my high tow'r, is he.
+
+3Upon the Lord, who worthy is ?
+of praises, will I cry; ?
+And then shall I preserved be ?
+safe from mine enemy. ?
+
+4Floods of ill men affrighted me, ?
+death's pangs about me went; ?
+5Hell's sorrows me environed; ?
+death's snares did me prevent. ?
+
+6In my distress I call'd on God, ?
+cry to my God did I;
+He from his temple heard my voice, ?
+to his ears came my cry.
+
+7Th' earth, as af-fright-ed, then did shake,
+trem-bling u-pon it seiz'd:
+The hills' foun-da-tions moved were,
+be-cause he was dis-pleas'd.
+
+8Up from his nos-trils came a smoke,
+and from his mouth there came
+De-vour-ing fire, and coals by it
+were turn-ed in-to flame.
+
+9He al-so bowed down the heav-'ns,
+and thence he did de-scend;
+And thick-est clouds of dark-ness did
+un-der his feet at-tend.
+
+10And he u-pon a che-rub rode,
+and there-on he did fly;
+Yea, on the swift wings of the wind
+his flight was from on high.
+
+11He darkness made his secret place: ?
+about him, for his tent, ?
+Dark waters were, and thickest clouds ?
+of th' airy firmament. ?
+
+12And at the brightness of that light, ?
+which was before his eye, ?
+His thick clouds pass'd away, hailstones ?
+and coals of fire did fly.
+
+13The Lord God also in the heav'ns ?
+did thunder in his ire; ?
+And there the Highest gave his voice, ?
+hailstones and coals of fire. ?
+
+14Yea, he his arrows sent abroad, ?
+and them he scat-ter-ed;
+His light-nings al-so he shot out,
+and them dis-com-fit-ed.
+
+15The wa-ters' chan-nels then were seen,
+the world's foun-da-tions vast
+At thy rebuke discover'd were, ?
+and at thy nos-trils' blast.
+
+16And from a-bove the Lord sent down,
+and took me from be-low;
+From ma-ny wa-ters he me drew,
+which would me o-ver-flow.
+
+17He me re-liev'd from my strong foes,
+and such as did me hate;
+Be-cause he saw that they for me
+too strong were, and too great.
+
+18They me pre-vent-ed in the day
+of my cal-a-mi-ty;
+But e-ven then the Lord him-self
+a stay was un-to me.
+
+19He to a place where lib-er-ty
+and room was hath me brought;
+Be-cause he took de-light in me,
+he my de-liv-rance wrought.
+
+20Ac-cord-ing to my right-eous-ness
+he did me re-com-pense,
+He me re-paid ac-cord-ing to
+my hands' pure in-no-cence.
+
+21For I God's ways kept, from my God
+did not turn wick-ed-ly.
+22His judg-ments were be-fore me, I
+his laws put not from me.
+
+23Sin-cere be-fore him was my heart;
+with him up-right was I;
+And watch-ful-ly I kept my-self
+from mine in-iq-ui-ty.
+
+24Af-ter my right-eous-ness the Lord
+hath re-com-pen-sed me,
+Af-ter the clean-ness of my hands
+ap-pear-ing in his eye.
+
+25Thou gra-cious to the gra-cious art,
+to up-right men up-right:
+26Pure to the pure, frow-ard thou kyth'st
+un-to the frow-ard wight.
+
+27For thou wilt the af-flict-ed save
+in grief that low do lie:
+But wilt bring down the countenance ?
+of them whose looks are high.
+
+28The Lord will light my can-dle so,
+that it shall shine full bright:
+The Lord my God will al-so make
+my dark-ness to be light.
+
+29By thee through troops of men I break,
+and them dis-com-fit all;
+And, by my God as-sist-ing me,
+I o-ver-leap a wall.
+
+30As for God, per-fect is his way:
+the Lord his word is try'd;
+He is a buck-ler to all those
+who do in him con-fide.
+
+31Who but the Lord is God? but he
+who is a rock and stay?
+32'Tis God that gir-deth me with strength,
+and per-fect makes my way.
+
+33He made my feet swift as the hinds,
+set me on my high places.
+34Mine hands to war he taught, mine arms
+brake bows of steel in pieces.
+
+35The shield of thy salvation ?
+thou didst on me bestow: ?
+Thy right hand held me up, and great ?
+thy kind-ness made me grow.
+
+36And in my way my steps thou hast
+en-larg-ed un-der me,
+That I go safely, and my feet ?
+are kept from slid-ing free.
+
+37Mine en'mies I pursued have, ?
+and did them o-ver-take;
+Nor did I turn a-gain till I
+an end of them did make.
+
+38I wound-ed them, they could not rise;
+they at my feet did fall.
+39Thou gird-edst me with strength for war;
+my foes thou brought'st down all:
+
+40And thou hast giv'n to me the necks
+of all mine enemies; ?
+That I might them de-stroy and slay,
+who did a-gainst me rise.
+
+41They cri-ed out, but there was none
+that would or could them save;
+Yea, they did cry un-to the Lord,
+but he no an-swer gave.
+
+42Then did I beat them small as dust
+be-fore the wind that flies;
+And I did cast them out like dirt
+up-on the street that lies.
+
+43Thou mad'st me free from peo-ple's strife,
+and hea-then's head to be:
+A peo-ple whom I have not known
+shall ser-vice do to me.
+
+44At hear-ing they shall me o-bey,
+to me they shall sub-mit.
+45Stran-gers for fear shall fade a-way,
+who in close pla-ces sit.
+
+46God lives, bless'd be my Rock; the God
+of my health prais-ed be.
+47God doth a-venge me, and sub-dues
+the peo-ple un-der me.
+
+48He saves me from mine en-e-mies;
+yea, thou hast lift-ed me
+A-bove my foes; and from the man
+of vi-'lence set me free.
+
+49There-fore to thee will I give thanks
+the heath-en folk a-mong;
+And to thy name, O Lord, I will
+sing prais-es in a song.
+
+50He great de-liv-'rance gives his king:
+he mer-cy doth ex-tend
+To Da-vid, his a-noint-ed one,
+and his seed with-out end.
+

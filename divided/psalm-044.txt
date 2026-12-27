@@ -1,0 +1,106 @@
+# Psalm 44 — Common Meter (8.6.8.6)
+# To the chief Musician for the sons of Korah, Maschil.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O God, we with our ears have heard,
+our fa-thers have us told,
+What works thou in their days hadst done,
+ev'n in the days of old.
+
+2Thy hand did drive the hea-then out,
+and plant them in their place;
+Thou didst af-flict the na-tions,
+but them thou didst in-crease.
+
+3For nei-ther got their sword the land,
+nor did their arm them save;
+But thy right hand, arm, coun-ten-ance;
+for thou them fa-vour gave.
+
+4Thou art my King: for Ja-cob, Lord,
+deliv'rances command. ?
+5Through thee we shall push down our foes,
+that do a-gainst us stand:
+
+We, through thy name, shall tread down those
+that ris'n a-gainst us have.
+6For in my bow I shall not trust,
+nor shall my sword me save.
+
+7But from our foes thou hast us sav'd,
+our ha-ters put to shame.
+8In God we all the day do boast,
+and ev-er praise thy name.
+
+9But now we are cast off by thee,
+and us thou putt'st to shame;
+And when our ar-mies do go forth,
+thou go'st not with the same.
+
+10Thou mak'st us from the en-e-my,
+faint-heart-ed, to turn back;
+And they who hate us for them-selves
+our spoils a-way do take.
+
+11Like sheep for meat thou gav-est us;
+'mong heath-en cast we be.
+12Thou didst for nought thy peo-ple sell;
+their price en-rich'd not thee.
+
+13Thou mak'st us a re-proach to be
+un-to our neigh-bours near;
+De-ri-sion and a scorn to them
+that round a-bout us are.
+
+14A by-word al-so thou dost us
+a-mong the heath-en make;
+The peo-ple, in con-tempt and spite,
+at us their heads do shake.
+
+15Be-fore me my con-fu-si-on
+con-tin-u-al-ly a-bides;
+And of my bash-ful coun-te-nance
+the shame me ev-er hides:
+
+16For voice of him that doth re-proach,
+and speak-eth blas-phe-my;
+By reason of th' avenging foe, ?
+and cru-el en-e-my.
+
+17All this is come on us, yet we
+have not forgotten thee; ?
+Nor false-ly in thy cov-e-nant
+be-hav'd our-selves have we.
+
+18Back from thy way our heart not turn'd;
+our steps no stray-ing made;
+19Though us thou brak'st in drag-ons' place,
+and cov-er'dst with death's shade.
+
+20If we God's name for-got, or stretch'd
+to a strange god our hands,
+21Shall not God search this out? for he
+heart's se-crets un-der-stands.
+
+22Yea, for thy sake we're kill'd all day,
+count-ed as slaugh-ter-sheep.
+23Rise, Lord, cast us not ev-er off;
+a-wake, why dost thou sleep?
+
+24O wherefore hidest thou thy face? ?
+for-gett'st our cause dis-tress'd,
+25And our op-pres-sion? For our soul
+is to the dust down press'd:
+
+Our bel-ly al-so on the earth
+fast cleav-ing, hold doth take.
+26Rise for our help, and us re-deem,
+ev'n for thy mer-cies' sake.
+

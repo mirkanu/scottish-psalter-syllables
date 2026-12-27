@@ -1,0 +1,70 @@
+# Psalm 96 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O sing a new song to the Lord:
+sing all the earth to God.
+2To God sing, bless his name, shew still
+his sav-ing health a-broad.
+
+3A-mong the hea-then na-ti-ons
+his glo-ry do de-clare;
+And un-to all the peo-ple shew
+his works that wond-rous are.
+
+4For great's the Lord,
+and great-ly he is to be mag-ni-fy'd;
+Yea, wor-thy to be fear'd is he
+a-bove all gods be-side.
+
+5For all the gods are i-dols dumb,
+which blind-ed na-tions fear;
+But our God is the Lord, by whom
+the heav'ns cre-a-ted were.
+
+6Great hon-our is be-fore his face,
+and ma-jes-ty di-vine;
+Strength is with-in his ho-ly place,
+and there doth beau-ty shine.
+
+7Do ye as-cribe un-to the Lord,
+of peo-ple ev-'ry tribe,
+Glo-ry do ye un-to the Lord,
+and migh-ty pow'r as-cribe.
+
+8Give ye the glo-ry to the Lord
+that to his name is due;
+Come ye into his courts, and bring ?
+an offering with you. ?
+
+9In beauty of his holiness, ?
+O do the Lord adore; ?
+Likewise let all the earth throughout ?
+tremble his face before. ?
+
+10Among the heathen say, God reigns; ?
+the world shall stedfastly ?
+Be fix'd from moving; he shall judge ?
+the people righteously. ?
+
+11Let heav'ns be glad before the Lord, ?
+and let the earth rejoice; ?
+Let seas, and all that is therein, ?
+cry out, and make a noise.
+
+12Let fields re-joice, and ev-'ry thing
+that spring-eth of the earth:
+Then woods and ev-'ry tree shall sing
+with glad-ness and with mirth
+
+13Be-fore the Lord; be-cause he comes,
+to judge the earth comes he:
+He'll judge the world with right-eous-ness,
+the peo-ple faith-ful-ly.
+

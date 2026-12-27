@@ -1,0 +1,41 @@
+# Psalm 119:113-120 — Common Meter (8.6.8.6)
+# Part 15.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+113I hate the thoughts of va-ni-ty,
+but love thy law do I.
+114My shield and hid-ing-place thou art:
+I on thy word re-ly.
+
+115All ye that e-vil-do-ers are
+from me de-part a-way;
+For the com-mand-ments of my God
+I pur-pose to o-bey.
+
+116Ac-cord-ing to thy faith-ful word
+uphold and stablish me, ?
+That I may live, and of my hope
+a-sha-med nev-er be.
+
+117Hold thou me up, so shall I be
+in peace and safe-ty still;
+And to thy sta-tutes have re-spect
+con-tin-u-al-ly I will.
+
+118Thou tread'st down all that love to stray;
+false their de-ceit doth prove.
+119Lewd men, like dross, a-way thou putt'st;
+there-fore thy law I love.
+
+120For fear of thee my ver-y flesh
+doth trem-ble, all dis-may'd;
+And of thy right-eous judg-ments, Lord,
+my soul is much a-fraid.
+

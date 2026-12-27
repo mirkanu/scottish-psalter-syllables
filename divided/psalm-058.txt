@@ -1,0 +1,66 @@
+# Psalm 58 — Common Meter (8.6.8.6)
+# To the chief Musician, Al-taschith, Michtam of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Do ye, O con-gre-ga-ti-on,
+in-deed speak right-eous-ness?
+O ye that are the sons of men,
+judge ye with up-right-ness?
+
+2Yea, ev'n with-in your ver-y hearts
+ye wick-ed-ness have done;
+And ye the vi'lence of your hands ?
+do weigh the earth up-on.
+
+3The wi-cked men es-trang-ed are,
+ev'n from the ver-y womb;
+They, speak-ing lies, do stray as soon
+as to the world they come.
+
+4Unto a serpent's poison like ?
+their poi-son doth ap-pear;
+Yea, they are like the ad-der deaf,
+that close-ly stops her ear;
+
+5That so she may not hear the voice
+of one that charm her would,
+No, not though he most cun-ning were,
+and charm most wise-ly could.
+
+6Their teeth, O God, with-in their mouth
+break thou in pie-ces small;
+The great teeth break thou out, O Lord,
+of these young li-ons all.
+
+7Let them like wa-ters melt a-way,
+which down-ward still do flow:
+In pie-ces cut his ar-rows all,
+when he shall bend his bow.
+
+8Like to a snail that melts a-way,
+let each of them be gone;
+Like wom-an's birth un-time-ly, that
+they ne-ver see the sun.
+
+9He shall them take a-way be-fore
+your pots the thorns can find,
+Both liv-ing, and in fu-ry great,
+as with a storm-y wind.
+
+10The right-eous, when he ven-geance sees,
+he shall be joy-ful then;
+The right-eous one shall wash his feet
+in blood of wi-cked men.
+
+11So men shall say, The right-eous man
+re-ward shall ne-ver miss:
+And ve-ri-ly up-on the earth
+a God to judge there is.
+

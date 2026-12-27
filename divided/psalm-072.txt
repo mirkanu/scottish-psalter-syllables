@@ -1,0 +1,103 @@
+# Psalm 72 — Common Meter (8.6.8.6)
+# A Psalm for Solomon.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O Lord, thy judg-ments give the king,
+his son thy right-eous-ness.
+2With right he shall thy peo-ple judge,
+thy poor with up-right-ness.
+
+3The lof-ty moun-tains shall bring forth
+un-to the peo-ple peace;
+Like-wise the lit-tle hills the same
+shall do by right-eous-ness.
+
+4The peo-ple's poor ones he shall judge,
+the need-y's chil-dren save;
+And those shall he in pie-ces break
+who them op-pressed have.
+
+5They shall thee fear, while sun and moon
+do last, through a-ges all.
+6Like rain on mown grass he shall drop,
+or show'rs on earth that fall.
+
+7The just shall flour-ish in his days,
+and pros-per in his reign:
+He shall, while doth the moon en-dure,
+a-bun-dant peace main-tain.
+
+8His large and great dom-in-ion shall
+from sea to sea ex-tend:
+It from the riv-er shall reach forth
+un-to earth's ut-most end.
+
+9They in the wil-der-ness that dwell
+bow down be-fore him must;
+And they that are his en-e-mies
+shall lick the ver-y dust.
+
+10The kings of Tar-shish, and the isles,
+to him shall pres-ents bring;
+And un-to him shall of-fer gifts
+She-ba's and Se-ba's king.
+
+11Yea, all the might-y kings on earth
+be-fore him down shall fall;
+And all the na-tions of the world
+do ser-vice to him shall.
+
+12For he the nee-dy shall pre-serve,
+when he to him doth call;
+The poor al-so, and him that hath
+no help of man at all.
+
+13The poor man and the indigent ?
+in mercy he shall spare; ?
+He shall preserve alive the souls ?
+of those that needy are. ?
+
+14Both from deceit and violence ?
+their soul he shall set free;
+And in his sight right precious ?
+and dear their blood shall be.
+
+15Yea, he shall live, and giv'n to him
+shall be of Sheba's gold: ?
+For him still shall they pray, and he
+shall daily be extoll'd. ?
+
+16Of corn an handful in the earth ?
+on tops of mountains high, ?
+With prosp'rous fruit shall shake, like trees ?
+on Le-ban-on that be.
+
+The ci-ty shall be flour-ish-ing,
+her cit-i-zens a-bound
+In num-ber shall, like to the grass
+that grows up-on the ground.
+
+17His name for ev-er shall en-dure;
+last like the sun it shall:
+Men shall be bless'd in him,
+and bless'd all na-tions shall him call.
+
+18Now bless-ed be the Lord our God,
+the God of Is-ra-el,
+For he a-lone doth won-drous works,
+in glo-ry that ex-cel.
+
+19And blessed be his glo-ri-ous name
+to all e-ter-ni-ty:
+The whole earth let his glo-ry fill.
+A-men, so let it be.
+
+#
+# The prayers of David the son of Jesse are ended.

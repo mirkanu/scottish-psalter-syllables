@@ -1,0 +1,61 @@
+# Psalm 46 — Common Meter (8.6.8.6)
+# To the chief Musician, for the sons of Korah, A Song upon Alomoth.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1God is our ref-uge and our strength,
+in straits a pre-sent aid;
+2There-fore, al-though the earth re-move,
+we will not be a-fraid:
+
+Though hills a-midst the seas be cast;
+3Though wa-ters roar-ing make,
+And trou-bled be; yea, though the hills,
+by swell-ing seas do shake.
+
+4A ri-ver is, whose streams do glad
+the ci-ty of our God;
+The ho-ly place, where-in the Lord
+most high hath his a-bode.
+
+5God in the midst of her doth dwell;
+noth-ing shall her re-move:
+The Lord to her an help-er will,
+and that right ear-ly, prove.
+
+6The heath-en rag'd tu-mult-u-ous-ly,
+the king-doms mov-ed were:
+The Lord God ut-tered his voice,
+the earth did melt for fear.
+
+7The Lord of hosts up-on our side
+doth con-stant-ly re-main:
+The God of Ja-cob's our ref-uge,
+us safe-ly to main-tain.
+
+8Come, and be-hold what won-drous works
+have by the Lord been wrought;
+Come, see what des-o-la-tions
+he on the earth hath brought.
+
+9Un-to the ends of all the earth
+wars in-to peace he turns:
+The bow he breaks, the spear he cuts,
+in fire the cha-riot burns.
+
+10Be still, and know that I am God;
+a-mong the hea-then I
+Will be ex-al-ted; I on earth
+will be ex-alt-ed high.
+
+11Our God, who is the Lord of hosts,
+is still u-pon our side;
+The God of Ja-cob our ref-uge
+for ev-er will a-bide.
+

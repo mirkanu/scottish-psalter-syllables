@@ -1,0 +1,41 @@
+# Psalm 122 — Common Meter (8.6.8.6)
+# A Song of degrees of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1I joy'd when to the house of God,
+Go up, they said to me.
+2Jer-u-sa-lem, with-in thy gates
+our feet shall stand-ing be.
+
+3Jer-us'lem, as a ci-ty, is
+com-pact-ly built to-geth-er:
+4Un-to that place the tribes go up,
+the tribes of God go thi-ther:
+
+To Is-r'el's tes-ti-mo-ny, there
+to God's name thanks to pay.
+5For thrones of judg-ment, ev'n the thrones
+of Da-vid's house, there stay.
+
+6Pray that Je-ru-sa-lem may have
+peace and fe-li-ci-ty:
+Let them that love thee and thy peace
+have still pros-per-i-ty.
+
+7There-fore I wish that peace may still
+with-in thy walls re-main,
+And ev-er may thy pal-a-ces
+pros-per-i-ty re-tain.
+
+8Now, for my friends' and breth-ren's sakes,
+Peace be in thee, I'll say.
+9And for the house of God our Lord,
+I'll seek thy good al-way.
+

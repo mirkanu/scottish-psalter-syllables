@@ -1,0 +1,57 @@
+# Psalm 6 — Common Meter (8.6.8.6)
+# Second Version.
+# To the chief Musician on Neginoth upon Sheminith, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1In thy great in-dig-na-ti-on,
+O Lord, re-buke me not;
+Nor on me lay thy chast 'ning hand,
+in thy dis-plea-sure hot.
+
+2Lord, I am weak, there-fore on me
+have mer-cy, and me spare:
+Heal me, O Lord, be-cause thou know'st
+my bones much vex-ed are.
+
+3My soul is vexed sore:
+but, Lord, how long stay wilt thou make?
+4Re-turn, Lord, free my soul; and save
+me, for thy mer-cies' sake.
+
+5Be-cause of thee in death there shall
+no more re-mem-brance be:
+Of those that in the grave do lie,
+who shall give thanks to thee?
+
+6I with my groan-ing wea-ry am,
+and all the night my bed
+I caused for to swim;
+with tears my couch I wa-tered.
+
+7By rea-son of my vex-ing grief,
+mine eye con-su-med is;
+It wax-eth old, be-cause of all
+that be mine en-e-mies.
+
+8But now, de-part from me all ye
+that work in-iq-ui-ty:
+For why? the Lord hath heard my voice,
+when I did mourn and cry.
+
+9Un-to my sup-pli-ca-tion
+the Lord did hear-ing give:
+When I to him my pray-er make,
+the Lord will it re-ceive.
+
+10Let all be sham'd and trou-bled sore,
+That en'mies are to me;
+Let them turn back, and sud-den-ly
+a-shamed let them be.
+

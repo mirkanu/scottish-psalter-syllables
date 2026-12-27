@@ -1,0 +1,66 @@
+# Psalm 30 — Common Meter (8.6.8.6)
+# A Psalm and Song at the dedication of the house of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Lord, I will thee ex-tol, for thou
+hast lift-ed me on high,
+And o-ver me thou to re-joice
+mad'st not mine en-e-my.
+
+2O thou who art the Lord my God,
+I in dis-tress to thee,
+With loud cries lift-ed up my voice,
+and thou hast heal-ed me.
+
+3O Lord, my soul thou hast brought up,
+and res-cu'd from the grave;
+That I to pit should not go down,
+a-live thou didst me save.
+
+4O ye that are his ho-ly ones,
+sing praise un-to the Lord;
+And give un-to him thanks, when ye
+his ho-li-ness re-cord.
+
+5For but a mo-ment lasts his wrath;
+life in his fa-vour lies:
+Weep-ing may for a night en-dure,
+at morn doth joy a-rise.
+
+6In my pros-per-i-ty I said,
+that no-thing shall me move.
+7O Lord, thou hast my moun-tain made
+to stand strong by thy love:
+
+But when that thou, O gra-cious God,
+didst hide thy face from me,
+Then quickly was my prosp'rous state ?
+turn'd in-to mis-e-ry.
+
+8Where-fore un-to the Lord my cry
+I caus-ed to as-cend:
+My hum-ble sup-pli-ca-ti-on
+I to the Lord did send.
+
+9What prof-it is there in my blood,
+when I go down to pit?
+Shall un-to thee the dust give praise?
+thy truth de-clare shall it?
+
+10Hear, Lord, have mer-cy; help me, Lord:
+11Thou turned hast my sad-ness
+To danc-ing; yea, my sack-cloth loos'd,
+and girded me with glad-ness;
+
+12That sing thy praise my glo-ry may,
+and nev-er si-lent be.
+O Lord my God, for ev-er-more
+I will give thanks to thee.
+

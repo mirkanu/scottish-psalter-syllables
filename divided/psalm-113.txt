@@ -1,0 +1,40 @@
+# Psalm 113 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Praise God: ye ser-vants of the Lord,
+O praise, the Lord's name praise.
+2Yea, bless-ed be the name of God
+from this time forth al-ways.
+
+3From ri-sing sun to where it sets,
+God's name is to be prais'd.
+4A-bove all na-tions God is high,
+'bove heav'ns his glo-ry rais'd.
+
+5Un-to the Lord our God that dwells
+on high, who can com-pare?
+6Himself that humbleth things to see ?
+in heav'n and earth that are.
+
+7He from the dust doth raise the poor,
+that ve-ry low doth lie;
+And from the dung-hill lifts the man
+op-press'd with po-vert-y;
+
+8That he may high-ly him ad-vance,
+and with the prin-ces set;
+With those that of his peo-ple are
+the chief, ev'n prin-ces great.
+
+9The bar-ren wom-an house to keep
+he mak-eth, and to be
+Of sons a moth-er full of joy.
+Praise to the Lord give ye.
+

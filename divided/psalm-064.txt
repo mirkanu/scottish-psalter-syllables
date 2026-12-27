@@ -1,0 +1,56 @@
+# Psalm 64 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1When I to thee my pray-er make,
+Lord, to my voice give ear;
+My life save from the en-e-my,
+of whom I stand in fear.
+
+2Me from their se-cret coun-sel hide
+who do live wick-ed-ly;
+From in-sur-rec-tion of those men
+that work in-iq-ui-ty:
+
+3Who do their tongues with mal-ice whet,
+and make them cut like swords;
+In whose bent bows are ar-rows set,
+ev'n sharp and bit-ter words:
+
+4That they may at the per-fect man
+in se-cret aim their shot;
+Yea, sud-den-ly they dare at him to shoot,
+and fear it not.
+
+5In ill en-cour-age they them-selves,
+and their snares close do lay:
+To-geth-er con-fer-ence they have;
+Who shall them see? they say.
+
+6They have search'd out in-iq-ui-ties,
+a per-fect search they keep:
+Of each of them the in-ward thought,
+and ver-y heart, is deep.
+
+7God shall an ar-row shoot at them,
+and wound them sud-den-ly:
+8So their own tongue shall them con-found;
+all who them see shall fly.
+
+9And on all men a fear shall fall,
+God's works they shall de-clare;
+For they shall wise-ly no-tice take
+what these his do-ings are.
+
+10In God the right-eous shall re-joice,
+and trust up-on his might;
+Yea, they shall great-ly glo-ry all
+in heart that are up-right.
+

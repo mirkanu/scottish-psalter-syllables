@@ -1,0 +1,21 @@
+# Psalm 134 — Common Meter (8.6.8.6)
+# A Song of degrees.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Be-hold, bless ye the Lord, all ye
+that his at-ten-dants are,
+Ev'n you that in God's tem-ple be,
+and praise him night-ly there.
+
+2Your hands with-in God's ho-ly place
+lift up, and praise his name.
+3From Si-on' hill the Lord thee bless,
+that heav'n and earth did frame.
+

@@ -1,0 +1,28 @@
+# Psalm 127 — Common Meter (8.6.8.6)
+# A Song of degrees for Solomon.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Except the Lord do build the house,
+the builders lose their pain:
+Except the Lord the city keep,
+the watchmen watch in vain.
+
+2'Tis vain for you to rise betimes,
+or late from rest to keep,
+To feed on sorrows' bread;
+so gives he his beloved sleep.
+
+3Lo, children are God's heritage,
+the womb's fruit his reward.
+4The sons of youth as arrows are,
+for strong men's hands prepar'd.
+
+5O happy is the man that hath
+his quiver fill'd with those;
+They unashamed in the gate
+shall speak unto their foes.
+

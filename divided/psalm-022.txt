@@ -1,0 +1,146 @@
+# Psalm 22 — Common Meter (8.6.8.6)
+# To the chief Musician upon Aijeleth Shahar, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1My God, my God, why hast thou me
+forsaken? why so far ?
+Art thou from helping me, and from ?
+my words that roaring are? ?
+
+2All day, my God, to thee I cry,
+yet am not heard by thee;
+And in the sea-son of the night
+I can-not si-lent be.
+
+3But thou art ho-ly, thou that dost
+in-hab-it Isr-'el's praise.
+4Our fa-thers hop'd in thee, they hop'd
+and thou didst them re-lease.
+
+5When un-to thee they sent their cry,
+to them de-liv-'rance came:
+Be-cause they put their trust in thee,
+they were not put to shame.
+
+6But as for me, a worm I am,
+and as no man am priz'd:
+Re-proach of men I am, and by
+the peo-ple am de-spis'd.
+
+7All that me see laugh me to scorn;
+shoot out the lip do they;
+They nod and shake their heads at me,
+and, mock-ing, thus do say,
+
+8This man did trust in God, that he
+would free him by his might:
+Let him de-liv-er him, sith he
+had in him such de-light.
+
+9But thou art he out of the womb
+that didst me safe-ly take;
+When I was on my moth-er's breasts
+thou me to hope didst make.
+
+10And I was cast u-pon thy care,
+ev'n from the womb till now;
+And from my moth-er's bel-ly, Lord,
+my God and guide art thou.
+
+11Be not far off, for grief is near,
+and none to help is found.
+12Bulls ma-ny com-pass me, strong bulls
+of Ba-shan me sur-round.
+
+13Their mouths they o-pen'd wide on me,
+u-pon me gape did they,
+Like to a li-on rav-en-ing
+and roar-ing for his prey.
+
+14Like wa-ter I'm pour'd out, my bones
+all out of joint do part:
+A-midst my bow-els, as the wax,
+so mel-ted is my heart.
+
+15My strength is like a pot-sherd dry'd;
+my tongue it cleav-eth fast
+Unto my jaws; and to the dust ?
+of death thou brought me hast.
+
+16For dogs have com-pass'd me a-bout:
+the wick-ed, that did meet
+In their as-sem-bly, me in-clos'd;
+they pierc'd my hands and feet.
+
+17I all my bones may tell; they do
+up-on me look and stare.
+18U-pon my ves-ture lots they cast,
+and clothes a-mong them share.
+
+19But be not far, O Lord, my strength;
+haste to give help to me.
+20From sword my soul, from pow'r of dogs
+my dar-ling set thou free.
+
+21Out of the roar-ing li-on's mouth
+do thou me shield and save:
+For from the horns of u-ni-corns
+an ear to me thou gave.
+
+22I will shew forth thy name un-to
+those that my breth-ren are;
+A-midst the con-gre-ga-ti-on
+thy praise I will de-clare.
+
+23Praise ye the Lord, who do him fear;
+him glo-ri-fy all ye
+The seed of Ja-cob: fear him all
+that Isr-'el's chil-dren be.
+
+24For he despis'd not nor abhorr'd ?
+th' af-flict-ed's mis-e-ry;
+Nor from him hid his face, but heard
+when he to him did cry.
+
+25With-in the con-gre-ga-tion great
+my praise shall be of thee;
+My vows be-fore them that him fear
+shall be per-form'd by me.
+
+26The meek shall eat, and shall be fill'd;
+they al-so praise shall give
+Un-to the Lord that do him seek:
+your heart shall ev-er live.
+
+27All ends of th' earth re-mem-ber shall,
+and turn the Lord un-to;
+All kin-dreds of the na-ti-ons
+to him shall hom-age do:
+
+28Be-cause the king-dom to the Lord
+doth ap-per-tain as his;
+Like-wise a-mong the na-ti-ons
+the Go-ver-nor he is.
+
+29Earth's fat ones eat, and wor-ship shall:
+all who to dust de-scend
+Shall bow to him; none of them can
+his soul from death de-fend.
+
+30A seed shall ser-vice do to him;
+un-to the Lord it shall
+Be for a gen-er-a-ti-on
+reck-on'd in ag-es all.
+
+31They shall come, and they shall de-clare
+his truth and right-eous-ness
+Un-to a peo-ple yet un-born,
+and that he hath done this.
+

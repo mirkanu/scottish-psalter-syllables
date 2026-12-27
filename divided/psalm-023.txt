@@ -1,0 +1,36 @@
+# Psalm 23 — Common Meter (8.6.8.6)
+# A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1The Lord's my shep-herd, I'll not want.
+2He makes me down to lie
+In pas-tures green: he lead-eth me
+the qui-et wa-ters by.
+
+3My soul he doth re-store a-gain;
+and me to walk doth make
+With-in the paths of right-eous-ness,
+ev'n for his own name's sake.
+
+4Yea, though I walk in death's dark vale,
+yet will I fear none ill:
+For thou art with me; and thy rod
+and staff me com-fort still.
+
+5My ta-ble thou hast fur-nish-ed
+in pres-ence of my foes;
+My head thou dost with oil a-noint,
+and my cup o-ver-flows.
+
+6Good-ness and mer-cy all my life
+shall sure-ly fol-low me:
+And in God's house for ev-er-more
+my dwell-ing-place shall be.
+

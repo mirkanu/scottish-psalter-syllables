@@ -1,0 +1,40 @@
+# Psalm 119:169-176 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+169O let my earn-est pray'r and cry
+come near be-fore thee, Lord:
+Give un-der-stand-ing un-to me,
+ac-cord-ing to thy word.
+
+170Let my re-quest be-fore thee come:
+af-ter thy word me free.
+171My lips shall ut-ter praise, when thou
+hast taught thy laws to me.
+
+172My tongue of thy most bless-ed word
+shall speak, and it con-fess;
+Because all thy commandements ?
+are per-fect right-eous-ness.
+
+173Let thy strong hand make help to me:
+thy pre-cepts are my choice.
+174I long'd for thy sal-va-tion, Lord,
+and in thy law re-joice.
+
+175O let my soul live, and it shall
+give prais-es un-to thee;
+And let thy judg-ments gra-ci-ous
+be help-ful un-to me.
+
+176I, like a lost sheep, went a-stray;
+thy ser-vant seek, and find:
+For thy com-mands I suf-fer'd not
+to slip out of my mind.
+

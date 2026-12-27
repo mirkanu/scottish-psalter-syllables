@@ -1,0 +1,41 @@
+# Psalm 119:73-80 — Common Meter (8.6.8.6)
+# Part 10.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+73Thou mad'st and fash-ion'dst me: thy laws
+to know give wis-dom, Lord.
+74So who thee fear shall joy to see
+me trust-ing in thy word.
+
+75That ve-ry right thy judg-ments are
+I know, and do con-fess;
+And that thou hast af-flict-ed me
+in truth and faith-ful-ness.
+
+76O let thy kind-ness mer-ci-ful,
+I pray thee, com-fort me,
+As to thy ser-vant faith-ful-ly
+was prom-i-sed by thee.
+
+77And let thy ten-der mer-cies come
+to me, that I may live;
+Be-cause thy ho-ly laws to me
+sweet de-lec-ta-tion give.
+
+78Lord, let the proud a-shamed be;
+for they, with-out a cause,
+With me per-ver-sely dealt: but I
+will muse u-pon thy laws.
+
+79Let such as fear thee, and have known
+thy stat-utes, turn to me.
+80My heart let in thy laws be sound,
+that sham'd I nev-er be.
+

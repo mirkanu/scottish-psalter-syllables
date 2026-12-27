@@ -1,0 +1,35 @@
+# Psalm 93 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1The Lord doth reign, and cloth'd is he
+with maj-es-ty most bright;
+His works do shew him cloth'd to be,
+and girt a-bout with might.
+
+The world is al-so sta-blish-ed,
+that it can-not de-part.
+2Thy throne is fix'd of old, and thou
+from ev-er-last-ing art.
+
+3The floods, O Lord, have lift-ed up,
+they lift-ed up their voice;
+The floods have lift-ed up their waves,
+and made a might-y noise.
+
+4But yet the Lord, that is on high,
+is more of might by far
+Than noise of ma-ny wa-ters is,
+or great sea-bil-lows are.
+
+5Thy test-i-mo-nies ev-'ry one
+in faith-ful-ness ex-cel;
+And ho-li-ness for ev-er, Lord,
+thine house be-com-eth well.
+

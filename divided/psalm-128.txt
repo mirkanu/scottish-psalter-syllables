@@ -1,0 +1,31 @@
+# Psalm 128 — Common Meter (8.6.8.6)
+# A Song of degrees.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Bless'd is each one that fears the Lord,
+and wal-keth in his ways;
+2For of thy la-bour thou shalt eat,
+and hap-py be al-ways.
+
+3Thy wife shall as a fruit-ful vine
+by thy house' sides be found:
+Thy chil-dren like to o-live-plants
+a-bout thy ta-ble round.
+
+4Be-hold, the man that fears the Lord,
+thus bless-ed shall he be.
+5The Lord shall out of Si-on give
+his bless-ing un-to thee:
+
+Thou shalt Je-rus-lem's good be-hold
+whilst thou on earth dost dwell.
+6Thou shalt thy chil-dren's chil-dren see,
+and peace on Is-ra-el.
+

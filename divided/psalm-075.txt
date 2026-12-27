@@ -1,0 +1,51 @@
+# Psalm 75 — Common Meter (8.6.8.6)
+# To the chief Musician, Al-taschith, A Psalm or Song of Asaph.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1To thee, O God, do we give thanks,
+we do give thanks to thee;
+Be-cause thy won-drous works de-clare
+thy great name near to be.
+
+2I pur-pose, when I shall re-ceive
+the con-gre-ga-ti-on,
+That I shall judg-ment up-right-ly
+ren-der to ev-'ry one.
+
+3Dis-solv-ed is the land, with all
+that in the same do dwell;
+But I the pil-lars there-of do
+Bear up, and sta-blish well.
+
+4I to the fool-ish peo-ple said,
+Do not deal fool-ish-ly;
+And un-to those that wi-cked are,
+Lift not your horn on high.
+
+5Lift not your horn on high, nor speak
+6with stub-born neck. But know,
+That not from east, nor west, nor south,
+pro-mo-ti-on doth flow.
+
+7But God is judge; he puts down one,
+and sets an-oth-er up.
+8For in the hand of God most high
+of red wine is a cup:
+
+'Tis full of mix-ture, he pours forth,
+and makes the wi-cked all
+Wring out the bit-ter dregs there-of; yea,
+and they drink them shall.
+
+9But I for ev-er will de-clare,
+I Ja-cob's God will praise.
+10All horns of lewd men I'll cut off;
+but just men's horns will raise.
+

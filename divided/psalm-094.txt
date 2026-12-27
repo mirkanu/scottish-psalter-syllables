@@ -1,0 +1,105 @@
+# Psalm 94 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O Lord God, unto whom alone ?
+all ven-geance doth be-long;
+O might-y God, who ven-geance own'st,
+shine forth, a-ven-ging wrong.
+
+2Lift up thy-self, thou of the earth
+the sov'reign Judge that art; ?
+And un-to those that are so proud
+a due rew-ard im-part.
+
+3How long, O might-y God, shall they
+who lewd and wi-cked be,
+How long shall they who wi-cked are
+thus trium-ph haugh-ti-ly?
+
+4How long shall things most hard by them
+be ut-ter-ed and told?
+And all that work in-iq-ui-ty
+to boast them-selves be bold?
+
+5Thy folk they break in piec-es, Lord,
+thine her-i-tage op-press:
+6The wid-ow they and stran-ger slay,
+and kill the fa-ther-less.
+
+7Yet say they, God it shall not see,
+nor God of Ja-cob know.
+8Ye bru-tish peo-ple! un-der-stand;
+fools! when wise will ye grow?
+
+9The Lord did plant the ear of man,
+and hear then shall not he?
+He on-ly form'd the eye, and
+then shall he not clear-ly see?
+
+10He that the na-tions doth cor-rect,
+shall he not chas-tise you?
+He know-ledge un-to man doth teach,
+and shall him-self not know?
+
+11Man's thoughts to be but va-ni-ty
+the Lord doth well dis-cern.
+12Bless'd is the man thou chast-'nest, Lord,
+and mak'st thy law to learn:
+
+13That thou may'st give him rest from days
+of sad ad-ver-si-ty,
+Un-til the pit be digg'd for those
+that work in-iq-ui-ty.
+
+14For sure the Lord will not cast off
+those that his peo-ple be,
+Nei-ther his own in-he-ri-tance
+quit and for-sake will he:
+
+15But judg-ment un-to right-eous-ness
+shall yet re-turn a-gain;
+And all shall fol-low aft-er it
+that are right-heart-ed men.
+
+16Who will rise up for me a-gainst
+those that do wick-ed-ly?
+Who will stand up for me 'gainst those
+that work in-iq-ui-ty?
+
+17Un-less the Lord had been my help
+when I was sore opprest, ?
+Al-most my soul had in the house
+of si-lence been at rest.
+
+18When I had ut-ter-ed this word,
+my foot doth slip a-way,)
+Thy mer-cy held me up, O Lord,
+thy good-ness did me stay.
+
+19A-midst the mul-ti-tude of thoughts
+which in my heart do fight,
+My soul, lest it be o-ver-charg'd,
+thy com-forts do de-light.
+
+20Shall of in-iq-ui-ty the throne
+have fell-ow-ship with thee,
+Which mis-chief, cun-ning-ly con-triv'd,
+doth by a law de-cree?
+
+21A-gainst the right-eous souls they join,
+they guilt-less blood con-demn.
+22But of my ref-uge God's the rock,
+and my de-fence from them.
+
+23On them their own in-iq-ui-ty
+the Lord shall bring and lay,
+And cut them off in their own sin;
+our Lord God shall them slay.
+

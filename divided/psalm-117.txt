@@ -1,0 +1,20 @@
+# Psalm 117 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O give ye praise un-to the Lord,
+all na-tions that be;
+Like-wise, ye peo-ple all, ac-cord
+his name to mag-ni-fy.
+
+2For great to us-ward ev-er are
+his lov-ing-kind-ness-es:
+His truth en-dures for ev-er-more.
+The Lord O do ye bless.
+

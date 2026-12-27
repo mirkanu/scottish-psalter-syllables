@@ -1,0 +1,106 @@
+# Psalm 77 — Common Meter (8.6.8.6)
+# To the chief Musician, to Jeduthun, A Psalm of Asaph.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Un-to the Lord I with my voice,
+I un-to God did cry;
+Ev'n with my voice,
+and un-to me his ear he did ap-ply.
+
+2I in my trou-ble sought the Lord,
+my sore by night did run,
+And ceased not; my grieved soul
+did con-so-la-tion shun.
+
+3I to re-mem-brance God did call,
+yet trou-ble did re-main;
+And o-ver-whelm'd my spir-it was,
+whilst I did sore com-plain.
+
+4Mine eyes, de-barr'd from rest and sleep,
+thou mak-est still to wake;
+My trou-ble is so great that I
+unable am to speak. ?
+
+5The days of old to mind I call'd,
+and oft did think up-on
+The times and ag-es that are past
+full ma-ny years a-gone.
+
+6By night my song I call to mind,
+and com-mune with my heart;
+My sp'rit did care-ful-ly en-quire
+how I might ease my smart.
+
+7For ev-er will the Lord cast off,
+and gra-cious be no more?
+8For ev-er is his mer-cy gone?
+fails his word ev-er-more?
+
+9Is't true that to be gra-ci-ous
+the Lord forgotten hath? ?
+And that his ten-der mer-cies he
+hath shut up in his wrath?
+
+10Then did I say, That sure-ly this
+is mine in-fir-mi-ty:
+I'll mind the years of the right hand
+of him that is most High.
+
+11Yea, I re-mem-ber will the works
+per-form-ed by the Lord:
+The won-ders done of old by thee
+I sure-ly will re-cord.
+
+12I al-so will of all thy works
+my med-i-ta-tion make;
+And of thy do-ings to dis-course
+great pleas-ure I will take.
+
+13O God, thy way most ho-ly is
+with-in thy sanct-u-ary;
+And what god is so great in pow'r
+as is our God most high?
+
+14Thou art the God that won-ders do'st
+by thy right hand most strong:
+Thy might-y pow'r thou hast de-clar'd
+the na-tions a-mong.
+
+15To thine own peo-ple with thine arm
+thou didst re-dem-ption bring;
+To Ja-cob's sons,
+and to the tribes of Jo-seph that do spring.
+
+16The wa-ters, Lord, per-cei-ved thee,
+the wa-ters saw thee well;
+And they for fear a-side did flee;
+the depths on trem-bling fell.
+
+17The clouds in wa-ter forth were pour'd,
+sound loud-ly did the sky;
+And swift-ly through the world a-broad
+thine ar-rows fierce did fly.
+
+18Thy thun-der's voice a-longst the heav'n
+a migh-ty noise did make;
+By light-nings light-en'd was the world,
+th' earth trem-ble did and shake.
+
+19Thy way is in the sea, and in
+the wa-ters great thy path;
+Yet are thy foot-steps hid, O Lord;
+none know-ledge there-of hath.
+
+20Thy people thou didst safely lead, ?
+like to a flock of sheep;
+By Mo-ses' hand and Aa-ron's thou
+didst them con-duct and keep.
+

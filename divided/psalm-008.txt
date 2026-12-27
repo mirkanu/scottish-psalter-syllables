@@ -1,0 +1,46 @@
+# Psalm 8 — Common Meter (8.6.8.6)
+# To the chief Musician upon Gittith, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1How excellent in all the earth, ?
+Lord, our Lord, is thy name!
+Who hast thy glo-ry far ad-vanc'd
+a-bove the star-ry frame.
+
+2From in-fants' and from suck-lings' mouth
+thou did-est strength or-dain,
+For thy foes' cause, that so thou might'st
+th' a-ven-ging foe re-strain.
+
+3When I look up un-to the heav'ns,
+which thine own fin-gers fram'd,
+Un-to the moon, and to the stars,
+which were by thee or-dain'd;
+
+4Then say I, What is man, that he
+re-mem-ber'd is by thee?
+Or what the son of man, that thou
+so kind to him should'st be?
+
+5For thou a lit-tle low-er hast
+him than the an-gels made;
+With glo-ry and with dig-ni-ty
+thou crown-ed hast his head.
+
+6Of thy hands' works thou mad'st him lord,
+all un-der's feet didst lay;
+7All sheep and ox-en, yea, and beasts
+that in the field do stray;
+
+8Fowls of the air, fish of the sea,
+all that pass through the same.
+9How ex-cel-lent in all the earth,
+Lord, our Lord, is thy name!
+

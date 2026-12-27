@@ -1,0 +1,71 @@
+# Psalm 41 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Bless-ed is he that wise-ly doth
+the poor man's case con-sider;
+For when the time of trou-ble is,
+the Lord will him de-liv-er.
+
+2God will him keep, yea, save a-live;
+on earth he bless'd shall live;
+And to his en-e-mies' de-sire
+thou wilt him not up give.
+
+3God will give strength when he on bed
+of lan-guish-ing doth mourn;
+And in his sick-ness sore, O Lord,
+thou all his bed wilt turn.
+
+4I said, O Lord, do thou ex-tend
+thy mer-cy un-to me;
+O do thou heal my soul; for why?
+I have of-fend-ed thee.
+
+5Those that to me are en-e-mies,
+of me do e-vil say,
+When shall he die, that so his name
+may per-ish quite a-way?
+
+6To see me if he comes, he speaks
+vain words: but then his heart
+Heaps mis-chief to it, which he tells,
+when forth he doth de-part.
+
+7My ha-ters joint-ly whis-per-ing,
+'gainst me my hurt de-vise.
+8Mis-chief, say they, cleaves fast to him;
+he li'th, and shall not rise.
+
+9Yea, ev'n mine own fa-mil-iar friend,
+on whom I did re-ly,
+Who ate my bread, ev'n he his heel
+a-gainst me lift-ed high.
+
+10But, Lord, be mer-ci-ful to me,
+and up a-gain me raise,
+That I may just-ly them re-quite
+ac-cord-ing to their ways.
+
+11By this I know that cer-tain-ly
+I fa-vour'd am by thee;
+Be-cause my hate-ful en-e-my
+tri-umphs not o-ver me.
+
+12But as for me, thou me up-hold'st
+in mine in-teg-ri-ty;
+And me be-fore thy coun-ten-ance
+thou sett'st con-tin-u-ally.
+
+13The Lord, the God of Is-ra-el,
+be bless'd for ev-er then,
+From age to age e-ter-nal-ly.
+A-men, yea, and a-men.
+

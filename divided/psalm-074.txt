@@ -1,0 +1,131 @@
+# Psalm 74 — Common Meter (8.6.8.6)
+# Maschil of Asaph.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O God, why hast thou cast us off?
+is it for ev-er-more?
+A-gainst thy pas-ture-sheep why doth
+thine an-ger smoke so sore?
+
+2O call to thy re-mem-ber-ance
+thy con-gre-ga-ti-on,
+Which thou hast pur-cha-sed of old;
+still think the same up-on:
+
+The rod of thine in-her-i-tance,
+which thou re-deem-ed hast,
+This Si-on hill, where-in thou hadst
+thy dwell-ing in times past.
+
+3To these long des-o-la-tions
+thy feet lift, do not tar-ry;
+For all the ills thy foes have done
+with-in thy san-ctu-ar-y.
+
+4A-midst thy con-gre-ga-ti-ons
+thine e-nem-ies do roar:
+Their en-signs they set up for signs
+of tri-umph thee be-fore.
+
+5A man was fa-mous, and was had
+in es-ti-ma-tion,
+Ac-cord-ing as he lift-ed up
+his axe thick trees up-on.
+
+6But all at once with ax-es now
+and ham-mers they go to,
+And down the car-ved work there-of
+they break, and quite un-do.
+
+7They fired have thy san-ctu-ar-y,
+and have de-fil'd the same,
+By cast-ing down un-to the ground
+the place where dwelt thy name.
+
+8Thus said they in their hearts, Let us
+de-stroy them out of hand:
+They burnt up all the syn-a-gogues
+of God with-in the land.
+
+9Our signs we do not now be-hold;
+there is not us a-mong
+A pro-phet more, nor an-y one
+that knows the time how long.
+
+10How long, Lord, shall the en-e-my
+thus in re-proach ex-claim?
+And shall the ad-ver-sa-ry thus
+al-ways blas-pheme thy name?
+
+11Thy hand, ev'n thy right hand of might,
+why dost thou thus draw back?
+O from thy bos-om pluck it out
+for our de-liv'rance sake.
+
+12For cer-tain-ly God is my King,
+ev'n from the times of old,
+Work-ing in midst of all the earth
+sal-va-tion man-i-fold.
+
+13The sea, by thy great pow'r, to part
+a-sun-der thou didst make;
+And thou the drag-ons' heads, O Lord,
+with-in the wa-ters brake.
+
+14The le-vi-a-than's head thou brak'st
+in pie-ces, and didst give
+Him to be meat un-to the folk
+in wil-der-ness that live.
+
+15Thou clav'st the foun-tain and the flood,
+which did with streams a-bound:
+Thou dry'dst the might-y wa-ters up
+un-to the ver-y ground.
+
+16Thine on-ly is the day, O Lord,
+thine al-so is the night;
+And thou a-lone pre-pared hast
+the sun and shin-ing light.
+
+17By thee the bor-ders of the earth
+were set-tled ev-'ry where:
+The sum-mer and the win-ter both
+by thee cre-a-ted were.
+
+18That th' en-e-my re-proached hath,
+O keep it in rec-ord;
+And that the fool-ish peo-ple have
+blas-phem'd thy name, O Lord.
+
+19Unto the multitude do not ?
+thy tur-tle's soul de-liver:
+The con-gre-ga-tion of thy poor
+do not for-get for ever.
+
+20Unto thy cov'nant have respect; ?
+for earth's dark pla-ces be
+Full of the hab-i-ta-tions
+of hor-rid cru-el-ty.
+
+21O let not those that be op-press'd
+re-turn a-gain with shame:
+Let those that poor and need-y are
+give praise unto thy name. ?
+
+22Do thou, O God, a-rise and plead
+the cause that is thine own:
+Re-mem-ber how thou art re-proach'd
+still by the fool-ish one.
+
+23Do not for-get the voice of those
+that are thine en-e-mies:
+Of those the tum-ult ev-er grows
+that do a-gainst thee rise.
+

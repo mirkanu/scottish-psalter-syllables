@@ -1,0 +1,102 @@
+# Psalm 45 — Short Meter (6.6.8.6)
+# Second Version.
+# To the chief Musician upon Shoshannim, for the sons of Korah, Maschil, A Song of loves.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: SM
+# shape: 6 6 8 6
+1My heart in-di-ting is
+good matter in a song: ?
+I speak the things that I have made,
+which to the King be-long:
+
+My tongue shall be as quick,
+his ho-nour to in-dite,
+As is the pen of an-y scribe
+that us-eth fast to write.
+
+2Thou'rt fai-rest of all men;
+grace in thy lips doth flow:
+And there-fore bless-ings ev-er-more
+on thee doth God be-stow.
+
+3Thy sword gird on thy thigh,
+thou that art most of might:
+Ap-pear in dread-ful ma-jes-ty,
+and in thy glo-ry bright.
+
+4For meek-ness, truth, and right,
+ride prosp'rously in state; ?
+And thy right hand shall teach to thee
+things ter-ri-ble and great.
+
+5Thy shafts shall pierce their hearts
+that foes are to the King;
+Where-by in-to sub-jec-ti-on
+the peo-ple thou shalt bring.
+
+6Thy roy-al seat, O Lord,
+for ev-er shall re-main:
+The scep-tre of thy king-dom doth
+all right-eous-ness main-tain.
+
+7Thou lov'st right, and hat'st ill;
+for God, thy God, most high,
+A-bove thy fel-lows hath with th' oil
+of joy a-noint-ed thee.
+
+8Of myrrh and spi-ces sweet
+a smell thy gar-ments had,
+Out of the iv'ry pal-a-ces,
+where-by they made thee glad.
+
+9And in thy glo-rious train
+kings' daugh-ters wait-ing stand;
+And thy fair queen, in O-phir gold,
+doth stand at thy right hand.
+
+10O daugh-ter, take good heed,
+in-cline, and give good ear;
+Thou must for-get thy kin-dred all,
+and fa-ther's house most dear.
+
+11Thy beau-ty to the King
+shall then de-light-ful be:
+And do thou hum-bly wor-ship him,
+be-cause thy Lord is he.
+
+12The daugh-ter then of Tyre
+there with a gift shall be,
+And all the wealth-y of the land
+shall make their suit to thee.
+
+13The daugh-ter of the King
+all glo-rious is wi-thin;
+And with em-broid-er-ies of gold
+her gar-ments wrought have been.
+
+14She com-eth to the King
+in robes with nee-dle wrought;
+The virgins that do follow her ?
+shall unto thee be brought. ?
+
+15They shall be brought with joy,
+and mirth on ev-'ry side,
+Into the palace of the King, ?
+and there they shall abide. ?
+
+16And in thy fathers' stead, ?
+thy children thou may'st take, ?
+And in all places of the earth ?
+them noble princes make. ?
+
+17I will shew forth thy name
+to generations all: ?
+Therefore the people evermore ?
+to thee give praises shall. ?
+

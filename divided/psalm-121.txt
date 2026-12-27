@@ -1,0 +1,31 @@
+# Psalm 121 — Common Meter (8.6.8.6)
+# A Song of degrees.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1I to the hills will lift mine eyes,
+from whence doth come mine aid.
+2My safe-ty com-eth from the Lord,
+who heav'n and earth hath made.
+
+3Thy foot he'll not let slide, nor will
+he slum-ber that thee keeps.
+4Be-hold, he that keeps Is-ra-el,
+he slum-bers not, nor sleeps.
+
+5The Lord thee keeps, the Lord thy shade
+on thy right hand doth stay:
+6The moon by night thee shall not smite,
+nor yet the sun by day.
+
+7The Lord shall keep thy soul; he shall
+pre-serve thee from all ill.
+8Hence-forth thy go-ing out and in
+God keep for ev-er will.
+

@@ -1,0 +1,31 @@
+# Psalm 120 — Common Meter (8.6.8.6)
+# A Song of degrees.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1In my distress to God I cry'd, ?
+and he gave ear to me.
+2From lying lips, and guileful tongue, ?
+O Lord, my soul set free.
+
+3What shall be giv'n thee? or what
+shall be done to thee, false tongue?
+4Ev'n burn-ing coals of ju-ni-per,
+sharp ar-rows of the strong.
+
+5Woe's me that I in Me-sech am
+a so-jour-ner so long;
+That I in ta-ber-na-cles dwell
+to Ke-dar that be-long.
+
+6My soul with him that hat-eth peace
+hath long a dwell-er been.
+7I am for peace; but when I speak,
+for bat-tle they are keen.
+

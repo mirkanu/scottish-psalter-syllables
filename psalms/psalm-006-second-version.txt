@@ -1,0 +1,54 @@
+# Psalm 6 — Common Meter (8.6.8.6)
+# Second Version.
+# To the chief Musician on Neginoth upon Sheminith, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# metre: CM
+# shape: 8 6 8 6
+1In thy great indignation,
+O Lord, rebuke me not;
+Nor on me lay thy chast 'ning hand,
+in thy displeasure hot.
+
+2Lord, I am weak, therefore on me
+have mercy, and me spare:
+Heal me, O Lord, because thou know'st
+my bones much vexed are.
+
+3My soul is vexed sore:
+but, Lord, how long stay wilt thou make?
+4Return, Lord, free my soul; and save
+me, for thy mercies' sake.
+
+5Because of thee in death there shall
+no more remembrance be:
+Of those that in the grave do lie,
+who shall give thanks to thee?
+
+6I with my groaning weary am,
+and all the night my bed
+I caused for to swim;
+with tears my couch I watered.
+
+7By reason of my vexing grief,
+mine eye consumed is;
+It waxeth old, because of all
+that be mine enemies.
+
+8But now, depart from me all ye
+that work iniquity:
+For why? the Lord hath heard my voice,
+when I did mourn and cry.
+
+9Unto my supplication
+the Lord did hearing give:
+When I to him my prayer make,
+the Lord will it receive.
+
+10Let all be sham'd and troubled sore,
+That en'mies are to me;
+Let them turn back, and suddenly
+ashamed let them be.
+

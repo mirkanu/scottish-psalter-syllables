@@ -1,0 +1,41 @@
+# Psalm 119:17-24 — Common Meter (8.6.8.6)
+# Part 3.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+17With me thy ser-vant, in thy grace,
+deal boun-ti-ful-ly, Lord:
+That by thy fa-vor I may live,
+and du-ly keep thy word.
+
+18O-pen mine eyes, that of thy law
+the won-ders I may see.
+19I am a stran-ger on this earth,
+hide not thy laws from me.
+
+20My soul with-in me breaks,
+and doth much faint-ing still en-dure,
+Through long-ing that it hath all times
+un-to thy judg-ments pure.
+
+21Thou hast re-buk'd the cur-sed proud,
+who from thy pre-cepts swerve.
+22Re-proach and shame re-move from me,
+for I thy laws ob-serve.
+
+23A-gainst me prin-ces spake with spite,
+while they in coun-cil sat:
+But I thy ser-vant did u-pon
+thy stat-utes med-i-tate.
+
+24My com-fort, and my heart's de-light,
+thy test-i-mo-nies be;
+And they, in all my doubts and fears,
+are coun-sel-lors to me.
+

@@ -1,0 +1,40 @@
+# Psalm 119:161-168 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+161Prin-ces have per-sec-ut-ed me,
+al-though no cause they saw:
+But still of thy most ho-ly word
+my heart doth stand in awe.
+
+162I at thy word re-joice, as one
+of spoil that finds great store.
+163Thy law I love; but ly-ing all
+I hate and do a-bhor.
+
+164Sev'n times a-day it is my care
+to give due praise to thee;
+Be-cause of all thy judg-ments, Lord,
+which right-eous ev-er be.
+
+165Great peace have they who love thy law;
+of-fence they shall have none.
+166I hop'd for thy sal-va-tion, Lord,
+and thy com-mands have done.
+
+167My soul thy test-i-mo-nies pure
+ob-serv-ed care-ful-ly;
+On them my heart is set, and them
+I love ex-ceed-ing-ly.
+
+168Thy test-i-mo-nies and thy laws
+I kept with spe-cial care;
+For all my works and ways each one
+be-fore thee o-pen are.
+

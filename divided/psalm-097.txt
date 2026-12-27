@@ -1,0 +1,60 @@
+# Psalm 97 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1God reign-eth, let the earth be glad,
+and isles re-joice each one.
+2Dark clouds him com-pass; and in right
+with judg-ment dwells his throne.
+
+3Fire goes be-fore him,
+and his foes it burns up round a-bout:
+4His light-nings light-en did the world; earth saw,
+and shook through-out.
+
+5Hills at the pre-sence of the Lord,
+like wax, did melt a-way;
+Ev'n at the pre-sence of the Lord
+of all the earth, I say.
+
+6The heav'ns de-clare his right-eous-ness,
+all men his glo-ry see.
+7All who serve grav-en im-ages,
+con-found-ed let them be.
+
+Who do of i-dols boast them-selves,
+let shame up-on them fall:
+Ye that are call-ed gods, see that
+ye do him wor-ship all.
+
+8Si-on did hear, and joy-ful was,
+glad Ju-dah's daugh-ters were;
+They much re-joic'd, O Lord, be-cause
+thy judg-ments did ap-pear.
+
+9For thou, O Lord, art high a-bove
+all things on earth that are;
+A-bove all o-ther gods thou art
+ex-al-ted ve-ry far.
+
+10Hate ill, all ye that love the Lord:
+his saints' souls keep-eth he;
+And from the hands of wi-cked men
+he sets them safe and free.
+
+11For all those that be right-e-ous
+sown is a joy-ful light,
+And glad-ness sown is for all those
+that are in heart up-right.
+
+12Ye right-eous, in the Lord re-joice;
+ex-press your thank-ful-ness,
+When ye in-to your mem-o-ry
+do call his ho-li-ness.
+

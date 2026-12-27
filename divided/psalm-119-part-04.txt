@@ -1,0 +1,41 @@
+# Psalm 119:25-32 — Common Meter (8.6.8.6)
+# Part 4.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+25My soul to dust cleaves: quic-ken me,
+ac-cord-ing to thy word.
+26My ways I shew'd, and me thou heard'st:
+teach me thy stat-utes, Lord.
+
+27The way of thy commandements ?
+make me a-right to know;
+So all thy works that wond-rous are
+I shall to oth-ers show.
+
+28My soul doth melt, and drop a-way,
+for hea-vi-ness and grief:
+To me, ac-cord-ing to thy word,
+give strength, and send re-lief.
+
+29From me the wi-cked way of lies
+let far re-mov-ed be;
+And gra-cious-ly thy ho-ly law
+do thou grant un-to me.
+
+30I cho-sen have the per-fect way
+of truth and ver-i-ty:
+Thy judg-ments that most right-eous are
+be-fore me laid have I.
+
+31I to thy test-i-mo-nies cleave;
+shame do not on me cast.
+32I'll run thy pre-cepts' way, when thou
+my heart en-large-d hast.
+

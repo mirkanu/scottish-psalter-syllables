@@ -1,0 +1,66 @@
+# Psalm 141 — Common Meter (8.6.8.6)
+# A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O Lord, I un-to thee do cry,
+do thou make haste to me,
+And give an ear un-to my voice,
+when I cry un-to thee.
+
+2As in-cen-se let my prayer be
+di-rect-ed in thine eyes;
+And the up-lift-ing of my hands
+as th' ev 'ning sacrifice. ?
+
+3Set, Lord, a watch be-fore my mouth,
+keep of my lips the door.
+4My heart in-cline thou not un-to
+the ills I should a-bhor,
+
+To prac-tise wi-cked works with men
+that work in-iqui-ty;
+And with their de-li-cates my taste
+let me not sa-tis-fy.
+
+5Let him that right-eous is me smite,
+it shall a kind-ness be;
+Let him re-prove, I shall it count
+a pre-cious oil to me:
+
+Such smi-ting shall not break my head;
+for yet the time shall fall,
+When I in their ca-lam-i-ties
+to God pray for them shall.
+
+6When as their judg-es down shall be
+in sto-ny pla-ces cast,
+Then shall they hear my words; for they
+shall sweet be to their taste.
+
+7A-bout the grave's de-vour-ing mouth
+our bones are scat-ter'd round,
+As wood which men do cut and cleave
+lies scat-ter'd on the ground.
+
+8But un-to thee, O God the Lord,
+mine eyes up-lift-ed be:
+My soul do not leave des-ti-tute;
+my trust is set on thee.
+
+9Lord, keep me safe-ly from the snares
+which they for me pre-pare;
+And from the sub-tile gins of them
+that wi-cked wor-kers are.
+
+10Let work-ers of in-iq-ui-ty
+in-to their own nets fall,
+Whilst I do, by thine help, e-scape
+the dan-ger of them all.
+

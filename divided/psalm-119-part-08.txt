@@ -1,0 +1,41 @@
+# Psalm 119:57-64 — Common Meter (8.6.8.6)
+# Part 8.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+57Thou my sure por-tion art a-lone,
+which I did chuse, O Lord:
+I have re-solv'd, and said, that I
+would keep thy ho-ly word.
+
+58With my whole heart I did en-treat
+thy face and fa-vour free:
+Ac-cord-ing to thy gra-cious word
+be mer-ci-ful to me.
+
+59I thought up-on my for-mer ways,
+and did my life well try;
+And to thy tes-ti-mo-nies pure
+my feet then turn-ed I.
+
+60I did not stay, nor lin-ger long,
+as those that sloth-ful are;
+But has-ti-ly thy laws to keep
+my-self I did pre-pare.
+
+61Bands of ill men me robb'd; yet I
+thy pre-cepts did not slight.
+62I'll rise at mid-night thee to praise,
+ev'n for thy judg-ments right.
+
+63I am com-pan-ion to all those
+who fear, and thee o-bey.
+64O Lord, thy mer-cy fills the earth:
+teach me thy laws, I pray.
+

@@ -1,0 +1,71 @@
+# Psalm 62 — Common Meter (8.6.8.6)
+# To the chief Musician, to Jeduthun, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1My soul with ex-pec-ta-tion
+de-pends on God in-deed;
+My strength and my sal-va-tion doth
+from him a-lone pro-ceed.
+
+2He on-ly my sal-va-tion is,
+and my strong rock is he:
+He on-ly is my sure de-fence;
+much mov'd I shall not be.
+
+3How long will ye a-gainst a man
+plot mis-chief? ye shall all
+Be slain; ye as a tott'ring fence shall be,
+and bow-ing wall.
+
+4They on-ly plot to cast him down
+from his ex-cel-len-cy:
+They joy in lies; with mouth they bless,
+but they curse in-ward-ly.
+
+5My soul, wait thou with pa-ti-ence
+u-pon thy God a-lone;
+On him de-pen-deth all my hope
+and ex-pec-ta-ti-on.
+
+6He on-ly my sal-va-tion is,
+and my strong rock is he;
+He on-ly is my sure de-fence:
+I shall not mov-ed be.
+
+7In God my glo-ry plac-ed is,
+and my sal-va-tion sure;
+In God the rock is of my strength,
+my ref-uge most se-cure.
+
+8Ye peo-ple, place your con-fi-dence
+in him con-tin-u-ally;
+Be-fore him pour ye out your heart:
+God is our ref-uge high.
+
+9Sure-ly mean men are va-ni-ty,
+and great men are a lie;
+In balance laid, they wholly are ?
+more light than va-ni-ty.
+
+10Trust ye not in op-pres-sion,
+in robb-'ry be not vain;
+On wealth set not your hearts, when as
+in-creas-ed is your gain.
+
+11God hath it spo-ken once to me,
+yea, this I heard a-gain,
+That pow-er to Al-migh-ty God
+a-lone doth ap-per-tain.
+
+12Yea, mer-cy al-so un-to thee
+be-longs, O Lord, a-lone:
+For thou ac-cord-ing to his work
+re-ward-est ev-'ry one.
+

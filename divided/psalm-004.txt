@@ -1,0 +1,46 @@
+# Psalm 4 — Common Meter (8.6.8.6)
+# To the chief Musician on Neginoth, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Give ear un-to me when I call,
+God of my right-eous-ness:
+Have mer-cy, hear my pray'r; thou hast
+en-larg'd me in dis-tress.
+
+2O ye the sons of men! how long
+will ye love van-i-ties?
+How long my glo-ry turn to shame,
+and will ye fol-low lies?
+
+3But know, that for him-self the Lord
+the god-ly man doth choose:
+The Lord, when I on him do call,
+to hear will not re-fuse.
+
+4Fear, and sin not; talk with your heart on bed,
+and silent be. ?
+5Off 'rings present of righteousness, ?
+and in the Lord trust ye.
+
+6O who will shew us any good? ?
+is that which many say: ?
+But of thy countenance the light, ?
+Lord, lift on us alway. ?
+
+7Upon my heart, bestow'd by thee, ?
+more gladness I have found ?
+Than they, ev'n then, when corn and wine
+did most with them abound. ?
+
+8I will both lay me down in peace,
+and quiet sleep will take; ?
+Because thou only me to dwell ?
+in safe-ty, Lord, dost make.
+

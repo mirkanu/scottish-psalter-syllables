@@ -1,0 +1,40 @@
+# Psalm 119:153-160 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+153Con-sid-er mine af-flic-tion,
+in safe-ty do me set:
+De-liv-er me, O Lord, for I
+thy law do not for-get.
+
+154Af-ter thy word re-vive thou me: save me,
+and plead my cause.
+155Sal-va-tion is from sin-ners far;
+for they seek not thy laws.
+
+156O Lord, both great and man-i-fold
+thy ten-der mer-cies be:
+Ac-cord-ing to thy judg-ments just,
+re-vive and quick-en me.
+
+157My per-sec-u-tors ma-ny are,
+and foes that do com-bine;
+Yet from thy test-i-mo-nies pure
+my heart doth not de-cline.
+
+158I saw trans-gress-ors, and was griev'd;
+for they keep not thy word.
+159See how I love thy law! as thou
+art kind, me quick-en, Lord.
+
+160From the be-gin-ning all thy word
+hath been most true and sure:
+Thy right-eous judg-ments ev-'ry one
+for ev-er-more en-dure.
+

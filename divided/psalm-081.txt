@@ -1,0 +1,76 @@
+# Psalm 81 — Common Meter (8.6.8.6)
+# To the chief Musician upon Gittith, A Psalm of Asaph.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Sing loud to God our strength; with joy
+to Ja-cob's God do sing.
+2Take up a psalm, the pleas-ant harp,
+tim-brel and psalt-'ry bring.
+
+3Blow trum-pets at new-moon, what day
+our feast ap-point-ed is:
+4For charge to Is-r'el,
+and a law of Ja-cob's God was this.
+
+5To Jo-seph this a tes-ti-mo-ny
+he made, when E-gypt land
+He trav-ell'd through, where speech I heard
+I did not un-der-stand.
+
+6His shoul-der I from bur-dens took,
+his hands from pots did free.
+7Thou didst in trou-ble on me call,
+and I de-liv-er'd thee:
+
+In se-cret place of thun-der-ing
+I did thee an-swer make;
+And at the streams of Mer-i-bah
+of thee a proof did take.
+
+8O thou, my peo-ple, give an ear,
+I'll tes-ti-fy to thee;
+To thee, O Isr'el, if thou wilt ?
+but heark-en un-to me.
+
+9In midst of thee there shall not be
+an-y strange god at all;
+Nor un-to an-y god un-known
+thou bow-ing down shalt fall.
+
+10I am the Lord thy God, which did
+from E-gypt land thee guide;
+I'll fill thy mouth a-bun-dant-ly,
+do thou it o-pen wide.
+
+11But yet my peo-ple to my voice
+would not at-ten-tive be;
+And ev'n my cho-sen Is-ra-el
+he would have none of me.
+
+12So to the lust of their own hearts
+I them de-liv-er-ed;
+And then in coun-sels of their own
+they vain-ly wan-der-ed.
+
+13O that my peo-ple had me heard,
+Is-r'el my ways had chose!
+14I had their en-mies soon sub-du'd,
+my hand turn'd on their foes.
+
+15The ha-ters of the Lord to him
+sub-mis-sion should have feign'd;
+But as for them, their time should have
+for ev-er-more re-main'd.
+
+16He should have al-so fed them with
+the fi-nest of the wheat;
+Of ho-ney from the rock thy fill
+I should have made thee eat.
+

@@ -1,0 +1,41 @@
+# Psalm 119:81-88 — Common Meter (8.6.8.6)
+# Part 11.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+81My soul for thy sal-va-tion faints;
+yet I thy word be-lieve.
+82Mine eyes fail for thy word: I say,
+When wilt thou com-fort give?
+
+83For like a bot-tle I'm be-come,
+that in the smoke is set:
+I'm black, and parch'd with grief; yet I
+thy stat-utes not for-get.
+
+84How man-y are thy ser-vant's days?
+when wilt thou ex-e-cute
+Just judg-ment on these wi-cked men
+that do me per-se-cute?
+
+85The proud have dig-ged pits for me,
+which is a-gainst thy laws.
+86Thy words all faith-ful are: help me,
+pur-su'd with-out a cause.
+
+87They so con-sum'd me, that on earth
+my life they scarce did leave:
+Thy pre-cepts yet for-sook I not,
+but close to them did cleave.
+
+88Af-ter thy lov-ing-kind-ness, Lord,
+me quick-en, and pre-serve:
+The tes-ti-mo-ny of thy mouth
+so shall I still ob-serve.
+

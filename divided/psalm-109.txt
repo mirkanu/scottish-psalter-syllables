@@ -1,0 +1,151 @@
+# Psalm 109 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O thou the God of all my praise,
+do thou not hold thy peace;
+2For mouths of wicked men to speak ?
+against me do not cease: ?
+
+The mouths of vile deceitful men ?
+against me open'd be; ?
+And with a false and lying tongue ?
+they have accused me. ?
+
+3They did beset me round about ?
+with words of hateful spight: ?
+And though to them no cause I gave,
+against me they did fight. ?
+
+4They for my love became my foes, ?
+but I me set to pray.
+5E-vil for good, hat-red for love,
+to me they did re-pay.
+
+6Set thou the wi-cked o-ver him;
+and u-pon his right hand
+Give thou his great-est e-ne-my,
+ev'n Sa-tan, leave to stand.
+
+7And when by thee he shall be judg'd,
+let him con-dem-ned be;
+And let his pray'r be turn'd to sin,
+when he shall call on thee.
+
+8Few be his days, and in his room
+his charge an-oth-er take.
+9His chil-dren let be fa-ther-less,
+his wife a wid-ow make.
+
+10His chil-dren let be va-ga-bonds,
+and beg con-tin-ual-ly;
+And from their pla-ces de-sol-ate
+seek bread for their sup-ply.
+
+11Let co-vet-ous ex-tor-tion-ers
+catch all he hath a-way:
+Of all for which he la-bour'd hath
+let stran-gers make a prey.
+
+12Let there be none to pi-ty him,
+let there be none at all
+That on his chil-dren fa-ther-less
+will let his mer-cy fall.
+
+13Let his pos-ter-i-ty from earth
+cut off for ev-er be,
+And in the foll'wing age their name
+be blot-ted out by thee.
+
+14Let God his fa-ther's wick-ed-ness
+still to rem-em-brance call;
+And ne-ver let his mo-ther's sin
+be blot-ted out at all.
+
+15But let them all be-fore the Lord
+ap-pear con-tin-u-ally,
+That he may wholly from the earth ?
+cut off their mem-o-ry.
+
+16Be-cause he mer-cy mind-ed not,
+but per-sec-u-ted still
+The poor and need-y, that he might
+the bro-ken-heart-ed kill.
+
+17As he in curs-ing pleas-ure took,
+so let it to him fall;
+As he de-light-ed not to bless,
+so bless him not at all.
+
+18As cursing he like clothes put on, ?
+into his bowels so, ?
+Like water, and into his bones, ?
+like oil, down let it go.
+
+19Like to the garment let it be ?
+which doth himself array, ?
+And for a girdle, wherewith he ?
+is girt about alway. ?
+
+20From God let this be their reward ?
+that en'mies are to me, ?
+And their reward that speak against ?
+my soul maliciously. ?
+
+21But do thou, for thine own name's sake,
+O God the Lord, for me:
+Sith good and sweet thy mer-cy is,
+from trou-ble set me free.
+
+22For I am poor and in-di-gent,
+af-flict-ed sore am I,
+My heart with-in me al-so is
+wound-ed ex-ceed-ing-ly.
+
+23I pass like a de-clin-ing shade,
+am like the lo-cust tost:
+24My knees through fast-ing weak-en'd are,
+my flesh hath fat-ness lost.
+
+25I al-so am a vile re-proach
+un-to them made to be;
+And they that did u-pon me look
+did shake their heads at me.
+
+26O do thou help and suc-cour me,
+who art my God and Lord:
+And, for thy ten-der mer-cy's sake,
+safe-ty to me af-ford:
+
+27That there-by they may know that this
+is thy al-might-y hand;
+And that thou, Lord, hast done the same,
+they may well un-der-stand.
+
+28Al-though they curse with spite, yet, Lord,
+bless thou with lov-ing voice:
+Let them a-sham'd be when they rise;
+thy ser-vant let re-joice.
+
+29Let thou mine ad-ver-sa-ries all
+with shame be clothed o-ver;
+And let the-ir own con-fu-sion
+them, as a man-tle, cover.
+
+30But as for me, I with my mouth
+will great-ly praise the Lord;
+And I a-mong the mul-ti-tude
+his prais-es will re-cord.
+
+31For he shall stand at his right hand
+who is in pov-er-ty,
+To save him from all those that would
+con-demn his soul to die.
+

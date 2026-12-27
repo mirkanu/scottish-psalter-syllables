@@ -1,0 +1,31 @@
+# Psalm 123 — Common Meter (8.6.8.6)
+# A Song of degrees.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O thou that dwe-llest in the heav'ns,
+I lift mine eyes to thee.
+2Be-hold, as ser-vants' eyes do look
+their mas-ters' hand to see,
+
+As hand-maid's eyes her mis-tress' hand;
+so do our eyes at-tend
+U-pon the Lord our God, un-til
+to us he mer-cy send.
+
+3O Lord, be gra-ci-ous to us,
+un-to us gra-cious be;
+Be-cause re-plen-ish'd with con-tempt
+ex-ceed-ing-ly are we.
+
+4Our soul is fill'd with scorn of those
+that at their ease a-bide,
+And with the in-so-lent con-tempt
+of those that swell in pride.
+

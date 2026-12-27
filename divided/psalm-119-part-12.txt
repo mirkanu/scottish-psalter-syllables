@@ -1,0 +1,41 @@
+# Psalm 119:89-96 — Common Meter (8.6.8.6)
+# Part 12.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+89Thy word for ev-er is, O Lord,
+in heav-en sett-led fast;
+90Un-to all gen-er-a-ti-ons
+thy faith-ful-ness doth last:
+
+The earth thou hast es-tab-lish-ed,
+and it a-bides by thee.
+91This day they stand as thou or-dain'dst;
+for all thy ser-vants be.
+
+92Un-less in thy most per-fect law
+my soul de-lights had found,
+I should have per-i-shed, when as
+my trou-bles did a-bound.
+
+93Thy pre-cepts I will ne'er for-get;
+they quick-'ning to me brought.
+94Lord, I am thine; O save thou me:
+thy pre-cepts I have sought.
+
+95For me the wick-ed have laid wait,
+me seek-ing to de-stroy:
+But I thy test-i-mo-nies true
+con-sid-er will with joy.
+
+96An end of all per-fec-ti-on
+here have I seen, O God:
+But as for thy commandement, ?
+it is ex-ceed-ing broad.
+

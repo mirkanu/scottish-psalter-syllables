@@ -1,0 +1,71 @@
+# Psalm 21 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1The king in thy great strength, O Lord,
+shall ver-y joy-ful be:
+In thy sal-va-ti-on re-joice
+how veh'mently shall he! ?
+
+2Thou hast be-stow-ed up-on him
+all that his heart would have;
+And thou from him didst not with-hold
+what-e'er his lips did crave.
+
+3For thou with bless-ings him pre-vent'st
+of good-ness man-i-fold;
+And thou hast set up-on his head
+a crown of pur-est gold.
+
+4When he de-sired life of thee,
+thou life to him didst give;
+Ev'n such a length of days,
+that he for ev-er-more should live.
+
+5In that sal-va-tion wrought by thee
+his glo-ry is made great;
+Ho-nour and com-ely ma-jes-ty
+thou hast up-on him set.
+
+6Be-cause that thou for ev-er-more
+most bless-ed hast him made;
+And thou hast with thy coun-te-nance
+made him ex-ceed-ing glad.
+
+7Be-cause the king up-on the Lord
+his con-fi-dence doth lay;
+And through the grace of the most High
+shall not be mov'd a-way.
+
+8Thine hand shall all those men find out
+that en-mies are to thee;
+Ev'n thy right hand shall find out those
+of thee that ha-ters be.
+
+9Like fi-ery ov'n thou shalt them make,
+when kin-dled is thine ire;
+God shall them swal-low in his wrath,
+de-vour them shall the fire.
+
+10Their fruit from earth thou shalt de-stroy,
+their seed men from a-mong:
+11For they be-yond their might 'gainst thee
+did plot misch-ief and wrong.
+
+12Thou there-fore shalt make them turn back,
+when thou thy shafts shalt place
+U-pon thy strings, made rea-dy all
+to fly a-gainst their face.
+
+13In thy great pow'r and strength, O Lord,
+be thou ex-alt-ed high;
+So shall we sing with joy-ful hearts,
+thy pow-er praise shall we.
+

@@ -1,0 +1,45 @@
+# Psalm 137 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1By Babel's streams we sat and wept, ?
+when Si-on we thought on.
+2In midst there-of we hang'd our harps
+the wil-low-trees up-on.
+
+3For there a song re-qui-red they,
+who did us cap-tive bring:
+Our spoil-ers call'd for mirth, and said,
+A song of Si-on sing.
+
+4O how the Lord's song shall we sing
+with-in a for-eign land?
+5If thee, Jerus'lem, I forget, ?
+skill part from my right hand.
+
+6My tongue to my mouth's roof let cleave,
+if I do thee for-get,
+Jerusalem, and thee a-bove
+my chief joy do not set.
+
+7Re-mem-ber E-dom's chil-dren, Lord,
+who in Jerus'lems day,
+E-v'n un-to its foun-da-tion,
+Raze, raze it quite, did say.
+
+8O daugh-ter thou of Bab-y-lon,
+near to de-struc-ti-on;
+Bless'd shall he be that thee re-wards,
+as thou to us hast done.
+
+9Yea, hap-py sure-ly shall he be
+thy ten-der lit-tle ones
+Who shall lay hold up-on,
+and them shall dash a-gainst the stones.
+

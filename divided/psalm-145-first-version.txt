@@ -1,0 +1,92 @@
+# Psalm 145 — Common Meter (8.6.8.6)
+# First Version.
+# David's Psalm of praise.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1I'll thee ex-tol, my God, O King;
+I'll bless thy name al-ways.
+2Thee will I bless each day, and will
+thy name for ev-er praise.
+
+3Great is the Lord, much to be prais'd;
+his great-ness search ex-ceeds.
+4Race un-to race shall praise thy works,
+and shew thy might-y deeds.
+
+5I of thy glo-rious maj-es-ty
+the ho-nour will re-cord;
+I'll speak of all thy might-y works,
+which won-drous are, O Lord.
+
+6Men of thine acts the might shall show,
+thine acts that dread-ful are;
+And I, thy glo-ry to ad-vance,
+thy great-ness will de-clare.
+
+7The mem-'ry of thy good-ness great
+they large-ly shall ex-press;
+With songs of praise they shall ex-tol
+thy per-fect right-eous-ness.
+
+8The Lord is ver-y gra-cious,
+in him com-pas-sions flow;
+In mer-cy he is ver-y great,
+and is to an-ger slow.
+
+9The Lord JE-HO-VAH un-to all
+his good-ness doth de-clare;
+And o-ver all his oth-er works
+his ten-der mer-cies are.
+
+10Thee all thy works shall praise, O Lord,
+and thee thy saints shall bless;
+11They shall thy king-dom's glo-ry show,
+thy pow'r by speech ex-press:
+
+12To make the sons of men to know
+his acts done might-i-ly,
+And of his king-dom th' ex-cel-lent
+and glo-rious maj-es-ty.
+
+13Thy king-dom shall for ev-er stand,
+thy reign through ag-es all.
+14God rais-eth all that are bow'd down,
+up-hold-eth all that fall.
+
+15The eyes of all things wait on thee,
+the giv-er of all good;
+And thou, in time con-ven-i-ent,
+be-stow'st on them their food:
+
+16Thine hand thou open'st lib'rally, ?
+and of thy boun-ty gives
+E-nough to sat-is-fy the need
+of ev'ry thing that lives.
+
+17The Lord is just in all his ways,
+ho-ly in his works all.
+18God's near to all that call on him,
+in truth that on him call.
+
+19He will ac-com-plish the de-sire
+of those that do him fear:
+He al-so will de-liv-er them,
+and he their cry will hear.
+
+20The Lord pre-serves all who him love,
+that nought can them an-noy:
+But he all those that wi-cked are
+will ut-ter-ly de-stroy.
+
+21My mouth the prais-es of the Lord
+to pub-lish cease shall never:
+Let all flesh bless his ho-ly name
+for e-ver and for e-ver.
+

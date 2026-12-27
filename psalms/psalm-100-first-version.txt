@@ -1,0 +1,29 @@
+# Psalm 100 — Long Meter (8.8.8.8)
+# First Version.
+# A Psalm of praise.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# metre: LM (long meter, 88 88)
+# shape: 8 8 8 8
+1All people that on earth do dwell,
+Sing to the Lord with cheerful voice.
+2Him serve with mirth, his praise forth tell,
+Come ye before him and rejoice.
+
+3Know that the Lord is God indeed;
+Without our aid he did us make:
+We are his flock, he doth us feed,
+And for his sheep he doth us take.
+
+4O enter then his gates with praise,
+Approach with joy his courts unto:
+Praise, laud, and bless his name always,
+For it is seemly so to do.
+
+5For why? the Lord our God is good,
+His mercy is for ever sure;
+His truth at all times firmly stood,
+And shall from age to age endure.
+

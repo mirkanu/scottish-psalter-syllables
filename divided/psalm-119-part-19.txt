@@ -1,0 +1,40 @@
+# Psalm 119:145-152 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+145With my whole heart I cry'd, Lord, hear;
+I will thy word ob-ey.
+146I cry'd to thee; save me, and I
+will keep thy laws al-way.
+
+147I of the morn-ing did pre-vent
+the dawn-ing, and did cry:
+For all mine ex-pec-ta-ti-on
+did on thy word re-ly.
+
+148Mine eyes did time-ous-ly pre-vent
+the watch-es of the night,
+That in thy word with care-ful mind
+then med-i-tate I might.
+
+149Af-ter thy lov-ing-kind-ness hear
+my voice, that calls on thee:
+Ac-cord-ing to thy judg-ment, Lord,
+re-vive and quick-en me.
+
+150Who fol-low mis-chief they draw nigh;
+they from thy law are far:
+151But thou art near, Lord; most firm truth
+all thy com-mand-ments are.
+
+152As for thy test-i-mo-nies all,
+of old this have I try'd,
+That thou hast sure-ly foun-ded them
+for ev-er to a-bide.
+

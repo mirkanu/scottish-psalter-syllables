@@ -1,0 +1,38 @@
+# Psalm 119:89-96 — Common Meter (8.6.8.6)
+# Part 12.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# metre: CM
+# shape: 8 6 8 6
+89Thy word for ever is, O Lord,
+in heaven settled fast;
+90Unto all generations
+thy faithfulness doth last:
+
+The earth thou hast established,
+and it abides by thee.
+91This day they stand as thou ordain'dst;
+for all thy servants be.
+
+92Unless in thy most perfect law
+my soul delights had found,
+I should have perished, when as
+my troubles did abound.
+
+93Thy precepts I will ne'er forget;
+they quick'ning to me brought.
+94Lord, I am thine; O save thou me:
+thy precepts I have sought.
+
+95For me the wicked have laid wait,
+me seeking to destroy:
+But I thy testimonies true
+consider will with joy.
+
+96An end of all perfection
+here have I seen, O God:
+But as for thy commandement,
+it is exceeding broad.
+

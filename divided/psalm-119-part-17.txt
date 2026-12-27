@@ -1,0 +1,46 @@
+# Psalm 119:129-136 — Common Meter (8.6.8.6)
+# Part 17.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+129Thy sta-tutes, Lord, are won-der-ful,
+my soul them keeps with care.
+130The en-trance of thy words gives light,
+makes wise who sim-ple are.
+
+131My mouth I have wide o-pened,
+and pan-ted earn-est-ly,
+While after thy commandements ?
+I long'd ex-ceed-ing-ly.
+
+132Look on me, Lord, and mer-ci-ful
+do thou un-to me prove,
+As thou art wont to do
+to those thy name who tru-ly love.
+
+133O let my foot-steps in thy word
+a-right still or-der'd be:
+Let no in-iq-ui-ty ob-tain
+dom-in-ion o-ver me.
+
+134From man's op-pres-sion save thou me;
+so keep thy laws I will.
+135Thy face make on thy serv-ant shine;
+teach me thy stat-utes still.
+
+136Riv-ers of wa-ters from mine eyes
+did run down, when I saw
+How wi-cked men run on in sin,
+and do not keep thy law.
+
+137O Lord, thou art most right-e-ous;
+thy judg-ments are up-right.
+138Thy test-i-mo-nies thou com-mand'st
+most faith-ful are and right.
+

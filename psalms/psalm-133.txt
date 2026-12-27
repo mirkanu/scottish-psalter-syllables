@@ -1,0 +1,23 @@
+# Psalm 133 — Common Meter (8.6.8.6)
+# A Song of degrees of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Behold, how good a thing it is,
+and how becoming well,
+Together such as brethren are
+in unity to dwell!
+
+2Like precious ointment on the head,
+that down the beard did flow,
+Ev'n Aaron's beard, and to the skirts,
+did of his garments go.
+
+3As Hermon's dew, the dew that doth
+on Sion' hills descend:
+For there the blessing God commands,
+life that shall never end.
+

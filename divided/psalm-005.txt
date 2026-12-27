@@ -1,0 +1,61 @@
+# Psalm 5 — Common Meter (8.6.8.6)
+# To the chief Musician, upon Nehiloth, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Give ear un-to my words, O Lord,
+my med-i-ta-tion weigh.
+2Hear my loud cry, my King, my God;
+for I to thee will pray.
+
+3Lord, thou shalt ear-ly hear my voice:
+I ear-ly will di-rect
+My pray'r to thee; and, look-ing up,
+an an-swer will ex-pect.
+
+4For thou art not a God that doth
+in wick-ed-ness de-light;
+Nei-ther shall e-vil dwell with thee,
+5Nor fools stand in thy sight.
+
+All that ill-do-ers are thou hat'st;
+6Cutt'st off that li-ars be:
+The bloo-dy and de-ceit-ful man
+ab-horred is by thee.
+
+7But I in-to thy house will come
+in thine a-bun-dant grace;
+And I will wor-ship in thy fear
+to-ward thy ho-ly place.
+
+8Be-cause of those mine en-e-mies,
+Lord, in thy right-eous-ness
+Do thou me lead; do thou thy way
+make straight be-fore my face.
+
+9For in their mouth there is no truth,
+their in-ward part is ill;
+Their throat's an o-pen se-pul-chre,
+their tongue doth flat-ter still.
+
+10O God, de-stroy them; let them be
+by their own coun-sel quell'd:
+Them for their ma-ny sins cast out,
+for they 'gainst thee re-bell'd.
+
+11But let all joy that trust in thee,
+and still make shout-ing noise;
+For them thou sav'st; let all that love
+thy name in thee re-joice.
+
+12For, Lord, un-to the right-eous man
+thou wilt thy bless-ing yield:
+With fa-vour thou wilt com-pass him
+a-bout, as with a shield.
+

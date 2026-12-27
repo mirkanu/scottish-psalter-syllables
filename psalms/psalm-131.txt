@@ -1,0 +1,23 @@
+# Psalm 131 — Common Meter (8.6.8.6)
+# A Song of degrees of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# metre: CM
+# shape: 8 6 8 6
+1My heart not haughty is, O Lord,
+mine eyes not lofty be;
+Nor do I deal in matters great,
+or things too high for me.
+
+2I surely have myself behav'd
+with quiet sp'rit and mild,
+As child of mother wean'd: my soul
+is like a weaned child.
+
+3Upon the Lord let all the hope
+of Israel rely,
+Ev'n from the time that present is
+unto eternity.
+

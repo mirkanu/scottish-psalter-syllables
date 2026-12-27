@@ -1,0 +1,41 @@
+# Psalm 11 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1I in the Lord do put my trust:
+how is it then that ye
+Say to my soul, Flee, as a bird,
+un-to your moun-tain high?
+
+2For, lo, the wi-cked bend their bow,
+their shafts on string they fit,
+That those who up-right are in heart
+they pri-vi-ly may hit.
+
+3If the foun-da-tions be de-stroy'd,
+what hath the right-eous done?
+4God in his ho-ly tem-ple is,
+in hea-ven is his throne:
+
+His eyes do see, his eye-lids try
+5men's sons. The just he proves:
+But his soul hates the wi-cked man,
+and him that vi-lence loves.
+
+6Snares, fire and brim-stone, fu-ri-ous storms,
+on si-nners he shall rain:
+This, as the por-tion of their cup,
+doth un-to them per-tain.
+
+7Be-cause the Lord most right-eous doth
+in right-eous-ness de-light;
+And with a pleas-ant coun-ten-ance
+be-hold-eth the up-right.
+

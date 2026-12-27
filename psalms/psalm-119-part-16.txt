@@ -1,0 +1,38 @@
+# Psalm 119:121-128 — Common Meter (8.6.8.6)
+# Part 16.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# metre: CM
+# shape: 8 6 8 6
+121To all men I have judgment done,
+performing justice right;
+Then let me not be left unto
+my fierce oppressors' might.
+
+122For good unto thy servant, Lord,
+thy servant's surety be:
+From the oppression of the proud
+do thou deliver me.
+
+123Mine eyes do fail with looking long
+for thy salvation,
+The word of thy pure righteousness
+while I do wait upon.
+
+124In mercy with thy servant deal,
+thy laws me teach and show.
+125I am thy servant, wisdom give,
+that I thy laws may know.
+
+126'Tis time thou work, Lord; for they have
+made void thy law divine.
+127Therefore thy precepts more I love
+than gold, yea, gold most fine.
+
+128Concerning all things thy commands
+all right I judge therefore;
+And ev'ry false and wicked way
+I perfectly abhor.
+

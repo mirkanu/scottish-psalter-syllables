@@ -1,0 +1,42 @@
+# Psalm 6 — Long Meter (8.8.8.8)
+# First Version.
+# To the chief Musician on Neginoth upon Sheminith, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: LM (long meter, 88 88)
+# shape: 8 8 8 8
+1Lord, in thy wrath re-buke me not;
+Nor in thy hot rage chas-ten me.
+2Lord, pit-y me, for I am weak:
+Heal me, for my bones vex-ed be.
+
+3My soul is al-so vex-ed sore;
+But, Lord, how long stay wilt thou make?
+4Re-turn, O Lord, my soul set free;
+O save me, for thy mer-cies' sake.
+
+5Be-cause those that de-ceas-ed are
+Of thee shall no re-mem-brance have;
+And who is he that will to thee
+Give prais-es ly-ing in the grave?
+
+6I with my groan-ing wea-ry am,
+I al-so all the night my bed
+Have caused for to swim; and I
+With tears my couch have wa-ter-ed.
+
+7Mine eye, con-sum'd with grief, grows old,
+Be-cause of all mine en-e-mies.
+8Hence from me, wi-cked work-ers all;
+For God hath heard my weep-ing cries.
+
+9God hath my sup-pli-ca-tion heard,
+My pray-'r re-ceived gra-cious-ly
+10Sham'd and sore vex'd be all my foes,
+Sham'd and back turned sud-den-ly.
+

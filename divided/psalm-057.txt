@@ -1,0 +1,61 @@
+# Psalm 57 — Common Meter (8.6.8.6)
+# To the chief Musician, Al-taschith, Michtam of David, when he fled from Saul in the cave.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Be mer-ci-ful to me, O God;
+thy mer-cy un-to me
+Do thou ex-tend; be-cause my soul
+doth put her trust in thee:
+
+Yea, in the sha-dow of thy wings
+my ref-uge I will place,
+Un-til these sad ca-lam-i-ties
+do wholly overpass. ?
+
+2My cry I will cause to as-cend
+un-to the Lord most high;
+To God, who doth all things for me
+per-form most per-fect-ly.
+
+3From heav'n he shall send down, and me
+from his re-proach de-fend
+That would de-vour me: God his truth
+and mer-cy forth shall send.
+
+4My soul a-mong fierce li-ons is,
+I fire-brands live a-mong,
+Men's sons, whose teeth are spears and darts,
+a sharp sword is their tongue.
+
+5Be thou ex-alt-ed ver-y high
+a-bove the heav'ns, O God;
+Let thou thy glo-ry be ad-vanc'd
+o'er all the earth a-broad.
+
+6My soul's bow'd down; for they a net
+have laid, my steps to snare:
+In-to the pit which they have digg'd
+for me, they fall-en are.
+
+7My heart is fix'd, my heart is fix'd,
+O God; I'll sing and praise.
+8My glo-ry wake; wake psal-t'ry, harp;
+my-self I'll ea-rly raise.
+
+9I'll praise thee 'mong the peo-ple, Lord;
+'mong na-tions sing will I:
+10For great to heav'n thy mer-cy is,
+thy truth is to the sky.
+
+11O Lord, ex-alt-ed be thy name
+a-bove the heav'ns to stand:
+Do thou thy glo-ry far ad-vance
+a-bove both sea and land.
+

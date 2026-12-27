@@ -1,0 +1,102 @@
+# Psalm 25 — Short Meter (6.6.8.6)
+# First Version.
+# A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: SM
+# shape: 6 6 8 6
+1To thee I lift my soul:
+2O Lord, I trust in thee:
+My God, let me not be a-sham'd,
+nor foes tri-umph o'er me.
+
+3Let none that wait on thee
+be put to shame at all;
+But those that with-out cause trans-gress,
+let shame u-pon them fall.
+
+4Shew me thy ways, O Lord;
+thy paths, O teach thou me:
+5And do thou lead me in thy truth,
+there-in my tea-cher be:
+
+For thou art God that dost
+to me sal-va-tion send,
+And I u-pon thee all the day
+ex-pect-ing do at-tend.
+
+6Thy ten-der mer-cies, Lord,
+I pray thee to re-member,
+And loving-kindnesses; for they ?
+have been of old for ever.
+
+7My sins and faults of youth
+do thou, O Lord, for-get:
+Af-ter thy mer-cy think on me,
+and for thy good-ness great.
+
+8God good and up-right is:
+the way he'll sin-ners show.
+9The meek in judg-ment he will guide,
+and make his path to know.
+
+10The whole paths of the Lord
+are truth and mer-cy sure,
+To those that do his cov'nant keep,
+and test-i-mo-nies pure.
+
+11Now, for thine own name's sake,
+O Lord, I thee en-treat
+To par-don mine in-iq-ui-ty;
+for it is ver-y great.
+
+12What man is he that fears
+the Lord, and doth him serve?
+Him shall he teach the way that he
+shall choose, and still ob-serve.
+
+13His soul shall dwell at ease;
+and his pos-ter-i-ty
+Shall flour-ish still, and of the earth
+in-her-i-tors shall be.
+
+14With those that fear him is
+the secret of the Lord; ?
+The know-ledge of his cov-e-nant
+he will to them afford. ?
+
+15Mine eyes up-on the Lord
+con-tin-u-al-ly are set:
+For he it is that shall bring forth
+my feet out of the net.
+
+16Turn un-to me thy face,
+and to me mer-cy show;
+Be-cause that I am de-so-late,
+and am brought ve-ry low.
+
+17My heart's griefs are in-creas'd:
+me from dis-tress re-lieve.
+18See mine af-flic-tion and my pain,
+and all my sins for-give.
+
+19Con-sid-er thou my foes,
+be-cause they man-y are;
+And it a cru-el hat-red is
+which they a-gainst me bear.
+
+20O do thou keep my soul,
+do thou de-liv-er me:
+And let me nev-er be a-sham'd,
+be-cause I trust in thee.
+
+21Let up-right-ness and truth
+keep me, who thee at-tend.
+22Red-emp-tion, Lord, to Is-ra-el
+from all his troubles send. ?
+

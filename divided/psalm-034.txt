@@ -1,0 +1,86 @@
+# Psalm 34 — Common Meter (8.6.8.6)
+# A Psalm of David, when he changed his behaviour before Abimelech; who drove him away, and he departed.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1God will I bless all times; his praise ?
+my mouth shall still ex-press.
+2My soul shall boast in God: the meek
+shall hear with joy-ful-ness.
+
+3Ex-tol the Lord with me, let us
+exalt his name to-geth-er.
+4I sought the Lord, he heard, and did
+me from all fears de-liver.
+
+5They look'd to him, and light-en'd were:
+not shamed were their fa-ces.
+6This poor man cry'd, God heard, and sav'd
+him from all his dis-tresses.
+
+7The an-gel of the Lord en-camps,
+and round en-com-pass-eth
+All those a-bout that do him fear,
+and them de-liv-er-eth.
+
+8O taste and see that God is good:
+who trusts in him is bless'd.
+9Fear God his saints: none that him fear
+shall be with want op-press'd.
+
+10The li-ons young may hun-gry be,
+and they may lack their food:
+But they that tru-ly seek the Lord
+shall not lack an-y good.
+
+11O chil-dren, hith-er do ye come,
+and un-to me give ear;
+I shall you teach to un-der-stand
+how ye the Lord should fear.
+
+12What man is he that life de-sires,
+to see good would live long?
+13Thy lips re-frain from speak-ing guile,
+and from ill words thy tongue.
+
+14De-part from ill, do good, seek peace,
+pur-sue it earn-est-ly.
+15God's eyes are on the just; his ears
+are o-pen to their cry.
+
+16The face of God is set a-gainst
+those that do wick-ed-ly,
+That he may quite out from the earth
+cut off their mem-o-ry.
+
+17The right-eous cry un-to the Lord,
+he un-to them gives ear;
+And they out of their troubles all ?
+by him de-liv-er'd are.
+
+18The Lord is ev-er nigh to them
+that be of bro-ken sp'rit;
+To them he safe-ty doth af-ford
+that are in heart con-trite.
+
+19The troubles that afflict the just ?
+in num-ber man-y be;
+But yet at length out of them all
+the Lord doth set him free.
+
+20He care-ful-ly his bones doth keep,
+what-ev-er can be-fall;
+That not so much as one of them
+can bro-ken be at all.
+
+21Ill shall the wi-cked slay; laid waste
+shall be who hate the just.
+22The Lord re-deems his ser-vants' souls;
+none per-ish that him trust.
+

@@ -1,0 +1,38 @@
+# Psalm 119:65-72 — Common Meter (8.6.8.6)
+# Part 9.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# metre: CM
+# shape: 8 6 8 6
+65Well hast thou with thy servant dealt,
+as thou didst promise give.
+66Good judgment me, and knowledge teach,
+for I thy word believe.
+
+67Ere I afflicted was I stray'd;
+but now I keep thy word.
+68Both good thou art, and good thou do'st:
+teach me thy statutes, Lord.
+
+69The men that are puff 'd up with pride
+against me forg'd a lie;
+Yet thy commandements observe
+with my whole heart will I.
+
+70Their hearts, through worldly ease and wealth,
+as fat as grease they be:
+But in thy holy law I take
+delight continually.
+
+71It hath been very good for me
+that I afflicted was,
+That I might well instructed be,
+and learn thy holy laws.
+
+72The word that cometh from thy mouth
+is better unto me
+Than many thousands and great sums
+of gold and silver be.
+

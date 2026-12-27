@@ -1,0 +1,29 @@
+# Psalm 100 — Common Meter (8.6.8.6)
+# Second Version.
+# A Psalm of praise.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O all ye lands, unto the Lord
+make ye a joyful noise.
+2Serve God with gladness, him before
+come with a singing voice.
+
+3Know ye the Lord that he is God;
+not we, but he us made:
+We are his people, and the sheep
+within his pasture fed.
+
+4Enter his gates and courts with praise,
+to thank him go ye thither:
+To him express your thankfulness,
+and bless his name together.
+
+5Because the Lord our God is good,
+his mercy faileth never;
+And to all generations
+his truth endureth ever.
+

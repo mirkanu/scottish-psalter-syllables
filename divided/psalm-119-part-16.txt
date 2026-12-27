@@ -1,0 +1,41 @@
+# Psalm 119:121-128 — Common Meter (8.6.8.6)
+# Part 16.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+121To all men I have judg-ment done,
+per-form-ing jus-tice right;
+Then let me not be left un-to
+my fierce op-pres-sors' might.
+
+122For good un-to thy ser-vant, Lord,
+thy servant's surety be: ?
+From the op-pres-sion of the proud
+do thou de-liv-er me.
+
+123Mine eyes do fail with look-ing long
+for thy sal-va-ti-on,
+The word of thy pure right-eous-ness
+while I do wait up-on.
+
+124In mer-cy with thy ser-vant deal,
+thy laws me teach and show.
+125I am thy ser-vant, wis-dom give,
+that I thy laws may know.
+
+126'Tis time thou work, Lord; for they have
+made void thy law di-vine.
+127There-fore thy pre-cepts more I love
+than gold, yea, gold most fine.
+
+128Con-cern-ing all things thy com-mands
+all right I judge there-fore;
+And ev-'ry false and wi-cked way
+I per-fect-ly a-bhor.
+

@@ -1,0 +1,46 @@
+# Psalm 20 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1JE-HO-VAH hear thee in the day
+when trou-ble he doth send:
+And let the name of Ja-cob's God
+thee from all ill de-fend.
+
+2O let him help send from a-bove,
+out of his sanc-tu-ary:
+From Si-on, his own ho-ly hill,
+let him give strength to thee.
+
+3Let him re-mem-ber all thy gifts,
+ac-cept thy sac-ri-fice:
+4Grant thee thine heart's wish, and ful-fil
+thy thoughts and coun-sel wise.
+
+5In thy sal-va-tion we will joy;
+in our God's name we will
+Dis-play our ban-ners: and the Lord
+thy pray-ers all ful-fil.
+
+6Now know I God his king doth save:
+he from his ho-ly heav'n
+Will hear him, with the sav-ing strength
+by his own right hand giv'n.
+
+7In cha-ri-ots some put con-fi-dence,
+some hor-ses trust up-on:
+But we re-mem-ber will the name
+of our Lord God a-lone.
+
+8We rise, and up-right stand, when they
+are bowed down, and fall.
+9De-liv-er, Lord; and let the King
+us hear, when we do call.
+

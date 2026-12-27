@@ -1,0 +1,81 @@
+# Psalm 17 — Common Meter (8.6.8.6)
+# A Prayer of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Lord, hear the right, at-tend my cry,
+un-to my pray'r give heed,
+That doth not in hy-poc-ri-sy
+from feign-ed lips pro-ceed.
+
+2And from be-fore thy pre-sence forth
+my sen-tence do thou send:
+To-ward these things that e-qual are
+do thou thine eyes in-tend.
+
+3Thou prov'dst mine heart, thou vis-it'dst me
+by night, thou didst me try,
+Yet no-thing found'st; for that my mouth
+shall not sin, pur-pos'd I.
+
+4As for men's works, I, by the word
+that from thy lips doth flow,
+Did me pre-serve out of the paths
+where-in des-troy-ers go.
+
+5Hold up my go-ings, Lord, me guide
+in those thy paths di-vine,
+So that my foot-steps may not slide
+out of those ways of thine.
+
+6I cal-led have on thee, O God,
+be-cause thou wilt me hear:
+That thou may'st hear-ken to my speech,
+to me in-cline thine ear.
+
+7Thy wond-rous lov-ing-kind-ness show,
+thou that, by thy right hand,
+Sav'st them that trust in thee from those
+that up a-gainst them stand.
+
+8As th' ap-ple of the eye me keep;
+in thy wings shade me close
+9From lewd op-pres-sors, com-pass-ing
+me round, as dead-ly foes.
+
+10In their own fat they are in-clos'd;
+their mouth speaks loft-i-ly.
+11Our steps they com-pass'd; and to ground
+down bow-ing set their eye.
+
+12He like un-to a li-on is
+that's greed-y of his prey,
+Or li-on young, which lurk-ing doth
+in se-cret pla-ces stay.
+
+13A-rise, and dis-ap-point my foe,
+and cast him down, O Lord:
+My soul save from the wi-cked man,
+the man which is thy sword.
+
+14From men, which are thy hand, O Lord,
+from world-ly men me save,
+Which on-ly in this pres-ent life
+their part and por-tion have.
+
+Whose bel-ly with thy trea-sure hid
+thou fill'st: they chil-dren have
+In plen-ty; of their goods the rest
+they to their chil-dren leave.
+
+15But as for me, I thine own face
+in right-eous-ness will see;
+And with thy like-ness, when I wake,
+I sat-is-fy'd shall be.
+

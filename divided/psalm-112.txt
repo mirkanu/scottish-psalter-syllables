@@ -1,0 +1,60 @@
+# Psalm 112 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Praise ye the Lord. The man is bless'd
+that fears the Lord a-right,
+He who in his commandements ?
+doth great-ly take de-light.
+
+2His seed and off-spring pow-er-ful
+shall be the earth u-pon:
+Of up-right men bless-ed shall be
+the gen-er-a-tion.
+
+3Rich-es and wealth shall ev-er be
+with-in his house in store;
+And his un-spot-ted right-eous-ness
+en-dures for ev-er-more.
+
+4Unto the upright light doth rise, ?
+though he in darkness be: ?
+Compassionate, and merciful, ?
+and righteous, is he. ?
+
+5A good man doth his favour shew, ?
+and doth to others lend: ?
+He with discretion his affairs ?
+will guide unto the end. ?
+
+6Surely there is not any thing ?
+that ever shall him move: ?
+The righteous man's memorial ?
+shall everlasting prove. ?
+
+7When he shall evil tidings hear, ?
+he shall not be afraid: ?
+His heart is fix'd, his confidence ?
+u-pon the Lord is stay'd.
+
+8His heart is firm-ly stab-lished,
+a-fraid he shall not be,
+Un-til u-pon his e-nem-ies
+he his de-sire shall see.
+
+9He hath dis-pers'd, giv'n to the poor;
+his right-eous-ness shall be
+To a-ges all; with hon-our shall
+his horn be rais-ed high.
+
+10The wi-cked shall it see, and fret,
+his teeth gnash, melt a-way:
+What wi-cked men do most de-sire
+shall ut-ter-ly de-cay.
+

@@ -1,0 +1,131 @@
+# Psalm 31 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1In thee, O Lord, I put my trust,
+sham'd let me ne-ver be;
+Ac-cord-ing to thy right-eous-ness
+do thou de-liv-er me.
+
+2Bow down thine ear to me, with speed
+send me de-liv-er-ance:
+To save me, my strong rock be thou,
+and my house of de-fence.
+
+3Be-cause thou art my rock, and thee
+I for my fort-ress take;
+There-fore do thou me lead and guide,
+ev'n for thine own name's sake.
+
+4And sith thou art my strength, there-fore
+pull me out of the net,
+Which they in sub-til-ty for me
+so pri-vi-ly have set.
+
+5In-to thine hands I do com-mit
+my sp'rit: for thou art he,
+O thou, JE-HO-VAH, God of truth,
+that hast re-deemed me.
+
+6Those that do ly-ing van-i-ties
+re-gard, I have a-bhorr'd:
+But as for me, my con-fi-dence
+is fix-ed on the Lord.
+
+7I'll in thy mer-cy glad-ly joy:
+for thou my mis-er-ies
+Con-sid-erd hast; thou hast my soul
+known in ad-ver-si-ties:
+
+8And thou hast not in-clo-sed me
+with-in the en-my's hand;
+And by thee have my feet been made
+in a large room to stand.
+
+9O Lord, up-on me mer-cy have,
+for trou-ble is on me:
+Mine eye, my bel-ly, and my soul,
+with grief con-sum-ed be.
+
+10Be-cause my life with grief is spent,
+my years with sighs and groans:
+My strength doth fail; and for my sin
+con-sum-ed are my bones.
+
+11I was a scorn to all my foes,
+and to my friends a fear;
+And spe-cial-ly re-proach'd of those
+that were my neigh-bours near:
+
+When they me saw they from me fled.
+12Ev'n so I am for-got,
+As men are out of mind when dead:
+I'm like a bro-ken pot.
+
+13For slan-ders I of ma-ny heard;
+fear com-pass'd me, while they
+A-gainst me did con-sult, and plot
+to take my life a-way.
+
+14But as for me, O Lord, my trust
+up-on thee I did lay;
+And I to thee, Thou art my God,
+did con-fi-dent-ly say.
+
+15My times are wholly in thine hand: ?
+do thou de-liv-er me
+From their hands that mine en-e-mies
+and per-se-cut-ors be.
+
+16Thy coun-ten-ance to shine do thou
+u-pon thy ser-vant make:
+Un-to me give sal-va-tion,
+for thy great mer-cies' sake.
+
+17Let me not be a-sham'd, O Lord,
+for on thee call'd I have:
+Let wi-cked men be sham'd, let them
+be si-lent in the grave.
+
+18To si-lence put the ly-ing lips,
+that grie-vous things do say,
+And hard re-ports, in pride and scorn,
+on right-eous men do lay.
+
+19How great's the good-ness thou for them
+that fear thee keep'st in store,
+And wrought'st for them that trust in thee
+the sons of men be-fore!
+
+20In se-cret of thy pre-sence thou
+shalt hide them from man's pride:
+From strife of tongues thou close-ly shalt,
+as in a tent, them hide.
+
+21All praise and thanks be to the Lord;
+for he hath mag-ni-fy'd
+His won-drous love to me with-in
+a ci-ty for-ti-fy'd.
+
+22For from thine eyes cut off I am,
+I in my haste had said;
+My voice yet heard'st thou, when to thee
+with cries my moan I made.
+
+23O love the Lord, all ye his saints;
+be-cause the Lord doth guard
+The faith-ful, and he plen-teous-ly
+proud do-ers doth re-ward.
+
+24Be of good cour-age, and he strength
+un-to your heart shall send,
+All ye whose hope and con-fi-dence
+doth on the Lord de-pend.
+

@@ -1,0 +1,32 @@
+# Psalm 67 — Short Meter (6.6.8.6)
+# First Version.
+# To the chief Musician on Neginoth, A Psalm or Song.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: SM
+# shape: 6 6 8 6
+1Lord, bless and pit-y us,
+shine on us with thy face:
+2That th' earth thy way, and na-tions all
+may know thy sav-ing grace.
+
+3Let peo-ple praise thee, Lord;
+let peo-ple all thee praise.
+4O let the na-ti-ons be glad,
+in songs their voi-ces raise:
+
+Thou'lt just-ly peo-ple judge,
+on earth rule na-tions all.
+5Let peo-ple praise thee, Lord; let them
+praise thee, both great and small.
+
+6The earth her fruit shall yield,
+our God shall bless-ing send.
+7God shall us bless; men shall him fear
+un-to earth's ut-most end.
+

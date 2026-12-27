@@ -1,0 +1,50 @@
+# Psalm 99 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Th' e-ter-nal Lord doth reign as king,
+let all the peo-ple quake;
+He sits be-tween the cher-u-bims,
+let th' earth be mov'd and shake.
+
+2The Lord in Si-on great and high
+a-bove all peo-ple is;
+3Thy great and dread-ful name for it
+is ho-ly) let them bless.
+
+4The king's strength al-so judg-ment loves;
+thou set-tlest e-qui-ty:
+Just judg-ment thou dost ex-e-cute
+in Ja-cob right-eous-ly.
+
+5The Lord our God ex-alt on high,
+and rev-rent-ly do ye
+Be-fore his foot-stool wor-ship him:
+the Ho-ly One is he.
+
+6Mo-ses and Aa-ron 'mong his priests,
+Sam-uel, with them that call
+U-pon his name: these call'd on God,
+and he them an-swer'd all.
+
+7With-in the pil-lar of the cloud
+he un-to them did speak:
+The test-i-mo-nies he them taught,
+and laws, they did not break.
+
+8Thou ans-wer'dst them, O Lord our God;
+thou wast a God that gave
+Par-don to them, though on their deeds
+thou would-est ven-geance have.
+
+9Do ye ex-alt the Lord our God,
+and at his ho-ly hill
+Do ye him wor-ship: for the Lord
+our God is ho-ly still.
+

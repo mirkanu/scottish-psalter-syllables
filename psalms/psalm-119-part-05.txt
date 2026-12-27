@@ -1,0 +1,38 @@
+# Psalm 119:33-40 — Common Meter (8.6.8.6)
+# Part 5.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# metre: CM
+# shape: 8 6 8 6
+33Teach me, O Lord, the perfect way
+of thy precepts divine,
+And to observe it to the end
+I shall my heart incline.
+
+34Give understanding unto me,
+so keep thy law shall I;
+Yea, ev'n with my whole heart I shall
+observe it carefully.
+
+35In thy law's path make me to go;
+for I delight therein.
+36My heart unto thy testimonies,
+and not to greed, incline.
+
+37Turn thou away my sight and eyes
+from viewing vanity;
+And in thy good and holy way
+be pleas'd to quicken me.
+
+38Confirm to me thy gracious word,
+which I did gladly hear,
+Ev'n to thy servant, Lord, who is
+devoted to thy fear.
+
+39Turn thou away my fear'd reproach;
+for good thy judgments be.
+40Lo, for thy precepts I have long'd;
+in thy truth quicken me.
+

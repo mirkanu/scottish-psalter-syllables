@@ -1,0 +1,40 @@
+# Psalm 1 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1That man hath per-fect bless-ed-ness,
+who wal-keth not a-stray
+In coun-sel of un-god-ly men,
+nor stands in si-nners' way,
+
+Nor si-tteth in the scor-ner's chair:
+2But pla-ceth his de-light
+U-pon God's law, and me-di-tates
+on his law day and night.
+
+3He shall be like a tree that grows
+near plan-ted by a river,
+Which in his sea-son yields his fruit,
+and his leaf fa-deth never:
+
+And all he doth shall pros-per well
+4The wi-cked are not so;
+But like they are un-to the chaff,
+which wind drives to and fro.
+
+5In judg-ment there-fore shall not stand
+such as un-god-ly are;
+Nor in th' as-sem-bly of the just
+shall wi-cked men a-ppear.
+
+6For why? the way of god-ly men
+un-to the Lord is known:
+Where-as the way of wi-cked men
+shall quite be o-ver-thrown.
+

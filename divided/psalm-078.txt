@@ -1,0 +1,336 @@
+# Psalm 78 — Common Meter (8.6.8.6)
+# Maschil of Asaph.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1At-tend, my peo-ple, to my law;
+there-to give thou an ear;
+The words that from my mouth pro-ceed
+at-ten-tive-ly do hear.
+
+2My mouth shall speak a par-a-ble,
+and say-ings dark of old;
+3The same which we have heard and known,
+and us our fa-thers told.
+
+4We al-so will them not con-ceal
+from their pos-ter-i-ty;
+Them to the gen-er-a-ti-on
+to come de-clare will we:
+
+The prais-es of the Lord our God,
+and his al-might-y strength,
+The wond-rous works that he hath done,
+we will shew forth at length.
+
+5His tes-ti-mo-ny and his law
+in Is-r'el he did place,
+And charg'd our fa-thers it to show
+to their suc-ceed-ing race;
+
+6That so the race which was to come
+might well them learn and know;
+And sons un-born, who should a-rise,
+might to their sons them show:
+
+7That they might set their hope in God,
+and suf-fer not to fall
+His might-y works out of their mind,
+but keep his pre-cepts all:
+
+8And might not, like their fa-thers, be
+a stiff re-bel-lious race;
+A race not right in heart; with God
+whose sp'rit not sted-fast was.
+
+9The sons of Eph-raim, who nor bows
+nor oth-er arms did lack,
+When as the day of bat-tle was,
+they faint-ly turn-ed back.
+
+10They brake God's cov'nant,
+and re-fus'd in his com-mands to go;
+11His works and won-ders they for-got,
+which he to them did show.
+
+12Things mar-vel-lous he brought to pass;
+their fath-ers them be-held
+With-in the land of E-gypt done,
+yea, ev'n in Zo-an's field.
+
+13By him di-vid-ed was the sea,
+he caus'd them through to pass;
+And made the wa-ters so to stand,
+as like an heap it was.
+
+14With cloud by day, with light of fire
+all night, he did them guide.
+15In des-ert rocks he clave,
+and drink, as from great depths, sup-ply'd.
+
+16He from the rock brought streams, like floods
+made wa-ters to run down.
+17Yet sin-ning more, in des-ert they
+pro-vok'd the High-est One.
+
+18For in their heart they tempt-ed God,
+and, speak-ing with mis-trust,
+They greed-i-ly did meat re-quire
+to sat-is-fy their lust.
+
+19A-gainst the Lord him-self they spake,
+and, mur-mur-ing, said thus,
+A ta-ble in the wil-der-ness
+can God pre-pare for us?
+
+20Be-hold, he smote the rock, and thence
+came streams and wa-ters great;
+But can he give his peo-ple bread?
+and send them flesh to eat?
+
+21The Lord did hear, and wax-ed wroth;
+so kin-dled was a flame
+'Gainst Ja-cob, and 'gainst Is-ra-el
+up in-dig-na-tion came.
+
+22For they be-liev'd not God, nor trust
+in his sal-va-tion had;
+23Though clouds a-bove he did com-mand,
+and heav'n's doors o-pen made,
+
+24And man-na rain'd on them,
+and gave them corn of heav'n to eat.
+25Man an-gels' food did eat; to them
+he to the full sent meat.
+
+26And in the hea-ven he did cause
+an eas-tern wind to blow;
+And by his pow-er he let out
+the south-ern wind to go.
+
+27Then flesh as thick as dust he made
+to rain down them a-mong;
+And feath-er'd fowls, like as the sand
+which li'th the shore a-long.
+
+28At his com-mand a-midst their camp
+these show'rs of flesh down fell,
+All round a-bout the tab-er-na-cles
+and tents where they did dwell.
+
+29So they did eat a-bun-dant-ly,
+and had of meat their fill;
+For he did give to them what was
+their own de-sire and will.
+
+30They from their lust had not es-trang'd
+their heart and their de-sire;
+But while the meat was in their mouths,
+which they did so re-quire,
+
+31God's wrath up-on them came,
+and slew the fat-test of them all;
+So that the choice of Is-ra-el,
+o'erthrown by death, did fall. ?
+
+32Yet, not-with-stand-ing of all this,
+they sinned still the more;
+And though he had great wonders wrought, ?
+believ'd him not therefore: ?
+
+33Wherefore their days in vanity ?
+he did consume and waste; ?
+And by his wrath their wretched years ?
+away in trouble past. ?
+
+34But when he slew them, then they did
+to seek him shew desire; ?
+Yea, they return'd, and after God ?
+right early did enquire. ?
+
+35And that the Lord had been their Rock,
+they did remember then; ?
+Ev'n that the high almighty God ?
+had their Redeemer been. ?
+
+36Yet with their mouth they flatter'd him, ?
+and spake but feigned-ly;
+And they un-to the God of truth
+with their false tongues did lie.
+
+37For though their words were good, their heart
+with him was not sin-cere;
+Un-sted-fast and per-fid-i-ous
+they in his cov'nant were. ?
+
+38But, full of pi-ty, he for-gave
+their sin, them did not slay;
+Nor stirr'd up all his wrath, but oft
+his an-ger turn'd a-way.
+
+39For that they were but fad-ing flesh
+to mind he did re-call;
+A wind that pass-eth soon a-way,
+and not returns at all. ?
+
+40How often did they him provoke ?
+within the wilderness! ?
+And in the desert did him grieve ?
+with their rebelliousness! ?
+
+41Yea, turning back, they tempted God, ?
+and limits set upon ?
+Him, who in midst of Isr'el is ?
+the only Holy One. ?
+
+42They did not call to mind his pow'r,
+nor yet the day when he
+Deliver'd them out of the hand ?
+of their fierce enemy; ?
+
+43Nor how great signs in Egypt land ?
+he openly had wrought; ?
+What mir-a-cles in Zo-an's field
+his hand to pass had brought.
+
+44How lakes and ri-vers ev-'ry where
+he turn-ed in-to blood;
+So that nor man nor beast could drink
+of stand-ing lake or flood.
+
+45He brought a-mong them swarms of flies,
+which did them sore an-noy;
+And di-vers kinds of fil-thy frogs
+he sent them to de-stroy.
+
+46He to the cat-er-pil-lar gave
+the fruits of all their soil;
+Their la-bours he de-liv-er'd up
+un-to the lo-custs' spoil.
+
+47Their vines with hail, their syc-a-mores
+he with the frost did blast:
+48Their beasts to hail he gave; their flocks
+hot thun-der-bolts did waste.
+
+49Fierce burn-ing wrath he on them cast,
+and in-dig-na-tion strong,
+And trou-bles sore, by send-ing forth
+ill an-gels them a-mong.
+
+50He to his wrath made way; their soul
+from death he did not save;
+But o-ver to the pes-ti-lence
+the lives of them he gave.
+
+51In E-gypt land the first-born all
+he smote down ev-'ry where;
+A-mong the tents of Ham, ev'n these
+chief of their strength that were.
+
+52But his own peo-ple, like to sheep,
+thence to go forth he made;
+And he, a-midst the wil-der-ness,
+them, as a flock, did lead.
+
+53And he them safe-ly on did lead,
+so that they did not fear;
+Whereas their en'mies by the sea ?
+quite o-ver-whelm-ed were.
+
+54To bor-ders of his san-c-tu-ar-y
+the Lord his peo-ple led,
+Ev'n to the mount which his right hand
+for them had pur-chas-ed.
+
+55The na-ti-ons of Ca-na-an,
+by his al-might-y hand,
+Be-fore their face he did ex-pel
+out of their na-tive land;
+
+Which for in-her-i-tance to them
+by line he did di-vide,
+And made the tribes of Is-ra-el
+with-in their tents a-bide.
+
+56Yet God most high they did pro-voke,
+and tempt-ed ev-er still;
+And to ob-serve his test-i-mo-nies
+did not in-cline their will:
+
+57But, like their fathers, turned back,
+and dealt un-faith-ful-ly:
+A-side they turn-ed, like a bow
+that shoots de-ceit-ful-ly.
+
+58For they to an-ger did pro-voke
+him with their pla-ces high;
+And with their gra-ven i-mag-es
+mov'd him to jeal-ous-y.
+
+59When God heard this, he waxed wroth,
+and much loath'd Is-r'el then:
+60So Shi-loh's tent he left, the tent
+which he had plac'd with men.
+
+61And he his strength de-liv-ered
+in-to cap-tiv-i-ty;
+He left his glo-ry in the hand
+of his proud en-e-my.
+
+62His peo-ple al-so he gave o'er
+un-to the sword's fierce rage:
+So sore his wrath in-flam-ed was
+a-gainst his her-i-tage.
+
+63The fire con-sum'd their choice young men;
+their maids no mar-riage had;
+64And when their priests fell by the sword,
+their wives no mourn-ing made.
+
+65But then the Lord a-rose, as one
+that doth from sleep a-wake;
+And like a gi-ant that, by wine
+re-fresh'd, a shout doth make:
+
+66U-pon his en-mies' hin-der parts
+he made his stroke to fall;
+And so u-pon them he did put
+a shame per-pet-u-al.
+
+67More-o-ver, he the ta-ber-na-cle
+of Jo-seph did re-fuse;
+The might-y tribe of Eph-ra-im
+he would in no wise chuse:
+
+68But he did chuse Je-hu-dah's tribe
+to be the rest a-bove;
+And of mount Si-on he made choice,
+which he so much did love.
+
+69And he his san-ctu-ar-y built
+like to a pal-ace high,
+Like to the earth which he did found
+to per-pe-tu-i-ty.
+
+70Of Da-vid, that his ser-vant was,
+he al-so choice did make,
+And e-ven from the folds of sheep
+was pleas-ed him to take:
+
+71From wait-ing on the ewes with young,
+he brought him forth to feed
+Is-ra-el, his in-her-i-tance,
+his peo-ple, Ja-cob's seed.
+
+72So af-ter the in-te-gri-ty
+he of his heart them fed;
+And by the good skill of his hands
+them wise-ly gov-ern-ed.
+

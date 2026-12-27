@@ -1,0 +1,41 @@
+# Psalm 119:105-112 — Common Meter (8.6.8.6)
+# Part 14.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+105Thy word is to my feet a lamp,
+and to my path a light.
+106I sworn have, and I will per-form,
+to keep thy judg-ments right.
+
+107I am with sore af-flic-ti-on
+ev'n overwhelm'd, O Lord: ?
+In mer-cy raise and quic-ken me,
+ac-cord-ing to thy word.
+
+108The free-will-off 'rings of my mouth
+ac-cept, I thee be-seech:
+And un-to me thy ser-vant, Lord,
+thy judg-ments clear-ly teach.
+
+109Though still my soul be in my hand,
+thy laws I'll not for-get.
+110I err'd not from them, though for me
+the wi-cked snares did set.
+
+111I of thy tes-ti-mo-nies have
+a-bove all things made choice,
+To be my her-i-tage for aye;
+for they my heart re-joice.
+
+112I care-ful-ly in-clined have
+my heart still to at-tend;
+That I thy stat-utes may per-form
+al-way un-to the end.
+

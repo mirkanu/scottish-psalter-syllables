@@ -1,0 +1,56 @@
+# Psalm 85 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm for the sons of Korah.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O Lord, thou hast been fa-vour-a-ble
+to thy be-lov-ed land:
+Ja-cob's cap-tiv-i-ty thou hast
+re-call'd with might-y hand.
+
+2Thou par-don-ed thy peo-ple hast
+all their in-iq-ui-ties;
+Thou all their tres-pas-ses and sins
+hast cov-er'd from thine eyes.
+
+3Thou took'st off all thine ire, and turn'dst
+from thy wrath's fu-ri-ous-ness.
+4Turn us, God of our health, and cause
+thy wrath 'gainst us to cease.
+
+5Shall thy dis-plea-sure thus en-dure
+a-gainst us with-out end?
+Wilt thou to gen-er-a-tions all
+thine an-ger forth ex-tend?
+
+6That in thee may thy peo-ple joy,
+wilt thou not us re-vive?
+7Shew us thy mer-cy, Lord, to us
+do thy sal-va-tion give.
+
+8I'll hear what God the Lord will speak:
+to his folk he'll speak peace,
+And to his saints; but let them not
+re-turn to fool-ish-ness.
+
+9To them that fear him sure-ly near
+is his sal-va-ti-on;
+That glo-ry in our land may have
+her hab-i-ta-tion.
+
+10Truth met with mer-cy, right-eous-ness
+and peace kiss'd mu-tu-al-ly:
+11Truth springs from earth, and right-eous-ness
+looks down from heaven high. ?
+
+12Yea, what is good the Lord shall give;
+our land shall yield in-crease:
+13Jus-tice, to set us in his steps,
+shall go be-fore his face.
+

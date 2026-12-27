@@ -1,0 +1,106 @@
+# Psalm 40 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1I wait-ed for the Lord my God,
+and pa-tient-ly did bear;
+At length to me he did in-cline
+my voice and cry to hear.
+
+2He took me from a fear-ful pit,
+and from the mir-y clay,
+And on a rock he set my feet,
+es-tab-lish-ing my way.
+
+3He put a new song in my mouth,
+our God to mag-ni-fy:
+Ma-ny shall see it, and shall fear,
+and on the Lord re-ly.
+
+4O bless-ed is the man whose trust
+up-on the Lord re-lies;
+Re-spect-ing not the proud, nor such
+as turn a-side to lies.
+
+5O Lord my God, full ma-ny are
+the won-ders thou hast done;
+Thy gra-cious thoughts to us-ward far
+a-bove all thoughts are gone:
+
+In or-der none can reck-on them
+to thee: if them de-clare,
+And speak of them I would, they more
+than can be num-ber'd are.
+
+6No sac-ri-fice nor off-er-ing
+didst thou at all de-sire;
+Mine ears thou bor'd: sin-off 'ring thou
+and burnt didst not re-quire:
+
+7Then to the Lord these were my words,
+I come, be-hold and see;
+With-in the vol-ume of the book
+it writ-ten is of me:
+
+8To do thy will I take de-light,
+O thou my God that art;
+Yea, that most ho-ly law of thine
+I have with-in my heart.
+
+9With-in the con-gre-ga-tion great
+I right-eous-ness did preach:
+Lo, thou dost know, O Lord, that I
+re-frained not my speech.
+
+10I nev-er did with-in my heart
+con-ceal thy right-eous-ness;
+I thy salvation have declar'd, ?
+and shown thy faith-ful-ness:
+
+Thy kind-ness, which most lov-ing is,
+con-cealed have not I,
+Nor from the con-gre-ga-tion great
+have hid thy ver-i-ty.
+
+11Thy ten-der mer-cies, Lord, from me
+O do thou not re-strain;
+Thy lov-ing-kind-ness, and thy truth,
+let them me still main-tain.
+
+12For ills past reck-ning com-pass me,
+and mine in-iq-ui-ties
+Such hold up-on me ta-ken have,
+I can-not lift mine eyes:
+
+They more than hairs are on mine head,
+thence is my heart dis-may'd.
+13Be pleas-ed, Lord, to res-cue me;
+Lord, has-ten to mine aid.
+
+14Sham'd and con-found-ed be they all
+that seek my soul to kill;
+Yea, let them back-ward driv-en be,
+and sham'd, that wish me ill.
+
+15For a re-ward of this their shame
+con-found-ed let them be.
+That in this man-ner scoff-ing say,
+A-ha, a-ha! to me.
+
+16In thee let all be glad, and joy,
+who seek-ing thee a-bide;
+Who thy sal-va-tion love, say still,
+The Lord be mag-ni-fy'd.
+
+17I'm poor and need-y, yet the Lord
+of me a care doth take:
+Thou art my help and sa-vi-our,
+my God, no tar-rying make.
+

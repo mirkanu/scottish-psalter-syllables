@@ -1,0 +1,66 @@
+# Psalm 48 — Common Meter (8.6.8.6)
+# A Song and Psalm for the sons of Korah.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Great is the Lord, and great-ly he
+is to be prais-ed still,
+With-in the ci-ty of our God,
+up-on his ho-ly hill.
+
+2Mount Si-on stands most beau-ti-ful,
+the joy of all the land;
+The ci-ty of the might-y King
+on her north side doth stand.
+
+3The Lord with-in her pal-a-ces
+is for a ref-uge known.
+4For, lo, the kings that gather'd were ?
+to-geth-er, by have gone.
+
+5But when they did be-hold the same,
+they, wond-ring, would not stay;
+But, be-ing trou-bled at the sight,
+they thence did haste a-way.
+
+6Great ter-ror there took hold on them;
+they were possess'd with fear; ?
+Their grief came like a wom-an's pain,
+when she a child doth bear.
+
+7Thou Tar-shish ships with east wind break'st:
+8As we have heard it told,
+So, in the ci-ty of the Lord,
+our eyes did it be-hold;
+
+In our God's ci-ty, which his hand
+for ev-er sta-blish will.
+9We of thy lov-ing-kind-ness thought,
+Lord, in thy tem-ple still.
+
+10O Lord, ac-cord-ing to thy name,
+through all the earth's thy praise;
+And thy right hand, O Lord, is full
+of right-eous-ness al-ways.
+
+11Be-cause thy judg-ments are made known,
+let Si-on mount re-joice;
+Of Ju-dah let the daugh-ters all
+send forth a cheer-ful voice.
+
+12Walk a-bout Si-on,
+and go round; the high tow'rs there-of tell:
+13Con-sid-er ye her pal-a-ces,
+and mark her bul-warks well;
+
+That ye may tell pos-ter-i-ty.
+14For this God doth a-bide
+Our God for ev-er-more; he will
+ev'n un-to death us guide.
+

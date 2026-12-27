@@ -1,0 +1,90 @@
+# Psalm 135 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Praise ye the Lord, the Lord's name praise;
+his ser-vants, praise ye God.
+2Who stand in God's house, in the courts
+of our God make a-bode.
+
+3Praise ye the Lord, for he is good;
+un-to him prais-es sing:
+Sing prais-es to his name, be-cause
+it is a pleas-ant thing.
+
+4For Ja-cob to him-self the Lord
+did chuse of his good pleasure,
+And he hath cho-sen Is-ra-el
+for his pe-cu-li-ar treas-ure.
+
+5Be-cause I know as-sured-ly
+the Lord is ver-y great,
+And that our Lord a-bove all gods
+in glo-ry hath his seat.
+
+6What things so-ev-er pleas'd the Lord,
+that in the heav'n did he,
+And in the earth, the seas,
+and all the pla-ces deep that be.
+
+7He from the ends of earth doth make
+the va-pours to as-cend;
+With rain he light-nings makes, and wind
+doth from his trea-sures send.
+
+8E-gypt's first-born, from man to beast
+9who smote. Strange to-kens he
+On Phar'oh and his ser-vants sent,
+E-gypt, in midst of thee.
+
+10He smote great na-tions, slew great kings:
+11Si-hon of Hesh-bon king,
+And Og of Ba-shan, and to nought
+did Can-aan's king-doms bring:
+
+12And for a wealth-y her-i-tage
+their pleas-ant land he gave,
+An her-i-tage which Is-ra-el,
+his cho-sen folk, should have.
+
+13Thy name, O Lord, shall still en-dure,
+and thy mem-o-ri-al
+With ho-nour shall con-tin-u'd be
+to gen-er-a-tions all.
+
+14For why? the right-eous God will judge
+his peo-ple right-eous-ly;
+Con-cern-ing those that do him serve,
+him-self re-pent will he.
+
+15The i-dols of the na-ti-ons
+of sil-ver are and gold,
+And by the hands of men is made
+the-ir fash-ion and mould.
+
+16Mouths have they, but they do not speak;
+eyes, but they do not see;
+17Ears have they, but hear not; and in
+their mouths no breath-ing be.
+
+18Their mak-ers are like them; so are
+all that on them re-ly.
+19O Isr'el's house, bless God; bless God,
+O Aar-on's fam-i-ly.
+
+20O bless the Lord, of Le-vi's house
+ye who his ser-vants are;
+And bless the ho-ly name of God,
+all ye the Lord that fear.
+
+21And bless-ed be the Lord our God
+from Si-on's ho-ly hill,
+Who dwell-eth at Je-ru-sa-lem.
+The Lord O praise ye still.
+

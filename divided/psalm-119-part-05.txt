@@ -1,0 +1,41 @@
+# Psalm 119:33-40 — Common Meter (8.6.8.6)
+# Part 5.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+33Teach me, O Lord, the per-fect way
+of thy pre-cepts di-vine,
+And to ob-serve it to the end
+I shall my heart in-cline.
+
+34Give un-der-stand-ing un-to me,
+so keep thy law shall I;
+Yea, ev'n with my whole heart I shall
+ob-serve it care-ful-ly.
+
+35In thy law's path make me to go;
+for I de-light there-in.
+36My heart un-to thy tes-ti-monies,
+and not to greed, in-cline.
+
+37Turn thou a-way my sight and eyes
+from view-ing van-i-ty;
+And in thy good and ho-ly way
+be pleas'd to quic-ken me.
+
+38Con-firm to me thy gra-cious word,
+which I did glad-ly hear,
+Ev'n to thy ser-vant, Lord, who is
+de-vot-ed to thy fear.
+
+39Turn thou a-way my fear'd re-proach;
+for good thy judg-ments be.
+40Lo, for thy pre-cepts I have long'd;
+in thy truth qui-cken me.
+

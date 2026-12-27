@@ -1,0 +1,97 @@
+# Psalm 25 — Common Meter (8.6.8.6)
+# Second Version.
+# A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1To thee I lift my soul, O Lord:
+2My God, I trust in thee:
+Let me not be a-sham'd;
+let not my foes triumph o'er me
+
+3Ye-a, let thou none a-shamed be
+that do on thee at-tend:
+A-shamed let them be, O Lord,
+who with-out cause of-fend.
+
+4Thy ways, Lord, shew; teach me thy paths:
+5Lead me in truth, teach me:
+For of my safe-ty thou art God;
+all day I wait on thee.
+
+6Thy mer-cies, that most ten-der are,
+do thou, O Lord, re-member,
+And loving-kindnesses; for they ?
+have been of old for ever.
+
+7Let not the er-rors of my youth,
+nor sins, re-mem-ber'd be:
+In mer-cy, for thy good-ness' sake,
+O Lord, re-mem-ber me.
+
+8The Lord is good and gra-cious,
+he up-right is al-so:
+He there-fore sin-ners will in-struct
+in ways that they should go.
+
+9The meek and low-ly he will guide
+in judg-ment just al-way:
+To meek and poor af-flict-ed ones
+he'll clear-ly teach his way.
+
+10The whole paths of the Lord our God
+are truth and mer-cy sure,
+To such as keep his cov-e-nant,
+and test-i-mo-nies pure.
+
+11Now, for thine own name's sake, O Lord,
+I hum-bly thee en-treat
+To par-don mine in-iq-ui-ty;
+for it is ver-y great.
+
+12What man fears God? him shall he teach
+he way that he shall chuse.
+13His soul shall dwell at ease; his seed
+the earth, as heirs, shall use.
+
+14The se-cret of the Lord is with
+such as do fear his name;
+And he his ho-ly cov-e-nant
+will man-i-fest to them.
+
+15To-wards the Lord my wait-ing eyes
+con-tin-u-al-ly are set;
+For he it is that shall bring forth
+my feet out of the net.
+
+16O turn thee unto me, O God, ?
+have mercy me upon; ?
+Because I solitary am, ?
+and in affliction. ?
+
+17Enlarg'd the griefs are of mine heart; ?
+me from distress relieve. ?
+18See mine affliction and my pain, ?
+and all my sins forgive. ?
+
+19Consider thou mine enemies, ?
+because they many are; ?
+And it a cruel hatred is ?
+which they against me bear. ?
+
+20O do thou keep my soul;
+O God, do thou deliver me: ?
+Let me not be asham'd; ?
+for I do put my trust in thee.
+
+21O let integrity and truth ?
+keep me, who thee attend. ?
+22Redemption, Lord, to Israel ?
+from all his troubles send. ?
+

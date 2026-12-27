@@ -1,0 +1,31 @@
+# Psalm 126 — Common Meter (8.6.8.6)
+# A Song of degrees.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1When Si-on's bond-age God turn'd back,
+as men that dream'd were we.
+2Then fill'd with laugh-ter was our mouth,
+our tongue with mel-o-dy:
+
+They 'mong the hea-then said, The Lord
+great things for them hath wrought.
+3The Lord hath done great things for us,
+whence joy to us is brought.
+
+4As streams of wa-ter in the south,
+our bond-age, Lord, re-call.
+5Who sow in tears, a reap-ing time
+of joy en-joy they shall.
+
+6That man who, bear-ing pre-cious seed,
+in go-ing forth doth mourn,
+He doubt-less, bring-ing back his sheaves,
+re-joic-ing shall re-turn.
+

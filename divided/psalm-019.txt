@@ -1,0 +1,71 @@
+# Psalm 19 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1The heav'ns God's glo-ry do de-clare,
+the skies his hand-works preach:
+2Day ut-ters speech to day, and night
+to night doth know-ledge teach.
+
+3There is no speech nor tongue to which
+their voice doth not ex-tend:
+4Their line is gone through all the earth,
+their words to the world's end.
+
+In them he set the sun a tent;
+5Who, bride-groom-like, forth goes
+From's cham-ber, as a strong man doth
+to run his race re-joice.
+
+6From heav'n's end is his go-ing forth,
+cir-cling to th' end a-gain;
+And there is no-thing from his heat
+that hid-den doth re-main.
+
+7God's law is per-fect, and con-verts
+the soul in sin that lies:
+God's tes-ti-mo-ny is most sure,
+and makes the sim-ple wise.
+
+8The stat-utes of the Lord are right,
+and do re-joice the heart:
+The Lord's com-mand is pure, and doth
+light to the eyes im-part.
+
+9Un-spot-ted is the fear of God,
+and doth en-dure for ever:
+The judg-ments of the Lord are true
+and right-eous al-tog-eth-er.
+
+10They more than gold, yea, much fine gold,
+to be de-sir-ed are:
+Than ho-ney, ho-ney from the comb
+that drop-peth, sweet-er far.
+
+11More-o-ver, they thy ser-vant warn
+how he his life should frame:
+A great re-ward pro-vid-ed is
+for them that keep the same.
+
+12Who can his er-rors un-der-stand?
+O cleanse thou me with-in
+13From se-cret faults. Thy ser-vant keep
+from all presumptuous sin: ?
+
+And do not suf-fer them to have
+dom-in-ion o-ver me:
+Then, righteous and in-no-cent,
+I from much sin shall be.
+
+14The words which from my mouth pro-ceed,
+the thoughts sent from my heart,
+Ac-cept, O Lord, for thou my strength
+and my Re-deem-er art.
+

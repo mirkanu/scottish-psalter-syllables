@@ -1,0 +1,46 @@
+# Psalm 47 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm for the sons of Korah.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1All peo-ple, clap your hands; to God
+with voice of tri-umph shout:
+2For dread-ful is the Lord most high,
+great King the earth through-out.
+
+3The hea-then peo-ple un-der us
+he sure-ly shall sub-due;
+And he shall make the na-tions
+un-der our feet to bow.
+
+4The lot of our in-her-i-tance
+chuse out for us shall he,
+Of Ja-cob, whom he loved well,
+ev'n the ex-cel-len-cy.
+
+5God is with shouts gone up, the Lord
+with trumpets sounding high. ?
+6Sing praise to God, sing praise, sing praise,
+praise to our King sing ye.
+
+7For God is King of all the earth;
+with knowledge praise express. ?
+8God rules the nations: God sits on ?
+his throne of holiness. ?
+
+9The princes of the people are ?
+assembled willingly; ?
+Ev'n of the God of Abraham ?
+they who the people be. ?
+
+For why? the shields that do defend ?
+the earth are only his: ?
+They to the Lord belong; yea, he ?
+ex-alt-ed great-ly is.
+

@@ -1,0 +1,160 @@
+# Psalm 104 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Bless God, my soul. O Lord my God,
+thou art ex-ceed-ing great;
+With hon-our and with ma-jes-ty
+thou cloth-ed art in state.
+
+2With light, as with a robe, thy-self
+thou cov-er-est a-bout;
+And, like un-to a cur-tain, thou
+the heav-ens stretch-est out.
+
+3Who of his cham-bers doth the beams
+with-in the wa-ters lay;
+Who doth the clouds his cha-riot make,
+on wings of wind make way.
+
+4Who flam-ing fire his min-is-ters,
+his an-gels sp'rits, doth make:
+5Who earth's foun-da-tions did lay,
+that it should nev-er shake.
+
+6Thou didst it cov-er with the deep,
+as with a gar-ment spread:
+The wa-ters stood a-bove the hills,
+when thou the word but said.
+
+7But at the voice of thy rebuke ?
+they fled, and would not stay; ?
+They at thy thunder's dreadful voice ?
+did haste them fast away. ?
+
+8They by the mountains do ascend, ?
+and by the valley-ground ?
+Descend, unto that very place ?
+which thou for them didst found. ?
+
+9Thou hast a bound unto them set, ?
+that they may not pass over, ?
+That they do not return again ?
+the face of earth to cover. ?
+
+10He to the valleys sends the springs, ?
+which run among the hills: ?
+11They to all beasts of field give drink, ?
+wild as-ses drink their fills.
+
+12By them the fowls of heav'n shall have
+the-ir hab-i-ta-tion,
+Which do a-mong the branch-es sing
+with de-lec-ta-tion.
+
+13He from his cham-bers wa-ter-eth
+the hills, when they are dry'd:
+With fruit and in-crease of thy works
+the earth is sat-is-fy'd.
+
+14For cat-tle he makes grass to grow,
+he makes the herb to spring
+For th' use of man, that food to him
+he from the earth may bring;
+
+15And wine, that to the heart of man
+doth cheer-ful-ness im-part,
+Oil that his face makes shine,
+and bread that strength-en-eth his heart.
+
+16The trees of God are full of sap;
+the ce-dars that do stand
+In Le-ban-on, which plant-ed were
+by his al-might-y hand.
+
+17Birds of the air up-on their boughs
+do chuse their nests to make;
+As for the stork, the fir-tree she
+doth for her dwell-ing take.
+
+18The loft-y moun-tains for wild goats
+a place of ref-uge be;
+The co-nies al-so to the rocks
+do for their safe-ty flee.
+
+19He sets the moon in heav'n, there-by
+the sea-sons to dis-cern:
+From him the sun his cer-tain time
+of go-ing down doth learn.
+
+20Thou dark-ness mak'st, 'tis night, then beasts
+of for-ests creep a-broad.
+21The li-ons young roar for their prey,
+and seek their meat from God.
+
+22The sun doth rise, and home they flock,
+down in their dens they lie.
+23Man goes to work, his la-bour he
+doth to the ev'ning ply.
+
+24How man-i-fold, Lord, are thy works!
+in wis-dom won-der-ful
+Thou ev-ry one of them hast made;
+earth's of thy rich-es full:
+
+25So is this great and spa-cious sea,
+where-in things creep-ing are,
+Which num-ber'd can-not be; and beasts
+both great and small are there.
+
+26There ships go; there thou mak'st to play
+that le-vi-a-than great.
+27These all wait on thee, that thou may'st
+in due time give them meat.
+
+28That which thou givest un-to them
+they gath-er for their food;
+Thine hand thou open'st lib'rally, ?
+they fill-ed are with good.
+
+29Thou hid'st thy face; they trou-bled are,
+their breath thou tak'st a-way;
+Then do they die, and to their dust
+re-turn a-gain do they.
+
+30Thy quick'ning spirit thou send'st forth, ?
+then they cre-a-ted be;
+And then the earth's de-cay-ed face
+re-new-ed is by thee.
+
+31The glo-ry of the migh-ty Lord
+con-tinue shall for e-ver:
+The Lord JE-HO-VAH shall re-joice
+in all his works to-gether.
+
+32Earth, as af-fright-ed, trem-bleth all,
+if he on it but look;
+And if the moun-tains he but touch,
+they pres-ent-ly do smoke.
+
+33I will sing to the Lord most high,
+so long as I shall live;
+And while I be-ing have I shall
+to my God prais-es give.
+
+34Of him my me-di-ta-tion shall
+sweet thoughts to me af-ford;
+And as for me, I will re-joice
+in God, my on-ly Lord.
+
+35From earth let sin-ners be con-sum'd,
+let ill men no more be.
+O thou my soul, bless thou the Lord.
+Praise to the Lord give ye.
+

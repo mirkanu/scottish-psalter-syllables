@@ -1,0 +1,51 @@
+# Psalm 101 — Common Meter (8.6.8.6)
+# A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1I mer-cy will and judg-ment sing,
+Lord, I will sing to thee.
+2With wis-dom in a per-fect way
+shall my be-hav-i-our be.
+
+O when, in kind-ness un-to me,
+wilt thou be pleas'd to come?
+I with a per-fect heart will walk
+with-in my house at home.
+
+3I will en-dure no wi-cked thing
+be-fore mine eyes to be:
+I hate their work that turn a-side,
+it shall not cleave to me.
+
+4A stub-born and a fro-ward heart
+de-part quite from me shall;
+A per-son giv'n to wick-ed-ness
+I will not know at all.
+
+5I'll cut him off that slan-der-eth
+his neigh-bour pri-vi-ly:
+The haughty heart I will not bear, ?
+nor him that look-eth high.
+
+6U-pon the faith-ful of the land
+mine eyes shall be, that they
+May dwell with me: he shall me serve
+that walks in per-fect way.
+
+7Who of de-ceit a work-er is
+in my house shall not dwell;
+And in my pres-ence shall he not
+re-main that lies doth tell.
+
+8Yea, all the wi-cked of the land
+ear-ly de-stroy will I;
+All from God's ci-ty to cut off
+that work in-iq-ui-ty.
+

@@ -1,0 +1,76 @@
+# Psalm 132 — Common Meter (8.6.8.6)
+# A Song of degrees.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Da-vid, and his af-flic-tions all,
+Lord, do thou think u-pon;
+2How unto God he sware, ?
+and vow'd to Ja-cob's migh-ty One.
+
+3I will not come with-in my house,
+nor rest in bed at all;
+4Nor shall mine eyes take a-ny sleep,
+nor eye-lids slum-ber shall;
+
+5Till for the Lord a place I find,
+where he may make a-bode;
+A place of hab-i-ta-tion
+for Ja-cob's migh-ty God.
+
+6Lo, at the place of Eph-ra-tah
+of it we un-der-stood;
+And we did find it in the fields,
+and ci-ty of the wood.
+
+7We'll go in-to his tab-er-nacles,
+and at his foot-stool bow.
+8A-rise, O Lord, in-to thy rest,
+th' ark of thy strength, and thou.
+
+9O let thy priests be clothed, Lord,
+with truth and right-eous-ness;
+And let all those that are thy saints
+shout loud for joy-ful-ness.
+
+10For thine own ser-vant Da-vid's sake,
+do not de-ny thy grace;
+Nor of thine own a-noint-ed one
+turn thou a-way the face.
+
+11The Lord in truth to Da-vid sware,
+he will not turn from it,
+I of thy bod-y's fruit will make
+u-pon thy throne to sit.
+
+12My cov'nant if thy sons will keep, ?
+and laws to them made known,
+Their chil-dren then shall al-so sit
+for ev-er on thy throne.
+
+13For God of Si-on hath made choice;
+there he de-sires to dwell.
+14This is my rest, here still I'll stay;
+for I do like it well.
+
+15Her food I'll great-ly bless; her poor
+with bread will sat-is-fy.
+16Her priests I'll clothe with health; her saints
+shall shout forth joy-ful-ly.
+
+17And there will I make Da-vid's horn
+to bud forth pleas-ant-ly:
+For him that mine a-noint-ed is
+a lamp or-dain'd have I.
+
+18As with a gar-ment I will clothe
+with shame his en'mies all: ?
+But yet the crown that he doth wear
+up-on him flour-ish shall.
+

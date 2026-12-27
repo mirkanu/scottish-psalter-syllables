@@ -1,0 +1,55 @@
+# Psalm 149 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Praise ye the Lord: un-to him sing
+a new song, and his praise
+In the as-sem-bly of his saints
+in sweet psalms do ye raise.
+
+2Let Isr-el in his Ma-ker joy,
+and to him prais-es sing:
+Let all that Si-ons child-ren are
+be joy-ful in their King.
+
+3O let them un-to his great name
+give prais-es in the dance;
+Let them with tim-brel and with harp
+in songs his praise ad-vance.
+
+4For God doth plea-sure take in those
+that his own peo-ple be;
+And he with his sal-va-tion
+the meek will beau-ti-fy.
+
+5And in his glo-ry ex-cel-lent
+let all his saints re-joice:
+Let them to him u-pon their beds
+a-loud lift up their voice.
+
+6Let in their mouth a-loft be rais'd
+the high praise of the Lord,
+And let them have in their right hand
+a sharp two-edged sword;
+
+7To ex-e-cute the ven-geance due
+u-pon the hea-then all,
+And make de-served pun-ish-ment
+u-pon the peo-ple fall.
+
+8And ev'n with chains, as pris'ners, bind
+their kings that them com-mand;
+Yea, and with i-ron fet-ters strong,
+the no-bles of their land.
+
+9On them the judg-ment to per-form
+found writ-ten in his word:
+This hon-our is to all his saints.
+O do ye praise the Lord.
+

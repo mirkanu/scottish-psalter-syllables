@@ -1,0 +1,76 @@
+# Psalm 42 — Common Meter (8.6.8.6)
+# To the chief Musician, Maschil, for the sons of Korah.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Like as the hart for wa-ter-brooks
+in thirst doth pant and bray;
+So pants my long-ing soul, O God,
+that come to thee I may.
+
+2My soul for God, the liv-ing God,
+doth thirst: when shall I near
+Unto thy countenance approach, ?
+and in God's sight ap-pear?
+
+3My tears have unto me been meat, ?
+both in the night and day,
+While unto me continually, ?
+Where is thy God? they say.
+
+4My soul is pour-ed out in me,
+when this I think upon; ?
+Be-cause that with the mul-ti-tude
+I here-to-fore had gone:
+
+With them into God's house I went, ?
+with voice of joy and praise;
+Yea, with the mul-ti-tude that kept
+the sol-emn ho-ly days.
+
+5O why art thou cast down, my soul?
+why in me so dis-may'd?
+Trust God, for I shall praise him yet,
+his coun-t'nance is mine aid.
+
+6My God, my soul's cast down in me;
+thee there-fore mind I will
+From Jor-dan's land, the Her-mo-nites,
+and ev'n from Mi-zar hill.
+
+7At the noise of thy wa-ter-spouts
+deep un-to deep doth call;
+Thy break-ing waves pass o-ver me,
+yea, and thy bil-lows all.
+
+8His lov-ing-kind-ness yet the Lord
+com-mand will in the day,
+His song's with me by night; to God,
+by whom I live, I'll pray:
+
+9And I will say to God my rock,
+Why me for-gett'st thou so?
+Why, for my foes' op-pression,
+thus mourn-ing do I go?
+
+10'Tis as a sword with-in my bones,
+when my foes me up-braid;
+Ev'n when by them, Where is thy God?
+'tis dai-ly to me said.
+
+11O why art thou cast down, my soul?
+why, thus with grief op-prest,
+Art thou dis-qui-et-ed in me?
+in God still hope and rest:
+
+For yet I know I shall him praise,
+who gra-cious-ly to me
+The health is of my coun-te-nance,
+yea, mine own God is he.
+

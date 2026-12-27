@@ -1,0 +1,231 @@
+# Psalm 89 — Common Meter (8.6.8.6)
+# Maschil of Ethan the Ezrahite.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1God's mer-cies I will ev-er sing;
+and with my mouth I shall
+Thy faith-ful-ness make to be known
+to gen-er-a-tions all.
+
+2For mer-cy shall be built, said I,
+for ev-er to en-dure;
+Thy faith-ful-ness, ev'n in the heav'ns,
+thou wilt es-tab-lish sure.
+
+3I with my cho-sen One have made
+a cov'nant grac-ious-ly;
+And to my ser-vant, whom I lov'd,
+to Da-vid sworn have I;
+
+4That I thy seed es-tab-lish shall
+for ev-er to re-main,
+And will to gen-er-a-tions all
+thy throne build and main-tain.
+
+5The prais-es of thy won-ders, Lord,
+the heav-ens shall ex-press;
+And in the con-gre-ga-ti-on
+of saints thy faith-ful-ness.
+
+6For who in heav-en with the Lord
+may once him-self com-pare?
+Who is like God a-mong the sons
+of those that might-y are?
+
+7Great fear in meet-ing of the saints
+is due un-to the Lord;
+And he of all a-bout him should
+with re-v'rence be a-dor'd.
+
+8O thou that art the Lord of hosts,
+what Lord in might-i-ness
+Is like to thee? who com-pass'd round
+art with thy faith-ful-ness.
+
+9Ev'n in the rag-ing of the sea
+thou o-ver it dost reign;
+And when the waves there-of do swell,
+thou still-est them a-gain.
+
+10Ra-hab in pie-ces thou didst break,
+like one that slaugh-ter'd is;
+And with thy might-y arm thou hast
+dis-pers'd thine en-e-mies.
+
+11The heav'ns are thine, thou for thine own
+the earth dost al-so take;
+The world, and ful-ness of the same,
+thy pow'r did found and make.
+
+12The north and south from thee a-lone
+their first be-gin-ning had;
+Both Ta-bor mount and Her-mon hill
+shall in thy name be glad.
+
+13Thou hast an arm that's full of pow'r,
+thy hand is great in might;
+And thy right hand ex-ceed-ing-ly
+ex-alt-ed is in height.
+
+14Jus-tice and judg-ment of thy throne
+are made the dwell-ing-place;
+Mer-cy, ac-com-pa-ny'd with truth,
+shall go be-fore thy face.
+
+15O great-ly bless'd the peo-ple are
+the joy-ful sound that know;
+In bright-ness of thy face, O Lord,
+they ev-er on shall go.
+
+16They in thy name shall all the day
+re-joice ex-ceed-ing-ly;
+And in thy right-eous-ness shall they
+ex-alt-ed be on high.
+
+17Be-cause the glo-ry of their strength
+doth on-ly stand in thee;
+And in thy fa-vour shall our horn
+and pow'r ex-alt-ed be.
+
+18For God is our de-fence; and he
+to us doth safe-ty bring:
+The Ho-ly One of Is-ra-el
+is our al-might-y King.
+
+19In vi-sion to thy Ho-ly One
+thou saidst, I help u-pon
+A strong one laid; out of the folk
+I rais'd a chosen one; ?
+
+20Ev'n Da-vid, I have found him out
+a ser-vant un-to me;
+And with my ho-ly oil my King
+a-noint-ed him to be.
+
+21With whom my hand shall sta-blish'd be;
+mine arm shall make him strong.
+22On him the foe shall not ex-act,
+nor son of mis-chief wrong.
+
+23I will beat down be-fore his face
+all his ma-li-cious foes;
+I will them great-ly plague who do
+with hat-red him op-pose.
+
+24My mer-cy and my faith-ful-ness
+with him yet still shall be;
+And in my name his horn and pow'r
+men shall ex-al-ted see.
+
+25His hand and pow'r shall reach a-far;
+I'll set it in the sea;
+And his right hand es-tab-lished
+shall in the riv-ers be.
+
+26Thou art my Fa-ther, he shall cry,
+thou art my God a-lone;
+And he shall say, Thou art the Rock
+of my sal-va-ti-on.
+
+27I'll make him my first-born, more high
+than kings of any land. ?
+28My love I'll ever keep for him, ?
+my cov'nant fast shall stand. ?
+
+29His seed I by my pow'r will make
+for ever to endure; ?
+And, as the days of heav'n, his throne
+shall stable be, and sure. ?
+
+30But if his children shall forsake ?
+my laws, and go astray, ?
+And in my judgments shall not walk, ?
+but wander from my way: ?
+
+31If they my laws break,
+and do not keep my commandements; ?
+32I'll visit then their faults with rods, ?
+their sins with chastisements. ?
+
+33Yet I'll not take my love from him,
+nor false my prom-ise make.
+34My cov'nant I'll not break, nor change
+what with my mouth I spake.
+
+35Once by my ho-li-ness I sware,
+to Da-vid I'll not lie;
+36His seed and throne shall, as the sun,
+be-fore me last for aye.
+
+37It, like the moon, shall ev-er be
+es-tab-lish'd sted-fast-ly;
+And like to that which in the heav'n
+doth wit-ness faith-ful-ly.
+
+38But thou, dis-pleas-ed, hast cast off,
+thou didst ab-hor and loathe;
+With him that thine a-noint-ed is
+thou hast been ver-y wroth.
+
+39Thou hast thy serv-ant's cov-e-nant
+made void, and quite cast by;
+Thou hast pro-fan'd his crown, while it
+cast on the ground doth lie.
+
+40Thou all his hedg-es hast broke down,
+his strong holds down hast torn.
+41He to all pass-ers-by a spoil,
+to neigh-bours is a scorn.
+
+42Thou hast set up his foes' right hand;
+mad'st all his en-mies glad:
+43Turn'd his sword's edge, and him
+to stand in bat-tle hast not made.
+
+44His glo-ry thou hast made to cease,
+his throne to ground down cast;
+45Short-en'd his days of youth, and him
+with shame thou cover'd hast. ?
+
+46How long, Lord, wilt thou hide thy-self?
+for ever, in thine ire? ?
+And shall thine in-dig-na-tion
+burn like un-to a fire?
+
+47Re-mem-ber, Lord, how short a time
+I shall on earth re-main:
+O where-fore is it so that thou
+has made all men in vain?
+
+48What man is he that liv-eth here,
+and death shall nev-er see?
+Or from the power of the grave ?
+what man his soul shall free?
+
+49Thy form-er lov-ing-kind-ness-es,
+O Lord, where be they now?
+Those which in truth and faith-ful-ness
+to Da-vid sworn hast thou?
+
+50Mind, Lord, thy ser-vant's sad re-proach;
+how I in bos-om bear
+The scorn-ings of the peo-ple all,
+who strong and migh-ty are.
+
+51Where-with thy rag-ing en-e-mies
+re-proach'd, O Lord, think on;
+Where-with they have re-proach'd the steps
+of thine a-noint-ed one.
+
+52All bless-ing to the Lord our God
+let be a-scri-bed then:
+For ev-er-more so let it be.
+A-men, yea, and a-men.
+

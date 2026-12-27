@@ -1,0 +1,76 @@
+# Psalm 88 — Common Meter (8.6.8.6)
+# A Song or Psalm for the sons of Korah, to the chief Musician upon Mahalath Leannoth, Maschil of Heman the Ezrahite.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Lord God, my Sav-iour, day and night
+be-fore thee cry'd have I.
+2Be-fore thee let my pray-er come;
+give ear un-to my cry.
+
+3For troubles great do fill my soul; ?
+my life draws nigh the grave.
+4I'm count-ed with those that go down to pit,
+and no strength have.
+
+5Ev'n free a-mong the dead, like them
+that slain in grave do lie;
+Cut off from thy hand, whom no more
+thou hast in mem-o-ry.
+
+6Thou hast me laid in low-est pit,
+in deeps and dark-some caves.
+7Thy wrath lies hard on me, thou hast
+me press'd with all thy waves.
+
+8Thou hast put far from me my friends,
+thou mad'st them to ab-hor me;
+And I am so shut up, that I
+find no e-va-sion for me.
+
+9By rea-son of af-flic-tion
+mine eye mourns dole-ful-ly:
+To thee, Lord, do I call,
+and stretch my hands con-tin-u-al-ly.
+
+10Wilt thou shew won-ders to the dead?
+shall they rise, and thee bless?
+11Shall in the grave thy love be told?
+in death thy faith-ful-ness?
+
+12Shall thy great won-ders in the dark,
+or shall thy right-eous-ness
+Be known to an-y in the land
+of deep for-get-ful-ness?
+
+13But, Lord, to thee I cry'd; my pray'r
+at morn pre-vent shall thee.
+14Why, Lord, dost thou cast off my soul,
+and hid'st thy face from me?
+
+15Dis-tress'd am I, and from my youth
+I rea-dy am to die;
+Thy ter-rors I have borne, and am
+dis-tract-ed fear-ful-ly.
+
+16The dread-ful fierce-ness of thy wrath
+quite o-ver me doth go:
+Thy ter-rors great have cut me off,
+they did pur-sue me so.
+
+17For round a-bout me ev'ry day,
+like wa-ter, they did roll;
+And, gath-er-ing to-geth-er, they
+ha-ve com-passed my soul.
+
+18My friends thou hast put far from me,
+and him that did me love;
+And those that mine ac-quaint-ance were
+to dark-ness didst re-move.
+

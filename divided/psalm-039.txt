@@ -1,0 +1,66 @@
+# Psalm 39 — Common Meter (8.6.8.6)
+# To the chief Musician, even to Jeduthan, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1I said, I will look to my ways,
+lest with my tongue I sin:
+In sight of wi-cked men my mouth
+with brid-le I'll keep in.
+
+2With si-lence I as dumb be-came,
+I did my-self re-strain
+From speak-ing good; but then the more
+in-creas-ed was my pain.
+
+3My heart with-in me wax-ed hot;
+and, while I mu-sing was,
+The fire did burn; and from my tongue
+these words I did let pass:
+
+4Mine end, and mea-sure of my days,
+O Lord, un-to me show
+What is the same; that I there-by
+my frail-ty well may know.
+
+5Lo, thou my days an hand-breadth mad'st;
+mine age is in thine eye
+As no-thing: sure each man at best
+is wholly vanity. ?
+
+6Sure each man walks in a vain show;
+they vex them-selves in vain:
+He heaps up wealth, and doth not know
+to whom it shall per-tain.
+
+7And now, O Lord, what wait I for?
+my hope is fix'd on thee.
+8Free me from all my tres-pas-ses,
+the fool's scorn make not me.
+
+9Dumb was I, op-ning not my mouth,
+be-cause this work was thine.
+10Thy stroke take from me; by the blow
+of thine hand I do pine.
+
+11When with re-bukes thou dost cor-rect
+man for in-iq-ui-ty,
+Thou wastes his beau-ty like a moth:
+sure each man's van-i-ty.
+
+12At-tend my cry, Lord, at my tears
+and pray'rs not si-lent be:
+I so-journ as my fa-thers all,
+and stran-ger am with thee.
+
+13O spare thou me, that I my strength
+re-co-ver may a-gain,
+Be-fore from hence I do de-part,
+and here no more re-main.
+

@@ -1,0 +1,30 @@
+# Psalm 150 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Praise ye the Lord. God's praise with-in
+his san-ctu-ar-y raise;
+And to him in the firm-a-ment
+of his pow'r give ye praise.
+
+2Be-cause of all his might-y acts,
+with praise him mag-ni-fy:
+O praise him, as he doth ex-cel
+in glo-rious ma-jes-ty.
+
+3Praise him with trum-pet's sound; his praise
+with psal-ter-y ad-vance:
+4With tim-brel, harp, string'd in-stru-ments,
+and or-gans, in the dance.
+
+5Praise him on cym-bals loud; him praise
+on cym-bals sound-ing high.
+6Let each thing breath-ing praise the Lord.
+Praise to the Lord give ye.
+

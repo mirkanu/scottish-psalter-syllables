@@ -1,0 +1,112 @@
+# Psalm 102 — Long Meter (8.8.8.8)
+# Second Version.
+# A Prayer of the afflicted, when he is overwhelmed, and poureth out his complaint before the Lord.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: LM (long meter, 88 88)
+# shape: 8 8 8 8
+1Lord, hear my pray'r, and let my cry
+Have speed-y ac-cess un-to thee;
+2In day of my cal-am-i-ty
+O hide not thou thy face from me.
+
+Hear when I call to thee; that day
+An an-swer speed-i-ly re-turn:
+3My days, like smoke, con-sume a-way,
+And, as an hearth, my bones do burn.
+
+4My heart is wound-ed ve-ry sore,
+And withered, like grass doth fa-de:
+I am for-get-ful grown there-fore
+To take and eat my dai-ly bread.
+
+5By rea-son of my smart with-in,
+And voice of my most griev-ous groans,
+My flesh con-sumed is, my skin,
+All parch'd, doth cleave un-to my bones.
+
+6The pel-i-can of wild-er-ness,
+The owl in des-ert, I do match;
+7And, spar-row-like, com-pan-ion-less,
+U-pon the house's top, I watch.
+
+8I all day long am made a scorn,
+Re-proach'd by my ma-li-cious foes:
+The mad-men are a-gainst me sworn,
+The men a-gainst me that a-rose.
+
+9For I have ash-es ea-ten up,
+To me as if they had been bread;
+And with my drink I in my cup
+Of bit-ter tears a mix-ture made.
+
+10Be-cause thy wrath was not ap-peas'd,
+And dread-ful in-dig-na-tion:
+There-fore it was that thou me rais'd,
+And thou a-gain didst cast me down.
+
+11My days are like a shade al-way,
+Which doth de-clin-ing swift-ly pass;
+And I am withered a-way,
+Much like un-to the fad-ing grass.
+
+12But thou, O Lord, shalt still en-dure,
+From change and all mu-ta-tion free,
+And to all gen-er-a-tions sure
+Shall thy re-mem-brance ev-er be.
+
+13Thou shalt a-rise, and mer-cy yet
+Thou to mount Si-on shalt ex-tend:
+Her time for fa-vour which was set,
+Be-hold, is now come to an end.
+
+14Thy saints take pleas-ure in her stones,
+Her ver-y dust to them is dear.
+15All heath-en lands and king-ly thrones
+On earth thy glo-rious name shall fear.
+
+16God in his glo-ry shall ap-pear,
+When Si-on he builds and re-pairs.
+17He shall re-gard and lend his ear
+Un-to the need-y's hum-ble pray'rs:
+
+Th' af-flict-ed's pray'r he will not scorn.
+18All times this shall be on rec-ord:
+And gen-er-a-tions yet un-born
+Shall praise and mag-ni-fy the Lord.
+
+19He from his ho-ly place look'd down,
+The earth he view'd from heav'n on high;
+20To hear the pris-ner's mourn-ing groan,
+And free them that are doom'd to die;
+
+21That Si-on, and Je-rus'lem too,
+His name and praise may well rec-ord,
+22When peo-ple and the king-doms do
+As-sem-ble all to praise the Lord.
+
+23My strength he weaken'd in the way, ?
+My days of life he short-en-ed
+24My God, O take me not a-way
+In mid-time of my days, I said: ?
+
+Thy years throughout all ages last ?
+25Of old thou hast established ?
+The earth's foundation firm and fast: ?
+Thy mighty hands the heav'ns have made. ?
+
+26They perish shall, as garments do, ?
+But thou shalt evermore endure; ?
+As vestures, thou shalt change them so; ?
+And they shall all be changed sure:
+
+27But from all changes thou art free; ?
+Thy endless years do last for aye ?
+28Thy servants, and their seed who be, ?
+Establish'd shall before thee stay. ?
+

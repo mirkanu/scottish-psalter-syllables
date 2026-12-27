@@ -1,0 +1,36 @@
+# Psalm 129 — Common Meter (8.6.8.6)
+# A Song of degrees.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Oft did they vex me from my youth,
+may Is-r'el now de-clare;
+2Oft did they vex me from my youth, ?
+yet not vic-to-rious were.
+
+3The plow-ers plow'd up-on my back;
+they long their fur-rows drew.
+4The right-eous Lord did cut the cords
+of the un-god-ly crew.
+
+5Let Si-on's ha-ters all be turn'd
+back with con-fu-si-on.
+6As grass on hous-es' tops be they,
+which fades ere it be grown:
+
+7Where-of e-nough to fill his hand
+the mow-er can-not find;
+Nor can the man his bos-om fill,
+whose work is sheaves to bind.
+
+8Nei-ther say they who do go by,
+God's bless-ing on you rest:
+We in the name of God
+the Lord do wish you to be blest.
+

@@ -1,0 +1,117 @@
+# Psalm 50 — Short Meter (6.6.8.6)
+# Second Version.
+# A Psalm of Asaph.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: SM
+# shape: 6 6 8 6
+1The might-y God, the Lord,
+hath spo-ken, and did call
+The earth, from ris-ing of the sun,
+to where he hath his fall.
+
+2From out of Si-on hill,
+which of ex-cel-len-cy
+And beau-ty the per-fec-tion is,
+God shined glo-ri-ous-ly.
+
+3Our God shall sure-ly come,
+keep si-lence shall not he:
+Be-fore him fire shall waste, great storms
+shall round a-bout him be.
+
+4Un-to the heav-ens clear
+he from a-bove shall call,
+And to the earth like-wise, that he
+may judge his peo-ple all.
+
+5To-geth-er let my saints
+un-to me gath-er'd be,
+Those that by sac-ri-fice have made
+a cov-e-nant with me.
+
+6And then the heav-ens shall
+his right-eous-ness de-clare:
+Be-cause the Lord him-self is he
+by whom men judg-ed are.
+
+7My peo-ple Is-r'el hear,
+speak will I from on high,
+A-gainst thee I will tes-ti-fy;
+God, ev'n thy God, am I.
+
+8I for thy sac-ri-fice
+no blame will on thee lay,
+Nor for burnt-off 'rings, which to me
+thou of-fer'dst ev'ry day.
+
+9I'll take no calf nor goats
+from house or fold of thine:
+10For beasts of for-ests, cat-tle all
+on thou-sand hills, are mine.
+
+11The fowls on moun-tains high
+are all to me well known;
+Wild beasts which in the fields do lie,
+ev'n they are all mine own.
+
+12Then, if I hun-gry were,
+I would not tell it thee;
+Be-cause the world, and ful-ness all
+there-of, be-longs to me.
+
+13Will I eat flesh of bulls?
+or goats' blood drink will I?
+14Thanks of-fer thou to God, and pay
+thy vows to the most High.
+
+15And call up-on me when
+in trou-ble thou shalt be;
+I will de-liv-er thee, and thou
+my name shalt glo-ri-fy.
+
+16But to the wi-cked man
+God saith, My laws and truth
+Should'st thou de-clare? how dar'st thou take
+my cov'nant in thy mouth?
+
+17Sith thou in-struc-tion hat'st,
+which should thy ways di-rect;
+And sith my words be-hind thy back
+thou cast'st, and dost re-ject.
+
+18When thou a thief didst see,
+with him thou didst con-sent;
+And with the vile a-dul-ter-ers
+par-ta-ker on thou went.
+
+19Thou giv'st thy mouth to ill,
+thy tongue de-ceit doth frame;
+20Thou sitt'st, and 'gainst thy bro-ther speak'st,
+thy mo-ther's son dost shame.
+
+21Be-cause I si-lence kept,
+while thou these things hast wrought;
+That I was al-to-geth-er like
+thy-self, hath been thy thought;
+
+Yet I will thee re-prove,
+and set be-fore thine eyes,
+In or-der rank-ed, thy mis-deeds
+and thine in-i-qui-ties.
+
+22Now, ye that God for-get,
+this care-ful-ly con-sider;
+Lest I in pie-ces tear you all,
+and none can you de-liver.
+
+23Who-so doth of-fer praise
+me glo-ri-fies; and I
+Will shew him God's sal-va-ti-on,
+that or-ders right his way.
+

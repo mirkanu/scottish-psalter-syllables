@@ -1,0 +1,66 @@
+# Psalm 84 — Common Meter (8.6.8.6)
+# To the chief Musician upon Gittith, A Psalm for the sons of Korah.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1How love-ly is thy dwell-ing-place,
+O Lord of hosts, to me!
+The tab-er-na-cles of thy grace
+how pleas-ant, Lord, they be!
+
+2My thirsty soul longs veh'mently, ?
+yea faints, thy courts to see:
+My ver-y heart and flesh cry out,
+O liv-ing God, for thee.
+
+3Be-hold, the spar-row find-eth out
+an house where-in to rest;
+The swal-low al-so for her-self
+hath pur-chas-ed a nest;
+
+Ev'n thine own al-tars, where she safe
+her young ones forth may bring,
+O thou al-might-y Lord of hosts,
+who art my God and King.
+
+4Bless'd are they in thy house that dwell,
+they ev-er give thee praise.
+5Bless'd is the man whose strength thou art,
+in whose heart are thy ways:
+
+6Who pass-ing thor-ough Ba-ca's vale,
+there-in do dig up wells;
+Al-so the rain that fall-eth down
+the pools with wa-ter fills.
+
+7So they from strength un-wear-ied go
+still for-ward un-to strength,
+Until in Sion they appear ?
+before the Lord at length. ?
+
+8Lord God of hosts, my pra-yer hear;
+O Jacob's God, give ear. ?
+9See God our shield, look on the face
+of thine anointed dear. ?
+
+10For in thy courts one day excels ?
+a thousand; rather in ?
+My God's house will I keep a door,
+than dwell in tents of sin.
+
+11For God the Lord's a sun and shield:
+he'll grace and glory give; ?
+And will withhold no good from them ?
+that uprightly do live. ?
+
+12O thou that art the Lord of hosts,
+that man is tru-ly blest,
+Who by as-sured con-fi-dence
+on thee a-lone doth rest.
+

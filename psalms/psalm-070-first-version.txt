@@ -1,0 +1,29 @@
+# Psalm 70 — Short Meter (6.6.8.6)
+# First Version.
+# To the chief Musician, A Psalm of David, to bring to remembrance.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# metre: SM
+# shape: 6 6 8 6
+1Lord, haste me to deliver;
+with speed, Lord, succor me.
+2Let them that for my soul do seek
+shamed and confounded be:
+
+Turned back be they, and shamed,
+that in my hurt delight.
+3Turned back be they, Ha, ha! that say,
+their shaming to requite.
+
+4In thee let all be glad,
+and joy that seek for thee:
+Let them who thy salvation love
+say still, God praisèd be.
+
+5I poor and needy am; come, Lord,
+and make no stay:
+My help thou and deliv'rer art;
+O Lord, make no delay.
+

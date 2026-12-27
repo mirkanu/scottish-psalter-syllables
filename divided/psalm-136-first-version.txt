@@ -1,0 +1,76 @@
+# Psalm 136 — 87.87
+# First Version.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: 87 87
+# shape: 8 7 8 7
+1Give thanks to God, for good is he:
+for mer-cy hath he ev-er.
+2Thanks to the God of gods give ye:
+for his grace fail-eth ne-ver.
+
+3Thanks give the Lord of lords un-to:
+for mer-cy hath he e-ver.
+4Who on-ly won-ders great can do:
+for his grace faileth never. ?
+
+5Who by his wis-dom made heav'ns high:
+for mercy hath he ever. ?
+6Who stretch'd the earth a-bove the sea:
+for his grace faileth never. ?
+
+7To him that made the great lights shine:
+for mercy hath he ever. ?
+8The sun to rule till day de-cline:
+for his grace faileth never. ?
+
+9The moon and stars to rule by night:
+for mer-cy hath he ev-er.
+10Who E-gypt's first-born kill'd out-right:
+for his grace fail-eth nev-er.
+
+11And Is-r'el brought from E-gypt land:
+for mercy hath he ever. ?
+12With stretch'd-out arm, and with strong hand: ?
+for his grace faileth never. ?
+
+13By whom the Red sea part-ed was:
+for mercy hath he ever. ?
+14And through its midst made Is-r'el pass:
+for his grace faileth never. ?
+
+15But Phar'oh and his host did drown:
+for mercy hath he ever. ?
+16Who through the des-ert led his own:
+for his grace faileth never. ?
+
+17To him great kings who o-ver-threw:
+for he hath mer-cy ev-er.
+18Yea, fa-mous kings in bat-tle slew:
+for his grace fai-leth nev-er.
+
+19Ev'n Si-hon king of A-mo-rites:
+for he hath mercy ever. ?
+20And Og the king of Bash-an-ites:
+for his grace faileth never. ?
+
+21Their land in her-i-tage to have:
+for mer-cy hath he ev-er.)
+22His ser-vant Is-r'el right he gave:
+for his grace faileth never. ?
+
+23In our low state who on us thought:
+for he hath mercy ever. ?
+24And from our foes our free-dom wrought:
+for his grace fai-leth ne-ver.
+
+25Who doth all flesh with food re-lieve:
+for he hath mer-cy ev-er.
+26Thanks to the God of hea-ven give:
+for his grace faileth never. ?
+

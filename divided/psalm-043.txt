@@ -1,0 +1,40 @@
+# Psalm 43 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Judge me, O God, and plead my cause
+a-gainst th' un-god-ly na-tion;
+From the un-just and craft-y man,
+O be thou my sal-va-tion.
+
+2For thou the God art of my strength;
+why thrusts thou me thee fro'?
+For th' en-em-y's op-pres-sion
+why do I mourn-ing go?
+
+3O send thy light forth and thy truth;
+let them be guides to me,
+And bring me to thine ho-ly hill,
+ev'n where thy dwell-ings be.
+
+4Then will I to God's al-tar go,
+to God my chief-est joy:
+Yea, God, my God, thy name to praise
+my harp I will em-ploy.
+
+5Why art thou then cast down, my soul?
+what should dis-cour-age thee?
+And why with vex-ing thoughts art thou
+dis-qui-et-ed in me?
+
+Still trust in God; for him to praise
+good cause I yet shall have:
+He of my coun-t'nance is the health,
+my God that doth me save.
+

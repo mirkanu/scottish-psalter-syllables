@@ -1,0 +1,66 @@
+# Psalm 36 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm of David, the servant of the Lord.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1The wi-cked man's trans-gres-si-on
+with-in my heart thus says,
+Un-doubt-ed-ly the fear of God
+is not be-fore his eyes.
+
+2Be-cause him-self he flat-ter-eth
+in his own blind-ed eye,
+Un-til the hate-ful-ness be found
+of his in-iq-ui-ty.
+
+3Words from his mouth pro-ceed-ing are,
+fraud and in-iq-ui-ty:
+He to be wise, and to do good,
+hath left off ut-ter-ly.
+
+4He mis-chief, ly-ing on his bed,
+most cun-ning-ly doth plot:
+He sets him-self in ways not good,
+ill he abhorreth not. ?
+
+5Thy mer-cy, Lord, is in the heav'ns;
+thy truth doth reach the clouds:
+6Thy jus-tice is like moun-tains great;
+thy judg-ments deep as floods:
+
+Lord, thou pre-serv-est man and beast.
+7How pre-cious is thy grace!
+There-fore in sha-dow of thy wings
+men's sons their trust shall place.
+
+8They with the fat-ness of thy house
+shall be well sat-is-fy'd;
+From ri-vers of thy pleas-ures thou
+wilt drink to them pro-vide.
+
+9Be-cause of life the foun-tain pure
+re-mains a-lone with thee;
+And in that pur-est light of thine
+we clear-ly light shall see.
+
+10Thy lov-ing-kind-ness un-to them
+con-tin-ue that thee know;
+And still on men up-right in heart
+thy right-eous-ness be-stow.
+
+11Let not the foot of cru-el pride
+come, and a-gainst me stand;
+And let me not re-mov-ed be,
+Lord, by the wick-ed's hand.
+
+12There fall-en are they, and ru-ined,
+that work in-iq-ui-ties:
+Cast down they are, and ne-ver shall
+be a-ble to a-rise.
+

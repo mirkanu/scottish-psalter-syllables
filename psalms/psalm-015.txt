@@ -1,0 +1,33 @@
+# Psalm 15 — Common Meter (8.6.8.6)
+# A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Within thy tabernacle, Lord,
+who shall abide with thee?
+And in thy high and holy hill
+who shall a dweller be?
+
+2The man that walketh uprightly,
+and worketh righteousness,
+And as he thinketh in his heart,
+so doth he truth express.
+
+3Who doth not slander with his tongue,
+nor to his friend doth hurt;
+Nor yet against his neighbour doth
+take up an ill report.
+
+4In whose eyes vile men are despis'd;
+but those that God do fear
+He honoureth; and changeth not,
+though to his hurt he swear.
+
+5His coin puts not to usury,
+nor take reward will he
+Against the guiltless. Who doth
+thus shall never moved be.
+

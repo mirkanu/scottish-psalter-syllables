@@ -1,0 +1,37 @@
+# Psalm 124 — Common Meter (8.6.8.6)
+# First Version.
+# A Song of degrees of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Had not the Lord been on our side,
+may Is-ra-el now say;
+2Had not the Lord been on our side, ?
+when men rose us to slay;
+
+3They had us swal-low'd quick, when as
+their wrath 'gainst us did flame:
+4Wa-ters had cov-er'd us, our soul
+had sunk be-neath the stream.
+
+5Then had the wa-ters, swell-ing high,
+o-ver our soul made way.
+6Bless'd be the Lord, who to their teeth
+us gave not for a prey.
+
+7Our soul's es-cap-ed, as a bird
+out of the fow-ler's snare;
+The snare a-sun-der bro-ken is,
+and we es-cap-ed are.
+
+8Our sure and all-suf-fi-cient help
+is in JE-HO-VAH's name;
+His name who did the heav'n cre-ate,
+and who the earth did frame.
+

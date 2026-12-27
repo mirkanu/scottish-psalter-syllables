@@ -1,0 +1,76 @@
+# Psalm 79 — Common Meter (8.6.8.6)
+# A Psalm of Asaph.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O God, the heath-en en-ter'd have
+thine her-i-tage; by them
+De-fi-led is thy house: on heaps
+they laid Je-ru-sa-lem.
+
+2The bo-dies of thy ser-vants they
+have cast forth to be meat
+To rav'nous fowls; thy dear saints' flesh
+they gave to beasts to eat.
+
+3Their blood a-bout Jerusalem
+like wa-ter they have shed;
+And there was none to bur-y them
+when they were slain and dead.
+
+4Un-to our neigh-bours a re-proach
+most base be-come are we;
+A scorn and laugh-ing-stock to them
+that round a-bout us be.
+
+5How long, Lord, shall thine an-ger last?
+wilt thou still keep the same?
+And shall thy fer-vent jeal-ous-y
+burn like un-to a flame?
+
+6On hea-then pour thy fu-ry forth,
+that have thee nev-er known,
+And on those king-doms which thy name
+have nev-er call'd up-on.
+
+7For these are they who Ja-cob have
+de-vour-ed cru-el-ly;
+And they his hab-i-ta-ti-on
+have caus-ed waste to lie.
+
+8A-gainst us mind not for-mer sins;
+thy ten-der mer-cies show;
+Let them pre-vent us speed-i-ly,
+for we're brought ver-y low.
+
+9For thy name's glo-ry help us, Lord,
+who hast our Sav-iour been:
+De-liv-er us; for thy name's sake,
+O purge a-way our sin.
+
+10Why say the hea-then, Where's their God?
+let him to them be known;
+When those who shed thy ser-vants' blood
+are in our sight o'erthrown. ?
+
+11O let the pris'ner's sighs as-cend
+be-fore thy sight on high;
+Pre-serve those in thy might-y pow'r
+that are de-sign'd to die.
+
+12And to our neigh-bours' bos-om cause
+it sev'n-fold render'd be, ?
+Ev'n the re-proach where-with they have,
+O Lord, re-proach-ed thee.
+
+13So we thy folk, and pas-ture-sheep,
+shall give thee thanks al-ways;
+And un-to gen-er-a-tions all
+we will shew forth thy praise.
+

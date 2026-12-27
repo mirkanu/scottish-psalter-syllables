@@ -1,0 +1,106 @@
+# Psalm 80 — Common Meter (8.6.8.6)
+# To the chief musician upon Shoshannim, Eduth, A Psalm of Asaph.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Hear, Is-r'el's Shep-herd! like a flock
+thou that dost Jo-seph guide;
+Shine forth, O thou that dost be-tween
+the cher-u-bims a-bide.
+
+2In E-phra-im's, and Ben-ja-min's
+and in Ma-nas-seh's sight,
+O come for o-ur sal-va-tion;
+stir up thy strength and might.
+
+3Turn us a-gain, O Lord our God,
+and up-on us vouch-safe
+To make thy coun-ten-ance to shine,
+and so we shall be safe.
+
+4O Lord of hosts, al-might-y God,
+how long shall kin-dled be
+Thy wrath a-gainst the pray-er made
+by thine own folk to thee?
+
+5Thou tears of sor-row giv'st to them
+in-stead of bread to eat;
+Yea, tears in-stead of drink thou giv'st
+to them in meas-ure great.
+
+6Thou mak-est us a strife un-to
+our neigh-bours round a-bout;
+Our en-e-mies a-mong them-selves
+at us do laugh and flout.
+
+7Turn us a-gain, O God of hosts,
+and up-on us vouch-safe
+To make thy coun-ten-ance to shine,
+and so we shall be safe.
+
+8A vine from E-gypt brought thou hast,
+by thine out-stretched hand;
+And thou the heath-en out didst cast,
+to plant it in their land.
+
+9Be-fore it thou a room didst make,
+where it might grow and stand;
+Thou caus-edst it deep root to take,
+and it did fill the land.
+
+10The moun-tains vail'd were with its shade,
+as with a cov-er-ing;
+Like good-ly ce-dars were the boughs
+which out from it did spring.
+
+11U-pon the one hand to the sea
+her boughs she did out send;
+On th' oth-er side un-to the flood
+her bran-ches did ex-tend.
+
+12Why hast thou then thus bro-ken down,
+and ta'en her hedge a-way?
+So that all pas-sen-gers do pluck,
+and make of her a prey.
+
+13The boar who from the for-est comes
+doth waste it at his pleasure;
+The wild beast of the field al-so
+devours it out of mea-sure.
+
+14O God of hosts, we thee be-seech,
+re-turn now un-to thine;
+Look down from heav'n in love, be-hold,
+and vis-it this thy vine:
+
+15This vine-yard, which thine own right hand
+hath planted us among; ?
+And that same branch, which for thy-self
+thou hast made to be strong.
+
+16Burnt up it is with flam-ing fire,
+it al-so is cut down:
+They ut-ter-ly are per-ish-ed,
+when as thy face doth frown.
+
+17O let thy hand be still up-on
+the Man of thy right hand,
+The Son of man, whom for thy-self
+thou mad-est strong to stand.
+
+18So hence-forth we will not go back,
+nor turn from thee at all:
+O do thou quic-ken us,
+and we up-on thy name will call.
+
+19Turn us a-gain, Lord God of hosts,
+and up-on us vouch-safe
+To make thy coun-ten-ance to shine,
+and so we shall be safe.
+

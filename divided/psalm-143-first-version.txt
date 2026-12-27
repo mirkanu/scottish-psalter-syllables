@@ -1,0 +1,67 @@
+# Psalm 143 — Common Meter (8.6.8.6)
+# First Version.
+# A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Lord, hear my pray'r, at-tend my suits;
+and in thy faith-ful-ness
+Give thou an ans-wer un-to me,
+and in thy right-eous-ness.
+
+2Thy ser-vant al-so bring thou not
+in judg-ment to be try'd:
+Be-cause no liv-ing man can be
+in thy sight jus-ti-fy'd.
+
+3For th' en-'my hath pur-su'd my soul,
+my life to ground down tread:
+In dark-ness he hath made me dwell,
+as who have long been dead.
+
+4My sp'rit is there-fore o-ver-whelm'd
+in me per-plex-ed-ly;
+With-in me is my ver-y heart
+a-mazed won-drous-ly.
+
+5I call to mind the days of old,
+to med-i-tate I use
+On all thy works; u-pon the deeds
+I of thy hands do muse.
+
+6My hands to thee I stretch; my soul
+thirsts, as dry land, for thee.
+7Haste, Lord, to hear, my spir-it fails:
+hide not thy face from me;
+
+Lest like to them I do be-come
+that go down to the dust.
+8At morn let me thy kind-ness hear;
+for in thee do I trust.
+
+Teach me the way that I should walk:
+I lift my soul to thee.
+9Lord, free me from my foes; I flee
+to thee to cov-er me.
+
+10Be-cause thou art my God, to do
+thy will do me in-struct:
+Thy Sp'rit is good, me to the land
+of up-right-ness con-duct.
+
+11Revive and quicken me, O Lord, ?
+ev'n for thine own name's sake;
+And do thou, for thy right-eous-ness,
+my soul from trou-ble take.
+
+12And of thy mer-cy slay my foes;
+let all de-stroy-ed be
+That do af-flict my soul: for I
+a ser-vant am to thee.
+

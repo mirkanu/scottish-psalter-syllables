@@ -1,0 +1,101 @@
+# Psalm 38 — Common Meter (8.6.8.6)
+# A Psalm of David, to bring to remembrance.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1In thy great in-dig-na-ti-on,
+O Lord, re-buke me not;
+Nor on me lay thy chast'ning hand, ?
+in thy dis-plea-sure hot.
+
+2For in me fast thine ar-rows stick,
+thine hand doth press me sore:
+3And in my flesh there is no health,
+nor sound-ness an-y more.
+
+This grief I have, be-cause thy wrath
+is forth a-gainst me gone;
+And in my bones there is no rest,
+for sin that I have done.
+
+4Be-cause gone up a-bove mine head
+my great trans-gres-sions be;
+And, as a weight-y bur-den, they
+too heav-y are for me.
+
+5My wounds do stink, and are cor-rupt;
+my fol-ly makes it so.
+6I trou-bled am, and much bow'd down;
+all day I mourn-ing go.
+
+7For a dis-ease that loath-some is
+so fills my loins with pain,
+That in my weak and wear-y flesh
+no sound-ness doth re-main.
+
+8So fee-ble and in-firm am I,
+and bro-ken am so sore,
+That, through dis-qui-et of my heart,
+I have been made to roar.
+
+9O Lord, all that I do de-sire
+is still be-fore thine eye;
+And of my heart the se-cret groans
+not hid-den are from thee.
+
+10My heart doth pant in-ces-sant-ly,
+my strength doth quite de-cay;
+As for mine eyes, their wont-ed light
+is from me gone a-way.
+
+11My lo-vers and my friends do stand
+at dis-tance from my sore;
+And those do stand a-loof that were
+kins-men and kind be-fore.
+
+12Yea, they that seek my life lay snares:
+who seek to do me wrong
+Speak things mischievous, and deceits ?
+i-ma-gine all day long.
+
+13But, as one deaf, that hear-eth not,
+I suf-fer'd all to pass;
+I as a dumb man did be-come,
+whose mouth not o-pen'd was:
+
+14As one that hears not, in whose mouth
+are no re-proofs at all.
+15For, Lord, I hope in thee; my God,
+thou'lt hear me when I call.
+
+16For I said, Hear me, lest they should
+re-joice o'er me with pride;
+And o'er me mag-ni-fy them-selves,
+when as my foot doth slide.
+
+17For I am near to halt, my grief
+is still be-fore mine eye:
+18For I'll de-clare my sin, and grieve
+for mine in-iq-ui-ty.
+
+19But yet mine en'mies lively are, ?
+and strong are they be-side;
+And they that hate me wrong-ful-ly
+are great-ly mul-ti-ply'd.
+
+20And they for good that ren-der ill,
+as en'mies me withstood; ?
+Yea, ev'n for this, be-cause that I
+do fol-low what is good.
+
+21For-sake me not, O Lord; my God,
+far from me nev-er be.
+22O Lord, thou my sal-va-tion art,
+haste to give help to me.
+

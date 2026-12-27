@@ -1,0 +1,37 @@
+# Psalm 67 — Common Meter (8.6.8.6)
+# Second Version.
+# To the chief Musician on Neginoth, A Psalm or Song.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Lord, unto us be merciful, ?
+do thou us al-so bless;
+And gra-cious-ly cause shine on us
+the bright-ness of thy face:
+
+2That so thy way up-on the earth
+to all men may be known;
+Al-so a-mong the na-tions all
+thy sav-ing health be shown.
+
+3O let the peo-ple praise thee, Lord;
+let peo-ple all thee praise.
+4O let the na-tions be glad,
+and sing for joy al-ways:
+
+For right-ly thou shalt peo-ple judge,
+and na-tions rule on earth.
+5Let peo-ple praise thee, Lord; let all
+the folk praise thee with mirth.
+
+6Then shall the earth yield her in-crease;
+God, our God, bless us shall.
+7God shall us bless; and of the earth
+the ends shall fear him all.
+

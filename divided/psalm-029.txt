@@ -1,0 +1,56 @@
+# Psalm 29 — Common Meter (8.6.8.6)
+# A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Give ye un-to the Lord, ye sons
+that of the might-y be,
+All strength and glo-ry to the Lord
+with cheer-ful-ness give ye.
+
+2Un-to the Lord the glo-ry give
+that to his name is due;
+And in the beau-ty of holi-ness
+un-to JE-HO-VAH bow.
+
+3The Lord's voice on the wa-ters is;
+the God of maj-es-ty
+Doth thun-der, and on mul-ti-tudes
+of wa-ters sit-teth he.
+
+4A pow'rful voice it is that comes ?
+out from the Lord most high;
+The voice of that great Lord is full
+of glo-rious ma-jes-ty.
+
+5The voice of the E-ter-nal doth
+a-sun-der ce-dars tear;
+Yea, God the Lord doth ce-dars break
+that Le-ban-on doth bear.
+
+6He makes them like a calf to skip,
+ev'n that great Le-ban-on,
+And, like to a young u-ni-corn,
+the moun-tain Si-ri-on.
+
+7God's voice di-vides the flames of fire;
+8The des-ert it doth shake:
+The Lord doth make the wil-der-ness
+of Kadesh all to quake. ?
+
+9God's voice doth make the hinds to calve,
+it makes the forest bare: ?
+And in his temple ev'ry one ?
+his glory doth declare. ?
+
+10The Lord sits on the floods; the Lord
+sits King, and ever shall. ?
+11The Lord will give his people strength, ?
+and with peace bless them all.
+

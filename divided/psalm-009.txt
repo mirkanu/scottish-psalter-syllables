@@ -1,0 +1,91 @@
+# Psalm 9 — Common Meter (8.6.8.6)
+# To the chief Musician upon Muth-labben, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Lord, thee I'll praise with all my heart,
+thy won-ders all pro-claim.
+2In thee, most High, I'll great-ly joy,
+and sing un-to thy name.
+
+3When back my foes were turn'd, they fell,
+and per-ish'd at thy sight:
+4For thou main-tain'dst my right and cause;
+on throne sat'st judg-ing right.
+
+5The hea-then thou re-bu-ked hast,
+the wi-cked o-ver-thrown;
+Thou hast put out their names, that they
+may ne-ver more be known.
+
+6O en'my! now des-truc-tions have
+an end per-pet-u-al:
+Thou ci-ties raz'd; per-ish'd with them
+is their me-mo-ri-al.
+
+7God shall en-dure for aye; he doth
+for judg-ment set his throne;
+8In right-eous-ness to judge the world,
+jus-tice to give each one.
+
+9God al-so will a ref-uge be
+for those that are op-press'd;
+A ref-uge will he be in times
+of trou-ble to dis-tress'd.
+
+10And they that know thy name, in thee
+their con-fi-dence will place:
+For thou hast not for-sa-ken them
+that tru-ly seek thy face.
+
+11O sing ye prais-es to the Lord,
+that dwells in Si-on hill;
+And all the na-tions a-mong
+his deeds re-cord ye still.
+
+12When he en-qui-reth af-ter blood,
+he then re-memb'reth them:
+The hum-ble folk he not for-gets
+that call u-pon his name.
+
+13Lord, pi-ty me; be-hold the grief
+which I from foes sus-tain;
+Ev'n thou, who from the gates of death
+dost raise me up a-gain;
+
+14That I, in Si-on's daugh-ters' gates,
+may all thy praise ad-vance;
+And that I may re-joice al-ways
+in thy de-liv-er-ance.
+
+15The hea-then are sunk in the pit
+which they themselves prepar'd; ?
+And in the net which they have hid
+their own feet fast are snar'd.
+
+16The Lord is by the judg-ment known
+which he him-self hath wrought:
+The sin-ners' hands do make the snares
+where-with them-selves are caught.
+
+17They who are wi-cked in-to hell
+each one shall turn-ed be;
+And all the na-tions that for-get
+to seek the Lord most high.
+
+18For they that need-y are shall not
+for-got-ten be al-way;
+The ex-pec-ta-tion of the poor
+shall not be lost for aye.
+
+19Ar-ise, Lord, let not man pre-vail;
+judge heath-en in thy sight:
+20That they may know them-selves but men,
+the na-tions, Lord, af-fright.
+

@@ -1,0 +1,81 @@
+# Psalm 66 — Common Meter (8.6.8.6)
+# To the chief Musician, A Song or Psalm.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1All lands to God in joy-ful sounds,
+a-loft your voi-ces raise.
+2Sing forth the hon-our of his name,
+and glo-rious make his praise.
+
+3Say un-to God, How ter-ri-ble
+in all thy works art thou!
+Through thy great pow'r thy foes to thee
+shall be con-strain'd to bow.
+
+4All on the earth shall wor-ship thee,
+they shall thy praise pro-claim
+In songs: they shall sing cheer-ful-ly
+un-to thy ho-ly name.
+
+5Come, and the works that God hath wrought
+with ad-mi-ra-tion see:
+In's work-ing to the sons of men
+most terrible is he. ?
+
+6In-to dry land the sea he turn'd,
+and they a pas-sage had;
+Ev'n march-ing through the flood on foot,
+there we in him were glad.
+
+7He ru-leth ev-er by his pow'r;
+his eyes the na-tions see:
+O let not the re-bel-lious ones
+lift up them-selves on high.
+
+8Ye peo-ple, bless our God; a-loud
+the voice speak of his praise:
+9Our soul in life who safe pre-serves,
+our foot from slid-ing stays.
+
+10For thou didst prove and try us, Lord,
+as men do sil-ver try;
+11Brought'st us in-to the net,
+and mad'st bands on our loins to lie.
+
+12Thou hast caus'd men ride o'er our heads;
+and though that we did pass
+Through fire and wa-ter, yet thou brought'st
+us to a wealth-y place.
+
+13I'll bring burnt off 'rings to thy house;
+to thee my vows I'll pay,
+14Which my lips ut-ter'd, my mouth spake,
+when trou-ble on me lay.
+
+15Burnt-sac-ri-fic-es of fat rams
+with in-cense I will bring;
+Of bul-locks and of goats I will
+pre-sent an of-fer-ing.
+
+16All that fear God, come, hear, I'll tell
+what he did for my soul.
+17I with my mouth un-to him cry'd,
+my tongue did him ex-tol.
+
+18If in my heart I sin re-gard,
+the Lord me will not hear:
+19But sure-ly God me heard,
+and to my prayer's voice gave ear.
+
+20O let the Lord, our gra-cious God,
+for ev-er bless-ed be,
+Who turn-ed not my pray'r from him,
+nor yet his grace from me.
+

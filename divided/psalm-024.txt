@@ -1,0 +1,60 @@
+# Psalm 24 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1The earth be-longs un-to the Lord,
+and all that it con-tains;
+The world that is in-hab-i-ted,
+and all that there re-mains.
+
+2For the foun-da-tions there-of
+he on the seas did lay,
+And he hath it es-tab-lish-ed
+up-on the floods to stay.
+
+3Who is the man that shall as-cend
+in-to the hill of God?
+Or who with-in his ho-ly place
+shall have a firm a-bode?
+
+4Whose hands are clean, whose heart is pure,
+and unto vanity ?
+Who hath not lift-ed up his soul,
+nor sworn de-ceit-ful-ly.
+
+5He from th' E-ter-nal shall re-ceive
+the bless-ing him up-on,
+And right-eous-ness, ev'n from the God
+of his sal-va-ti-on.
+
+6This is the gen-er-a-ti-on
+that af-ter him en-quire,
+O Ja-cob, who do seek thy face
+with their whole heart's de-sire.
+
+7Ye gates, lift up your heads on high;
+ye doors that last for aye,
+Be lift-ed up, that so the King
+of glo-ry en-ter may.
+
+8But who of glo-ry is the King?
+The might-y Lord is this;
+Ev'n that same Lord, that great in might
+and strong in bat-tle is.
+
+9Ye gates, lift up your heads; ye doors,
+doors that do last for aye,
+Be lift-ed up, that so the King
+of glory enter may. ?
+
+10But who is he that is the King
+of glo-ry? who is this?
+The Lord of hosts, and none but he,
+the King of glo-ry is.
+

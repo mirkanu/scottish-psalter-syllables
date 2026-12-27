@@ -1,0 +1,70 @@
+# Psalm 116 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1I love the Lord, be-cause my voice
+and pray-ers he did hear.
+2I, while I live, will call on him,
+who bow'd to me his ear.
+
+3Of death the cords and sor-rows did
+a-bout me com-pass round;
+The pains of hell took hold on me,
+I grief and trou-ble found.
+
+4U-pon the name of God the Lord
+then did I call, and say,
+De-liv-er thou my soul, O Lord,
+I do thee hum-bly pray.
+
+5God mer-ci-ful and right-eous is,
+yea, gra-cious is our Lord.
+6God saves the meek: I was brought low,
+he did me help af-ford.
+
+7O thou my soul, do thou re-turn
+un-to thy qui-et rest;
+For large-ly, lo, the Lord to thee
+his boun-ty hath ex-prest.
+
+8For my dis-tress-ed soul from death
+de-liv-er'd was by thee:
+Thou didst my mourn-ing eyes from tears,
+my feet from fall-ing, free.
+
+9I in the land of those that live
+will walk the Lord be-fore.
+10I did be-lieve, there-fore I spake:
+I was af-flict-ed sore.
+
+11I said, when I was in my haste,
+that all men li-ars be.
+12What shall I ren-der to the Lord
+for all his gifts to me?
+
+13I'll of sal-va-tion take the cup,
+on God's name will I call:
+14I'll pay my vows now to the Lord
+be-fore his peo-ple all.
+
+15Dear in God's sight is his saints' death.
+16Thy ser-vant, Lord, am I;
+Thy ser-vant sure, thine hand-maid's son:
+my bands thou didst un-tie.
+
+17Thank-off 'rings I to thee will give,
+and on God's name will call.
+18I'll pay my vows now to the Lord
+be-fore his peo-ple all;
+
+19With-in the courts of God's own house,
+with-in the midst of thee,
+O ci-ty of Jer-u-sa-lem.
+Praise to the Lord give ye.
+

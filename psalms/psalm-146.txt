@@ -1,0 +1,47 @@
+# Psalm 146 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Praise God. The Lord praise, O my soul.
+2I'll praise God while I live;
+While I have being to my God
+in songs I'll praises give.
+
+3Trust not in princes, nor man's son,
+in whom there is no stay:
+4His breath departs, to's earth he turns;
+that day his thoughts decay.
+
+5O happy is that man and blest,
+whom Jacob's God doth aid;
+Whose hope upon the Lord doth rest,
+and on his God is stay'd:
+
+6Who made the earth and heavens high,
+who made the swelling deep,
+And all that is within the same;
+who truth doth ever keep:
+
+7Who righteous judgment executes
+for those oppress'd that be,
+Who to the hungry giveth food;
+God sets the pris'ners free.
+
+8The Lord doth give the blind their sight,
+the bowed down doth raise:
+The Lord doth dearly love all those
+that walk in upright ways.
+
+9The stranger's shield, the widow's stay,
+the orphan's help, is he:
+But yet by him the wicked's way
+turn'd upside down shall be.
+
+10The Lord shall reign for evermore:
+thy God, O Sion, he
+Reigns to all generations.
+Praise to the Lord give ye.
+

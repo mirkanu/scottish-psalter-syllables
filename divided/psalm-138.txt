@@ -1,0 +1,51 @@
+# Psalm 138 — Common Meter (8.6.8.6)
+# A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Thee will I praise with all my heart,
+I will sing praise to thee
+2Be-fore the gods: And wor-ship will
+to-ward thy san-ctu-ary.
+
+I'll praise thy name, ev'n for thy truth,
+and kind-ness of thy love;
+For thou thy word hast mag-ni-fy'd
+all thy great name a-bove.
+
+3Thou didst me an-swer in the day
+when I to thee did cry;
+And thou my faint-ing soul with strength
+didst strength-en in-ward-ly.
+
+4All kings up-on the earth that are
+shall give thee praise, O Lord,
+When as they from thy mouth shall hear
+thy true and faith-ful word.
+
+5Yea, in the right-eous ways of God
+with glad-ness they shall sing:
+For great's the glo-ry of the Lord;
+who doth for ev-er reign.
+
+6Though God be high, yet he re-spects
+all those that low-ly be;
+Where-as the proud and loft-y ones
+a-far off know-eth he.
+
+7Though I in midst of trou-ble walk,
+I life from thee shall have:
+'Gainst my foes' wrath thou'lt stretch thine hand;
+thy right hand shall me save.
+
+8Sure-ly that which con-cern-eth me
+the Lord will per-fect make:
+Lord, still thy mer-cy lasts; do not
+thine own hands' works for-sake.
+

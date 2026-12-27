@@ -1,0 +1,57 @@
+name: A correction to a division
+description: The sung syllables of a line of the Psalter are wrong, or missing.
+title: "[correction] "
+labels: [correction]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for looking at this closely.
+
+        If you are **not sure**, say so in the issue — an uncertain report is
+        useful, and it does not need to be certain to be worth reading.
+
+  - type: input
+    id: psalm
+    attributes:
+      label: Which psalm and line?
+      description: "The psalm's number in the Psalter, and the line — e.g. \"Psalm 1, the third line of the second stanza\"."
+      placeholder: "Psalm 1, stanza 2, line 3"
+    validations:
+      required: true
+
+  - type: input
+    id: words
+    attributes:
+      label: The words of the line
+      description: "As they stand in the psalm file — the text, with the verse number if it has one."
+      placeholder: "nor stands in si-nners' way,"
+    validations:
+      required: true
+
+  - type: textarea
+    id: division
+    attributes:
+      label: How should it be sung?
+      description: "The syllables of each word, separated by hyphens. Leave a word alone if it is already right."
+      placeholder: "nor stands in si-nners' way,"
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: |
+        What makes you sure — the metre of the line, the tune, the way it is
+        sung in the congregation, a score, a recording, an older edition.
+      placeholder: "The metre of that line leaves room for only two syllables, so 'assembly' has to be as-sembly."
+    validations:
+      required: true
+
+  - type: input
+    id: reference
+    attributes:
+      label: A link, if you have one
+      description: "A score, a recording, a page of a Psalter, or the tune's name."
+      placeholder: "https://…"

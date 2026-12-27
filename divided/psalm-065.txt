@@ -1,0 +1,76 @@
+# Psalm 65 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm and Song of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1Praise waits for thee in Si-on, Lord:
+to thee vows paid shall be.
+2O thou that hear-er art of pray'r,
+all flesh shall come to thee.
+
+3In-iq-ui-ties, I must con-fess,
+pre-vail a-gainst me do:
+But as for our trans-gres-sions,
+them purge a-way shalt thou.
+
+4Bless'd is the man whom thou dost chuse,
+and mak'st ap-proach to thee,
+That he with-in thy courts, O Lord,
+may still a dwell-er be:
+
+We sure-ly shall be sat-is-fy'd
+with thy a-bun-dant grace,
+And with the good-ness of thy house,
+ev'n of thy ho-ly place.
+
+5O God of our sal-va-tion,
+thou, in thy right-eous-ness,
+By fear-ful works un-to our pray'rs
+thine an-swer dost ex-press:
+
+There-fore the ends of all the earth,
+and those a-far that be
+U-pon the sea, their con-fi-dence,
+O Lord, will place in thee.
+
+6Who, be-ing girt with pow'r, sets fast
+by his great strength the hills.
+7Who noise of seas, noise of their waves,
+and peo-ple's tu-mult, stills.
+
+8Those in the ut-most parts that dwell
+are at thy signs a-fraid:
+Th' out-go-ings of the morn and ev'n
+by thee are joy-ful made.
+
+9The earth thou vi-sit'st, wat'ring it;
+thou mak'st it rich to grow
+With God's full flood; thou corn pre-par'st,
+when thou pro-vid'st it so.
+
+10Her rigs thou wat-rest plen-teous-ly,
+her furrows settelest: ?
+With show'rs thou dost her mol-li-fy,
+her spring by thee is blest.
+
+11So thou the year most lib'rally ?
+dost with thy good-ness crown;
+And all thy paths a-bun-dant-ly
+on us drop fat-ness down.
+
+12They drop u-pon the pas-tures wide,
+that do in de-serts lie;
+The lit-tle hills on ev'ry side
+re-joice right pleas-ant-ly.
+
+13With flocks the pas-tures cloth-ed be,
+the vales with corn are clad;
+And now they shout and sing to thee,
+for thou hast made them glad.
+

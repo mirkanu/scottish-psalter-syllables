@@ -1,0 +1,55 @@
+# Psalm 95 — Common Meter (8.6.8.6)
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1O come, let us sing to the Lord:
+come, let us ev'ry one
+A joy-ful noise make to the Rock
+of our sal-va-tion.
+
+2Let us be-fore his pres-ence come
+with praise and thank-ful voice;
+Let us sing psalms to him with grace,
+and make a joy-ful noise.
+
+3For God, a great God, and great King,
+a-bove all gods he is.
+4Depths of the earth are in his hand,
+the strength of hills is his.
+
+5To him the spa-cious sea be-longs,
+for he the same did make;
+The dry land al-so from his hands
+its form at first did take.
+
+6O come, and let us wor-ship him,
+let us bow down with-al,
+And on our knees be-fore the Lord
+our Ma-ker let us fall.
+
+7For he's our God, the peo-ple we
+of his own pas-ture are,
+And of his hand the sheep; to-day,
+if ye his voice will hear,
+
+8Then har-den not your hearts, as in
+the pro-voca-tion,
+As in the des-ert, on the day
+of the tenta-tion:
+
+9When me your fa-thers tempt'd and prov'd,
+and did my work-ing see;
+10Ev'n for the space of for-ty years
+this race hath griev-ed me.
+
+I said, This peo-ple errs in heart,
+my ways they do not know:
+11To whom I sware in wrath, that to
+my rest they should not go.
+

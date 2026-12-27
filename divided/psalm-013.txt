@@ -1,0 +1,41 @@
+# Psalm 13 — Common Meter (8.6.8.6)
+# To the chief Musician, A Psalm of David.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+1How long wilt thou for-get me, Lord?
+shall it for ev-er be?
+O how long shall it be that thou
+wilt hide thy face from me?
+
+2How long take coun-sel in my soul,
+still sad in heart, shall I?
+How long ex-alt-ed o-ver me
+Shall be mine en-e-my?
+
+3O Lord my God, con-sid-er well,
+and an-swer to me make:
+Mine eyes en-light-en, lest the sleep
+of death me overtake: ?
+
+4Lest that mine enemy should say, ?
+Against him I prevail'd; ?
+And those that trouble me rejoice, ?
+when I am mov'd and fail'd.
+
+5But I have all my confidence ?
+thy mercy set upon; ?
+My heart within me shall rejoice ?
+in thy salvation. ?
+
+6I will unto the Lord my God ?
+sing praises cheerfully, ?
+Because he hath his bounty shown ?
+to me abundantly. ?
+

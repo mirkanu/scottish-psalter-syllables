@@ -1,0 +1,41 @@
+# Psalm 119:9-16 — Common Meter (8.6.8.6)
+# Part 2.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: CM
+# shape: 8 6 8 6
+9By what means shall a young man learn
+his way to pu-ri-fy?
+If he ac-cord-ing to thy word
+there-to at-ten-tive be.
+
+10Un-feign-ed-ly thee have I sought
+with all my soul and heart:
+O let me not from the right path
+of thy com-mands de-part.
+
+11Thy word I in my heart have hid,
+that I of-fend not thee.
+12O Lord, thou e-ver bless-ed art,
+thy stat-utes teach thou me.
+
+13The judg-ments of thy mouth each one
+my lips de-cla-red have:
+14More joy thy test-i-mo-nies' way
+than rich-es all me gave.
+
+15I will thy ho-ly pre-cepts make
+my me-di-ta-ti-on;
+And care-ful-ly I'll have re-spect
+un-to thy ways each one.
+
+16U-pon thy stat-utes my de-light
+shall con-stant-ly be set:
+And, by thy grace, I ne-ver will
+thy ho-ly word for-get.
+

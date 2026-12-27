@@ -1,0 +1,46 @@
+# Psalm 148 — 66.66.88
+# Second Version.
+#
+# The words of the psalm, as the Psalter has them. The digits at the head
+# of a line are the Psalter's own verse numbers.
+#
+# The same words with the divisions applied, from syllables.json. A line
+# ending in " ?" has no division yet.
+#
+# metre: 66 66 88
+# shape: 6 6 6 6 8 8
+The Lord of heav'n con-fess,
+On high his glo-ry raise.
+Him let all an-gels bless,
+Him all his arm-ies praise.
+Him glo-ri-fy Sun, moon, and stars;
+Ye hi-gher spheres, And cloud-y sky.
+
+From God your be-ings are,
+Him there-fore fa-mous make;
+You all cre-at-ed were,
+When he the word but spake. ?
+And from that place, Where fix'd you be
+By his de-cree, You can-not pass.
+
+Praise God from earth be-low,
+Ye drag-ons, and ye deeps:
+Fire, hail, clouds, wind, and snow.
+Whom in com-mand he keeps.
+Praise ye his name, Hills great and small,
+Trees low and tall; Beasts wild and tame;
+
+All things that creep or fly.
+Ye kings, ye vulgar throng, ?
+All princes mean or high; ?
+Both men and virgins young, ?
+Ev'n young and old, Exalt his name; ?
+For much his fame Should be extoll'd. ?
+
+O let God's name be prais'd
+Above both earth and sky; ?
+For he his saints hath rais'd,
+And set their horn on high;
+Ev'n those that be Of Isr'el's race, ?
+Near to his grace. The Lord praise ye.
+
